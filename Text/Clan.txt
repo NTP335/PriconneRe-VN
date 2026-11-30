@@ -49,15 +49,15 @@ r:"^\[3C404E\]\[3C404E\]クランメンバーに\[FFBB00,CE4F00\](\d+)\[-\]回�
 
 月間=Tháng
 [FF7C4E,D62146]いいねされたクランメンバーにはマナがおくられます。[-]=[FF7C4E,D62146]Thành viên clan được thích sẽ nhận được Mana.[-]
-クランを脱退しました。=Đã rời khỏi bang hội.
+クランを脱退しました。=Đã rời khỏi Clan.
 いいね完了=Hoàn thành lượt thích
 除名=Kích
-r:"^(.{1,10})がクランに加入しました。$"=$1 đã gia nhập bang hội.
+r:"^(.{1,10})がクランに加入しました。$"=$1 đã gia nhập Clan.
 r:"^(.{1,10})がリーダーになりました。$"=$1 đã trở thành lãnh đạo.
 r:"^(.{1,10})がサブリーダーになりました。$"=$1 đã trở thành phó lãnh đạo.
-r:"^(.{1,10})がクランを結成しました。$"=$1 đã tạo bang hội.
-r:"^(.{1,10})がクランから脱退しました。$"=$1 đã rời khỏi bang hội.
-r:"^(.{1,10})をクランから除名しました。$"=$1 đã bị kích khỏi bang hội.
+r:"^(.{1,10})がクランを結成しました。$"=$1 đã tạo Clan.
+r:"^(.{1,10})がクランから脱退しました。$"=$1 đã rời khỏi Clan.
+r:"^(.{1,10})をクランから除名しました。$"=$1 đã bị kích khỏi Clan.
 
 r:"^([\-0-9]+)日 ?([\-0-9]+)時間 ?([\-0-9]+)分$"=$1 ngày $2 giờ $3 phút
 r:"^([\-0-9]+)日 ?([\-0-9]+)時間$"=$1 ngày $2 giờ
@@ -75,7 +75,7 @@ r:"^次の装備リクエストは(\d+)分後に可能です。$"=Bạn có th�
 自分が投稿したパーティです。=Đây là đội hình tôi đã đăng.
 いいね確認=Nhận "Thích"
 
-クランバトル開催中：=Trận chiến bang hội đang diễn ra:
+クランバトル開催中：=Clan Battle đang diễn ra:
 
 この投稿は有効期間が終了しました。=Bài đăng này đã hết hạn.
 装備リクエスト中！=Đang yêu cầu trang bị!
@@ -89,8 +89,8 @@ r:"^以下の装備をx(\d+)獲得しました。\n8時間経過したため、�
 [FF7C4E,D62146]サポート以外のキャラのEX装備に使用制限がかかります。[-]=[FF7C4E,D62146]nhân vật mượn và trang bị EX của họ sẽ bị hạn chế.[-]
 [FF7C4E,D62146]バトルを開始した時点で上記のキャラと、[-]=[FF7C4E,D62146]Lượt thử sẽ được sử dụng và việc sử dụng nhân vật ngoại trừ[-]
 
-[3C404E][3C404E]クランを[-][FF7C4E,D62146]脱退[-][3C404E]します。\nよろしいですか？[-][-]=[3C404E]Bạn sẽ [FF7C4E,D62146]rút khỏi[-] bang hội.\nCó chứ?
-[FF7C4E,D62146]脱退後24時間はクランに所属・結成ができません。[-]=[FF7C4E,D62146]Bạn sẽ không thể tham gia hoặc\ntạo bang hội trong 24 giờ sau khi rời.[-]
+[3C404E][3C404E]クランを[-][FF7C4E,D62146]脱退[-][3C404E]します。\nよろしいですか？[-][-]=[3C404E]Bạn sẽ [FF7C4E,D62146]rời khỏi[-] Clan.\nBạn có chắc chắn không?
+[FF7C4E,D62146]脱退後24時間はクランに所属・結成ができません。[-]=[FF7C4E,D62146]Bạn sẽ không thể tham gia hoặc\ntạo Clan trong 24 giờ sau khi rời.[-]
 
 残り挑戦回数が0回です。=Lượt thử còn lại là 0.
 現在の装備リクエストの状況です。=Trạng thái yêu cầu trang bị hiện tại.
@@ -106,7 +106,7 @@ sr:"^([0-9]{1,2}月)の順位：$"=$1 Hạng:
 段階を変更したバトルでは\n撃破報酬は獲得できません。=Các trận đấu đã thay đổi Bậc sẽ không\nnhận được phần thưởng khi đánh bại chúng.
 
 クランバトル モード変更受付終了=Yêu cầu đổi chế độ đã đóng.
-開催までお待ちください。=Vui lòng chờ cho đến khi trận chiến bang hội kết thúc.
+開催までお待ちください。=Vui lòng chờ cho đến khi Clan Battle kết thúc.
 
 メンバーリスト=Danh sách thành viên
 
@@ -180,7 +180,7 @@ r:"^\[3C404E\]オーバーキルが発生したため\nモンスターの実際�
 ---Windows popup---
 sr:"^(\d+月)クランバトル開始！！$"=CB-$1 đã bắt đầu!
 r:"^期間 ([0-9/ :]+)～([0-9/ :]+)$"=Bắt đầu $1\nKết thúc $2
-クランメンバーと協力して\n強力なモンスターを討伐しよう！=Hợp tác với các thành viên bang hội để hạ gục những quái vật mạnh mẽ!
+クランメンバーと協力して\n強力なモンスターを討伐しよう！=Hợp tác với các thành viên Clan để hạ gục những quái vật mạnh mẽ!
 
 [FFBB00,CE4F00]解放期間:[-]=[FFBB00,CE4F00]Thời gian:[-]
 sr:"^\[FF7C4E,D62146\]ボスの強さは、(\d+月)クランバトル（クランモード）と同じです。\[-\]$"=[FF7C4E,D62146]Sức mạnh của boss giống hệt CB ($1).[-]
@@ -188,7 +188,7 @@ sr:"^\[FF7C4E,D62146\]ボスの強さは、(\d+月)クランバトル（クラ�
 １つ以上の段階を選択する必要があります。=Bạn cần chọn một hoặc nhiều màn chơi.
 r:"^トレーニング (\d)段階目$"=Huấn luyện Cấp $1
 トレーニングバトルの結果はスコアランキングに影響しません。=Kết quả trận huấn luyện không ảnh hưởng đến bảng xếp hạng điểm số.
-クランバトルに挑戦しよう=Trận chiến Bang hội đã mở!
+クランバトルに挑戦しよう=Clan Battle đã mở!
 今回のクランバトル開催期間中は表示しない=Không hiển thị trong CB
 詳細=Chi tiết
 [FFFDF7,FFE0E9]圏外[-]=[FFFDF7,FFE0E9]N/A[-]
@@ -211,7 +211,7 @@ r:"^トレーニング (\d)段階目$"=Huấn luyện Cấp $1
 周回=Vòng
 ヘルプ=Trợ giúp
 クラン内=Hạng
-ランバトル=Trận chiến Bang hội
+ランバトル=Clan Battle
 [FF7C4E,D62146]本日の上限です[-]=[FF7C4E,D62146]Tối đa hôm nay[-]
 現在のCP=CP hiện tại
 残り持越し回数=Dư thừa
@@ -380,16 +380,16 @@ r:"^\[3C404E\]このおすすめ編成は、\n持越し時間\[FFBB00,CE4F00\]([
 
 ---ranking rewards---
 ダメージランキング報酬=Phần thưởng Bảng xếp hạng Sát thương
-討伐報酬に加え、本戦で獲得したスコアの\nクラン内ランキングに応じて以下の報酬が獲得できます。=Các phần thưởng sau sẽ được trao theo thứ hạng trong bang hội
+討伐報酬に加え、本戦で獲得したスコアの\nクラン内ランキングに応じて以下の報酬が獲得できます。=Các phần thưởng sau sẽ được trao theo thứ hạng trong Clan
 
 報酬は順位が確定し次第、プレゼントに送られます。=Phần thưởng sẽ được gửi khi thứ hạng được xác nhận cuối cùng
 
-すでに解散しているクランです。=Bang hội này đã giải thể
+すでに解散しているクランです。=Clan này đã giải thể
 位= 
 -位=-
 
-sr:"^\[FF9393,E82F71\](\d+月)クラン内ランキング\n(.+) 全段階合計\[-\]$"=[FF9393,E82F71]Xếp hạng trong Bang hội ($1)\nTổng điểm $2:
-sr:"^\[FF9393,E82F71\](\d+月)クラン内ランキング\n(.+) (\d)段階目\[-\]$"=[FF9393,E82F71]Xếp hạng trong Bang hội ($1)\nĐiểm Làn $3 $2:
+sr:"^\[FF9393,E82F71\](\d+月)クラン内ランキング\n(.+) 全段階合計\[-\]$"=[FF9393,E82F71]Xếp hạng trong Clan ($1)\nTổng điểm $2:
+sr:"^\[FF9393,E82F71\](\d+月)クラン内ランキング\n(.+) (\d)段階目\[-\]$"=[FF9393,E82F71]Xếp hạng trong Clan ($1)\nĐiểm Làn $3 $2:
 
 全段階合計[-]=Tổng điểm:
 r:"^ ([0-9,]+)段階目\[-\]$"=Điểm Làn $1:
@@ -402,7 +402,7 @@ sr:"^(\d+月)のランキング結果$"=($1) Kết quả Xếp hạng
 ボスモンスター　レベル（難易度）アップ=Tăng Cấp độ Quái vật (Độ khó)
 
 [3C404E]ボスモンスターのレベル（難易度）がアップしました。\n現在のレベル（難易度）のボスモンスターとは\nいつでも模擬戦が行えるようになります。[-]=[3C404E]Cấp độ (độ khó) của quái vật boss đã tăng. Bạn có thể thực hiện trận đấu mô phỏng với quái vật boss ở cấp độ (độ khó) hiện tại bất cứ lúc nào.[-].
-[FF7C4E,D62146]トレーニングバトルの結果はクランバトルの成績に反映されません。[-]=[FF7C4E,D62146]Kết quả trận đấu tập luyện không được tính vào kết quả chiến đấu bang hội.[-]
+[FF7C4E,D62146]トレーニングバトルの結果はクランバトルの成績に反映されません。[-]=[FF7C4E,D62146]Kết quả trận đấu tập luyện không được tính vào kết quả Clan Battle.[-]
 [FF7C4E,D62146]時間持越しでのバトルのため、チャレンジ報酬は獲得できません。[-]=[FF7C4E,D62146]Không thể nhận phần thưởng thử thách do trận đấu dư thời gian.[-]
 ---Boss---
 持越し時間：=Kết thúc dư thời gian:
