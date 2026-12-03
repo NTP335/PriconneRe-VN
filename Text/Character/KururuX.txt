@@ -1,0 +1,21 @@
+##Profile##
+【魔法】中衛で、夢のひと時をお届けするサンタバニー。ステータスアップ効果により集まったサンタさんモードのかばばん君達と一緒に風属性の味方を全力で応援する。=[Phép Thuật] Thỏ Giáng Sinh ở vị trí trung vệ, mang đến những khoảnh khắc mộng mơ. Cùng với các Kababan-kun Chế Độ Ông Già Noel tập hợp thông qua hiệu ứng tăng chỉ số, cô hết lòng cổ vũ cho các đồng minh hệ Phong.
+
+##UB##
+クリスマスレイルドリーム=Christmas Rail Dream
+自分を一定時間無敵状態にする。前方の敵に魔法大ダメージを与え、魔法防御力を小ダウン、物理・魔法攻撃力を大ダウンさせる。味方全体に継続ＨＰ回復状態を付与する。このスキルのクリティカルダメージは３倍になる。【かばばん君サンタさんモード】が１体以上の場合、このスキルは必ずクリティカルする。=Khiến bản thân rơi vào trạng thái bất tử trong một khoảng thời gian nhất định. Gây sát thương phép lớn lên kẻ địch phía trước, giảm nhẹ Thủ Phép, giảm mạnh Công Vật Lý và Công Phép của chúng. Ban hiệu ứng hồi phục HP liên tục cho toàn thể đồng minh. Sát thương chí mạng của kỹ năng này được nhân 3 lần. Nếu có từ 1 [Kababan-kun Chế Độ Ông Già Noel] trở lên, kỹ năng này chắc chắn sẽ chí mạng.
+r:"^範囲内の敵に(\d+)の魔法ダメージ範囲内の敵の魔法防御力を(\d+)ダウン範囲内の敵の物理・魔法攻撃力を(\d+)ダウン一定時間無敵状態になる毎秒ＨＰを(\d+)回復する$"=►Gây $1 sát thương phép lên kẻ địch trong phạm vi.\n►Giảm $2 Thủ Phép của kẻ địch trong phạm vi.\n►Giảm $3 Công Vật Lý và Công Phép của kẻ địch trong phạm vi.\n►Trở nên bất tử trong một khoảng thời gian nhất định.\n►Hồi phục $4 HP mỗi giây.
+
+##S1##
+プレゼントどうぞどうぞ♪=Here's a Present, Go Ahead♪
+目の前の敵１キャラを中心とした範囲内の敵に魔法大ダメージを与え、魔法防御力を小ダウンさせる。このスキルのクリティカルダメージは３倍になる。自分のＨＰとＴＰを小回復する。【かばばん君サンタさんモード】が最大の場合、さらに行動パターンが変化する。初回発動時、自分がステータスアップ効果を受けるたびに、【かばばん君サンタさんモード】（上限60）を１体追加する状態にする。=Gây sát thương phép lớn lên kẻ địch trong phạm vi lấy 1 kẻ địch ngay trước mắt làm tâm điểm và giảm nhẹ Thủ Phép của chúng. Sát thương chí mạng của kỹ năng này được nhân 3 lần. Hồi phục nhẹ HP và TP của bản thân. Nếu số lượng [Kababan-kun Chế Độ Ông Già Noel] đạt mức tối đa, sẽ thay đổi thêm kiểu hành động. Khi kích hoạt lần đầu, đưa bản thân vào trạng thái cứ mỗi lần nhận được hiệu ứng tăng chỉ số sẽ triệu hồi thêm 1 [Kababan-kun Chế Độ Ông Già Noel] (tối đa 60).
+r:"^範囲内の敵に(\d+)の魔法ダメージ範囲内の敵の魔法防御力を(\d+)ダウン自分のＨＰを(\d+)回復自分のＴＰを100回復初回発動時、ステータスアップ効果を受けるたびに自分にかばばん君サンタさんモードを追加する状態になる$"=►Gây $1 sát thương phép lên kẻ địch trong phạm vi.\n►Giảm $2 Thủ Phép của kẻ địch trong phạm vi.\n►Hồi phục $3 HP của bản thân.\n►Hồi phục 100 TP của bản thân.\n\nKhi kích hoạt lần đầu:\n►Đưa bản thân vào trạng thái cứ mỗi khi nhận được hiệu ứng tăng chỉ số sẽ triệu hồi thêm Kababan-kun Chế Độ Ông Già Noel.
+
+##S2##
+かばばん君応援モード=Kababan-kun Cheer Mode
+【かばばん君サンタさんモード】をすべて消費し、行動パターン変化を解除する。自分以外の味方の魔法攻撃力を特大アップ、魔法クリティカルを大アップ、魔法クリティカルダメージを小アップさせる。これを４回行う。バトル中４回まで自分以外の風属性の味方のＨＰを大回復、ＴＰを特大回復させる。=Tiêu hao toàn bộ [Kababan-kun Chế Độ Ông Già Noel] và hủy bỏ trạng thái thay đổi kiểu hành động. Tăng cực lớn Công Phép, tăng mạnh Chí Mạng Phép, và tăng nhẹ Sát Thương Chí Mạng Phép cho các đồng minh ngoại trừ bản thân. Thực hiện hiệu ứng này 4 lần. Tối đa 4 lần trong trận đấu, hồi phục lớn HP và hồi phục cực lớn TP cho các đồng minh hệ Phong ngoại trừ bản thân.
+r:"^かばばん君サンタさんモードをすべて消費する自分以外の味方の魔法攻撃力を４回(\d+)アップ自分以外の味方の魔法クリティカルを４回100アップ自分以外の味方の魔法クリダメを４回3％アップ以下の効果はバトル中４回まで発動する自分以外の風属性の味方のＨＰを(\d+)回復自分以外の風属性の味方のＴＰを500回復$"=►Tiêu hao toàn bộ Kababan-kun Chế Độ Ông Già Noel.\n►Tăng $1 Công Phép của đồng minh ngoại trừ bản thân, 4 lần.\n►Tăng 100 Chí Mạng Phép của đồng minh ngoại trừ bản thân, 4 lần.\n►Tăng 3% Sát Thương Chí Mạng Phép của đồng minh ngoại trừ bản thân, 4 lần.\n\nCác hiệu ứng sau kích hoạt tối đa 4 lần mỗi trận đấu:\n►Hồi phục $2 HP cho đồng minh hệ Phong ngoại trừ bản thân.\n►Hồi phục 500 TP cho đồng minh hệ Phong ngoại trừ bản thân.
+
+##EX##
+ホーリーナイトジュエル=Holy Night Jewel
+ホーリーナイトジュエル+=Holy Night Jewel+

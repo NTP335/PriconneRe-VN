@@ -36,7 +36,7 @@ r:"^現在、スキップチケットの消費枚数が\n(\d+)枚に設定され
 消費挑戦回数=Dùng lượt
 メインクエスト=Nhiệm vụ chính
 開催中=Đang tiến hành!
-クランバトル=Trận chiến bang hội
+クランバトル=Clan Battle
 ダンジョン=Hầm ngục
 調査=Đội thám hiểm
 探索=Hang động

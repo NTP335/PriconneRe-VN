@@ -65,7 +65,7 @@ r:"^経験値クエストかマナクエストを合計(\d+)回クリアしよ�
 r:"^深域クエストを(\d+)回クリアしよう$"=Hãy vượt ải Deep Quest $1 lần
 ジュノー=Juno
 
-r:"^スペシャルダンジョンのバトルを20回クリアしよう$"=Hoàn thành $1 trận chiến Hầm ngục Đặc biệt
+r:"^スペシャルダンジョンのバトルを(\d+)回クリアしよう$"=Hoàn thành $1 trận chiến Hầm ngục Đặc biệt
 r:"^バトルアリーナかプリンセスアリーナで合計(\d+)回戦おう$"=Hãy tham gia Battle Arena hoặc Princess Arena tổng cộng $1 lần
 r:"^追憶の戦域 追憶戦・覇を(\d+)回クリアしよう$"=Hãy vượt ải "Reminiscence Battle - Conquest" trong Khu vực Truy ức tổng cộng $1 lần
 r:"^深淵討伐戦でボスに(\d+)回挑戦しよう$"=Hãy khiêu chiến Boss trong Abyss Subjugation Battle (Thâm Uyên Thảo Phạt Chiến) $1 lần.
