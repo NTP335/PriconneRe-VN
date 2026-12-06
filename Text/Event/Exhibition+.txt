@@ -78,3 +78,5 @@ EXHIBITIONでは、SPECIALのボスと何度も戦えます。\nまた、バト�
 バトル開始後90秒間味方全体のＴＰ上昇中アップ=Trong 90 giây đầu trận, tăng cường đáng kể hiệu quả tăng TP của toàn đồng đội.
 
 バトル開始後90秒間敵全体を挑発=Khiêu khích toàn bộ kẻ địch trong 90 giây sau khi trận đấu bắt đầu
+バトル開始後45秒間味方全体に魔法ダメージ50％カット=Giảm 50% sát thương phép nhận vào cho toàn bộ đồng minh trong 45 giây sau khi bắt đầu trận đấu
+バトル開始後45秒間味方全体に物理ダメージ50％カット=Giảm 50% sát thương vật lý nhận vào cho toàn bộ đồng minh trong 45 giây sau khi bắt đầu trận đấu

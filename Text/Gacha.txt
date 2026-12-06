@@ -486,7 +486,7 @@ r:"^残り\[-\]\[FFD228\](\d+)回\[-\]\[FFFFFF\]獲得可能$"=Còn lại: [-][F
 
 
 sr:"^限定「([べ-ヺー＆＝]+)(（.+）)?」登場！$"=Nhân vật giới hạn 「$1$2」 chính thức ra mắt!
-対象キャラが加入する度に       [FFBB00,CE4F00]メモピ200個[-]GET！=Mỗi khi chiêu mộ được nhân vật mục tiêu, NHẬN            [FFBB00,CE4F00]200 Memory Shards[-]                   
+対象キャラが加入する度に       [FFBB00,CE4F00]メモピ200個[-]GET！=Mỗi khi chiêu mộ được nhân vật, NHẬN       [FFBB00,CE4F00]200 Memory Shards[-]                   
 有償ジュエル限定！=Chỉ dành cho Jewel trả phí!
 
 10キャラ目は[FFBB00,CE4F00]ピックアップキャラの出現率3倍！=Ở lượt thứ 10, tỷ lệ xuất hiện của [FFBB00,CE4F00]nhân vật Pickup tăng gấp 3!

@@ -3040,3 +3040,18 @@ EXTREMEバトル時に一定確率で強敵が出現する。=Một kẻ địch
 対象が凍結状態：ダウン量上昇=Mục tiêu đang bị Đóng Băng: Tăng lượng giảm.
 環境効果【寒気凛冽】発動=Kích hoạt hiệu ứng môi trường [Hàn Khí Lẫm Liệt].
 冷気を撒き尊大に振る舞う魔物。癇に障\nりし他種族へ怜悧狡猾な立ち回りで襲いかかる。=Loài ma vật tỏa ra luồng khí lạnh và hành xử ngạo mạn. Nó tấn công các chủng tộc khác làm nó\nngứa mắt bằng những thủ đoạn xảo quyệt và tàn nhẫn.
+化け茸を統べる気高きキノコの貴族。幻覚性の胞子をまき散らし、敵の精神を侵食する。【特殊効果】=Quý tộc nấm cao quý cai quản bầy nấm quái. Phát tán bào tử gây ảo giác, ăn mòn tinh thần kẻ địch. [Hiệu Ứng Đặc Biệt]
+対象のＨＰ70％未満：混乱（飛行効果無視・必中）=HP mục tiêu dưới 70%: Hỗn Loạn (bỏ qua hiệu ứng bay, chắc chắn trúng)
+ＴＰ回復不可・必中=Không thể hồi TP (Chắc chắn trúng)
+
+聖夜のお騒がせ娘=Cô nàng gây rối đêm Giáng sinh
+対象のＨＰが50％未満：麻痺時間アップ=HP mục tiêu dưới 50%: Tăng thời gian Tê Liệt
+対象のＨＰが25％未満：麻痺時間アップ=HP mục tiêu dưới 25%: Tăng thời gian Tê Liệt
+対象のＨＰが75％未満：麻痺=HP mục tiêu dưới 75%: Tê Liệt
+敵全体にＨＰ吸収無効=Vô hiệu hóa Hút HP cho toàn bộ kẻ địch
+敵全体にＨＰ回復無効=Vô hiệu hóa Hồi HP cho toàn bộ kẻ địch
+敵全体に魔法現在ＨＰ割合ダメージ=Gây sát thương phép theo %HP hiện tại cho toàn bộ kẻ địch
+前から敵１体に魔法現在ＨＰ割合ダメージ=Gây sát thương phép theo %HP hiện tại cho 1 kẻ địch đứng đầu
+ランダムな敵１体に魔法最大ＨＰ割合ダメージ=Gây sát thương phép theo %HP tối đa cho 1 kẻ địch ngẫu nhiên
+
+エルダークラウドを操り王都に現れたおてんばカミナリ娘。雷撃で聖夜の街を混乱に陥れるが、当の本人は楽しくて仕方ない様子。=Cô nàng sấm sét nghịch ngợm điều khiển Elder Cloud xuất hiện ở vương đô. Đẩy khu phố đêm Giáng Sinh rơi vào hỗn loạn bằng những đòn sấm sét, nhưng bản thân cô nàng lại có vẻ vui sướng hết biết.

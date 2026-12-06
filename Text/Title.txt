@@ -498,6 +498,8 @@ sr:"^(.+?)のストーリーを全て閲覧する$"=Xem toàn bộ cốt truyệ
 ヴィラネススマイル=Villainess Smile (Nụ cười phản diện)
 レディズガーランド=Lady’s Garland (Vòng hoa tiểu thư)
 
+M.I.C 出動！=M.I.C xuất phát!   
+
 ルナティック・ラビリンス=Lunatic Labyrinth (Mê cung điên loạn)
 悪党たちの大珍道中=Hành trình gian nan của lũ ác ôn
 ロンリーガールズ交流会=Buổi giao lưu của những cô nàng cô đơn

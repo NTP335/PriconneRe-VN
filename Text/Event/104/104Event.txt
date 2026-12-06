@@ -1,0 +1,23 @@
+Boss dialogue
+魔物もがんばるの禁止=Ma vật cũng cấm cố gắng quá sức
+ライライがいなくなったら、溜息も落ち着いたみたい。よかったぁ～♪でも、今度はなんだか寂しそう……=Rai-Rai đi rồi thì tiếng thở dài cũng có vẻ lắng xuống rồi nhỉ. Thật tốt quá đi~♪ Cơ mà giờ trông Cụ lại có vẻ hơi cô đơn...
+本気で遊ぶと疲れるけど、いなくなると物足りない……乙女ゴコロはフクザツ怪奇なんだってルイちゃん言ってた！……おじいちゃんゴコロもちょっぴり寂しくなっちゃったのかな？=Chơi hết mình thì mệt thật đấy, nhưng lúc người ta đi mất rồi lại thấy thiêu thiếu trống vắng... Lou-chan từng bảo tâm tư thiếu nữ phức tạp lắm! ...Không biết tâm tư của các cụ ông cũng thấy hơi cô đơn một chút chăng?
+それなら……そうですっ！わたしたちで、エルダークラウドさんと遊んであげませんか？疲れて溜息が出ない程度に！=Nếu thế thì... đúng rồi! Bọn mình cùng chơi với Cụ Elder Cloud đi? Chỉ chơi ở mức vừa đủ để Cụ không bị mệt rồi thở dài thôi!
+賛成！ ついでに肩揉んであげよう！万年肩凝りのソノちゃんをメロメロにするイロハのゴッドハンド、堪能させてやんよ！=Tán thành! Tiện thể đấm bóp vai cho Cụ luôn đi! Cho Cụ thưởng thức đôi Bàn Tay Thần Thánh của Iroha—thứ đã làm Sono-chan bị đau mỏi vai kinh niên mê mẩn đến mềm nhũn người luôn ấy!
+うん♪ にこにこよろこんでくれるといいね～♪=Ừm♪ Mong là Cụ sẽ vui vẻ lên nhỉ~♪
+あれ、でも……肩？あるのかな……=Ủa, nhưng mà... Vai hả? Cụ có vai không nhỉ...
+
+
+event comment
+はわっ、街が溜息だらけ～っ！？でも、やるべきことは一つですよねみなさんの幸せのために一生懸命働きますですっ！=Háà, cả thành phố ngập tràn tiếng thở dài luôn sao~!? Nhưng chỉ có một việc cần làm thôi đúng không? Chị sẽ làm việc chăm chỉ hết sức mình vì hạnh phúc của mọi người!
+ミミが隊長？ できるかな…ううん、必ず街の人たちを笑顔にするんだもん！みんなと力を合わせてがんばる！=Mimi làm Đội Trưởng á? Làm được không nhỉ... không, nhất định phải khiến mọi người trong phố mỉm cười mới được! Cả bọn cùng hợp sức cố gắng nào!
+ひゃー、今年は冷えるなー！でも全っ然ヘーキだもんね！ミミちゃんたちと力を合わせて街の溜息を吹っ飛ばすぞ～っ！=Brrr, năm nay lạnh thật đấy~! Nhưng mà hoàn toàn chẳng sao hết! Cùng hợp sức với Mimi-chan và mọi người thổi bay hết tiếng thở dài trong phố đi nào~~!
+
+
+
+Event Summary
+パトロールに励むものの、悪人の溜息ばかり聞き取ってしまい、失敗続きで落ち込むクルル。そんな中、通りかかったサンタクロースとフローエに助けてもらったクルルは、彼らからアドバイスをもらい、再び奮起するのだった。=Dù miệt mài tuần tra nhưng Kururu lại toàn nghe trúng tiếng thở dài của kẻ xấu, thất bại liên tiếp khiến em đâm ra chán nản suy sụp. Đúng lúc đó, Ông Già Noel và Floe tình cờ đi ngang qua và ra tay cứu giúp Kururu. Nhận được lời khuyên từ hai người họ, em lại vực dậy tinh thần hăng hái lên đường.
+イロハは風邪で寝込むソノに代わり、アルケス錬金堂の店長を務める。頑張るイロハの姿に元気づけられるソノ。M.I.Cの活動で大人たちが元気を取り戻していく姿に喜ぶミミたちは、もっと頑張ろうとさらに意気込むのだった。=Thay thế cho Sono đang nằm bẹp giường vì cảm lạnh, Iroha đảm nhận vai trò Cửa Hàng Trưởng của Luyện Kim Đường Alces. Nhìn dáng vẻ cố gắng của Iroha khiến Sono được tiếp thêm sức sống. Vui mừng khi thấy người lớn dần lấy lại tinh thần nhờ hoạt động của M.I.C, Mimi và mọi người càng thêm hừng hực khí thế muốn cố gắng nhiều hơn nữa.
+クリスマスイブを迎える中で、M.I.Cは引き続き大人たちの手伝いを頑張る。しかし、根本的な解決には至らず、大人たちの溜息も増えてしまう。そんな中、溜息の影響を受けたライライが暴走を始めるのだった……=Bước vào Đêm Giáng Sinh, M.I.C vẫn tiếp tục nỗ lực đi phụ giúp người lớn. Thế nhưng vấn đề vẫn chưa thể giải quyết tận gốc, tiếng thở dài của người lớn lại càng tăng thêm. Đúng lúc này, Rai-Rai chịu ảnh hưởng từ những tiếng thở dài bắt đầu nổi loạn mất kiểm soát...
+街の人から感謝され、自分たちの活動は無駄じゃないと立ち直るM.I.C。そして負の感情を含む溜息をなくすため、楽しかったこと、感謝の気持ちといった『正の感情の光』を集めにでかける。街は優しく照らされていき──=Được người dân trong phố cảm ơn, M.I.C vực dậy tinh thần khi nhận ra hoạt động của mình không hề vô ích. Rồi để xua tan những tiếng thở dài mang theo cảm xúc tiêu cực, cả nhóm lên đường thu thập "Ánh Sáng Cảm Xúc Tích Cực" như những niềm vui hay tấm lòng biết ơn. Thành phố dần được soi rọi dịu dàng──
+エウロスの加護を受けたM.I.Cは、空から世界中に正の感情の光を届けたことで、寒風と流行り風邪を治める。今回の経験を糧に、すこしだけ『おねえさん』になったミミたちは、心置きなくクリスマスを満喫するのだった。=Nhận được sự che chở của Euros, M.I.C mang ánh sáng cảm xúc tích cực từ trên bầu trời lan tỏa khắp thế giới, giúp xoa dịu gió lạnh lẫn cảm cúm theo mùa. Lấy trải nghiệm lần này làm hành trang trưởng thành, Mimi và mọi người trở thành những "người chị gái" chững chạc hơn một chút, thỏa sức tận hưởng trọn vẹn ngày Giáng Sinh.
