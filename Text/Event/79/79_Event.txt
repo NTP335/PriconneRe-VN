@@ -20,7 +20,7 @@ r:"^一日店長の軌跡([0-9\-\(\)\w （）]*)$"=Hành trình của một Qu�
 
 
 こいつがこの洞窟の主……！\n……でも魔物辞典に載ってる通常種とは見た目が違う。\nなんか全体的に、黒い……！=Đây là chủ nhân của hang động này...!\n...Nhưng hình dạng của nó khác với những con thường thấy trong bách khoa toàn thư quái vật.\nNhìn chung, nó hơi đen...!
-見た目だけじゃないよルイちゃん！\n恐らく強さも通常とは比べ物にならない……！\n……みんな、頑張ろう……！=Không chỉ là hình dạng đâu, Rui-chan!\nNó có lẽ mạnh hơn nhiều so với những con thường thấy...!\n...Mọi người, hãy cố gắng hết sức...!
+見た目だけじゃないよルイちゃん！\n恐らく強さも通常とは比べ物にならない……！\n……みんな、頑張ろう……！=Không chỉ là hình dạng đâu, Lou-chan!\nNó có lẽ mạnh hơn nhiều so với những con thường thấy...!\n...Mọi người, hãy cố gắng hết sức...!
 大丈夫だよノゾミちゃん。\nうちの用心棒、剣術は一流だからさ。=Không sao đâu, Nozomi-chan.\nVệ sĩ của chúng ta đẳng cấp cao về kiếm thuật.
 はーい！\nイロハはサイキョーでーす！=Dạ!\nIroha là siêu mạnh!
 キシャアアアッ！！=Kishaaaa!!
@@ -35,7 +35,7 @@ r:"^一日店長の軌跡([0-9\-\(\)\w （）]*)$"=Hành trình của một Qu�
 ああ、イロハちゃん！\n……みんな、追いかけよう！=À, Iroha-chan! ...Mọi người, đuổi theo nó!
 ……っと。\n明らかに空気変わったくさい。=...Ồ.\nKhông khí rõ ràng khác biệt.
 そうだね……\nあちこちに強い魔物が潜んでる……そういう匂いがするよ。=Ừ... Cảm giác như quái vật mạnh đang rình rập khắp nơi... mùi cũng thế.
-ノゾミちゃん、匂いで魔物の強さまで分かるんだ！？\nすごい！　かっこいい！\nルイちゃん、イロハにも匂いフェチになる秘薬作って～！=Nozomi-chan, cậu thậm chí còn biết mạnh yếu quái vật qua mùi!?\nTuyệt vời! Ngầu quá!\nRui-chan, làm cho Iroha một loại thuốc để trở thành người đam mê mùi vị nữa đi!
+ノゾミちゃん、匂いで魔物の強さまで分かるんだ！？\nすごい！　かっこいい！\nルイちゃん、イロハにも匂いフェチになる秘薬作って～！=Nozomi-chan, cậu thậm chí còn biết mạnh yếu quái vật qua mùi!?\nTuyệt vời! Ngầu quá!\nLou-chan, làm cho Iroha một loại thuốc để trở thành người đam mê mùi vị nữa đi!
 いや匂いフェチになる秘薬じゃないけどね。\nそれに今ノゾミが言った匂いってのは、ほんとの匂いじゃないから。\n怪しい気配がする的な比喩表現だから。=Không, đó không phải thuốc để trở thành người đam mê mùi vị.\nHơn nữa, mùi Nozomi nhắc đến không phải mùi thật.\nĐó là cách nói ẩn dụ như cảm nhận được sự hiện diện đáng ngờ.
 クンクン……っ！\nみんな、獰猛な獣の匂いが近づいてくるよ！=Huýt...!\nMọi người, mùi thú dữ đang đến gần!
 あ、本当に匂いだったんだ……=À, vậy đúng là mùi...
@@ -65,7 +65,7 @@ r:"^一日店長の軌跡([0-9\-\(\)\w （）]*)$"=Hành trình của một Qu�
 ビ、ビリビリ……っ。\nあれ、体が痺れて動けない……っ！？=B-Bzzz...\nKhông xong rồi, cơ thể tôi bị tê liệt và không thể di chuyển...!?
 クンクン……この匂い、神経をマヒさせる毒素が混じってる！\nみんな、こいつのブレス攻撃に注意だよ！=Huýt... Mùi này, có độc tố gây tê liệt thần kinh trộn lẫn vào!\nMọi người, cẩn thận với đợt tấn công hơi thở của nó!
 いやあんたは大丈夫なのノゾミ！？=Nozomi, cậu ổn với việc này chứ?!
-私はルイちゃんが作ってくれたこのマスク。\n『ガスマスク（まさかの布タイプ）』があるから！=Tôi có chiếc mặt nạ này do Rui-chan làm cho tôi.\nThe 'Gas Mask (Surprisingly Cloth Type)'!
+私はルイちゃんが作ってくれたこのマスク。\n『ガスマスク（まさかの布タイプ）』があるから！=Tôi có chiếc mặt nạ này do Lou-chan làm cho tôi.\nThe 'Gas Mask (Surprisingly Cloth Type)'!
 思わぬところで役に立ったね……\n……っと、みんなくるよ！！=Nó hóa ra lại hữu ích bất ngờ...\n...Ồ, mọi người đến rồi!!
 うわ、ヘビがいっぱい……っ！\nこれ一匹ずつ倒していくとか無理だよね……めんどさ的に。=Ồ, có nhiều con rắn quá...!\nKhông thể đánh bại từng con một... Rắc rối thật.
 私お手製の特大爆弾で一網打尽にしてやるわ！\n……ってニョロニョロ動き過ぎよ！\nなんとか一箇所に集めないと……！=Tôi sẽ quét sạch chúng bằng quả bom khổng lồ tự làm!\n...Nhưng chúng bò quá nhiều!\nTôi phải tập hợp chúng lại một chỗ bằng cách nào đó...!

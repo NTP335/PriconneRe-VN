@@ -14,14 +14,14 @@
 撃退数=Số lần đẩy lùi
 r:"^残り魔蜘の金糸 : (\d+)$"=Lụa Nhện Vàng: $1
 r:"^([0-9,]+)体\((\d+)%\)$"=$1 Lần ($2%)
-全プレイヤーでバンディ・シスターズを合計1,000,000回倒そう=Đánh bại các chị em Bandy 1,000,000 lần với tất cả người chơi
+全プレイヤーでバンディ・シスターズを合計1,000,000回倒そう=Đánh bại Bandy Sisters 1,000,000 lần với tất cả người chơi
 で挑戦=được dùng\nđể thử thách
 残り体数=Tổng còn lại
 宝石蜘蛛の群れ=Bầy Nhện Ngọc
 
 r:"^魔蜘の金糸獲得まで　([0-9/])+ \(本日の残り獲得可能数：(\d+)\)$"=$1 cho đến khi nhận được Lụa Nhện Vàng. (Số lần nhận được còn lại cho hôm nay: $2)
 挑戦報酬=Phần Thưởng Thử Thách
-「バンディ・シスターズ」解放！="Các chị em Bandy" Đã Mở Khóa!
+「バンディ・シスターズ」解放！="Bandy Sisters" Đã Mở Khóa!
 廻舞・姫銀氷竜=Vũ Điệu Trinh Nữ: Rồng Băng Bạc
 
 魔蜘の金糸獲得まで=Cho đến khi bạn nhận được Lụa Nhện Vàng
@@ -39,15 +39,15 @@ r:"^魔蜘の金糸獲得まで　([0-9/])+ \(本日の残り獲得可能数：(
 今の我ならば、エリスとやらの防御魔法も紙切れ同然。\nとなれば……貴様らが死ぬ前に、ようやっと。\n拝ませてやるでな──=Với tình trạng hiện tại của tôi, phép thuật phòng thủ của Eris chẳng khác nào một mảnh giấy. Điều đó có nghĩa... trước khi các ngươi chết, tôi cuối cùng cũng sẽ có thể tôn thờ ngươi
 この娘の魂が砕け散り、無へと帰す様を！\nカカッ！\nクカカカッ──！=Cảnh tượng linh hồn cô gái này vỡ vụn và trở về hư vô! Kaka! Kukakaka~!
 このっ……！\nやめろって、言ってるでしょうがっ……！=Các ngươi...! Tôi đã bảo dừng lại...!
-──お兄。=⁇ Anh.
+──お兄。=──Anh.
 いと。ほどいた。\nなんとか。お兄だけ。=Anh họ. Tôi đã cởi nó ra. somehow. Chỉ là em trai tôi.
 {playername}くん！？\n危険です、一人じゃっ……={playername}?! Nguy hiểm khi ở một mình...
 ……！\nあれはっ──=...! Đó là...!
-『晶さまから託された、大切なプログラム……\n必ずや、主さまにお届けいたします。』=Một chương trình quý giá được Akira-sama giao phó cho em... Em sẽ chuyển nó cho anh, Master
-『……お父さまといい、晶さまといい。\nわたくしはどうも、大事なものを預かることが多いように思いますね。』=...Cha và Akira-sama. Em nghĩ em có xu hướng chăm sóc những thứ quan trọng với mình
+『晶さまから託された、大切なプログラム……\n必ずや、主さまにお届けいたします。』=『Một chương trình quý giá được Akira-sama giao phó cho em... Em sẽ chuyển nó cho anh, Master』
+『……お父さまといい、晶さまといい。\nわたくしはどうも、大事なものを預かることが多いように思いますね。』=『...Cha và Akira-sama. Em nghĩ em có xu hướng chăm sóc những thứ quan trọng với mình』
 『──そう。\nキミにとって、そしてアタシたちにとって、\nと～っても大事なものさ。』=『Đúng vậy. Vì cậu, vì chúng tớ, điều này cực kỳ quan trọng.』
-『ロストした人の魂を、元の身体に戻す蘇生魔法。\nコンプレッションデータをアバター状態にするプログラム。\nまあ要するに──』=Ma thuật hồi sinh đưa linh hồn đã mất trở về thể xác ban đầu. Một chương trình đưa dữ liệu nén vào trạng thái avatar. Nói đơn giản thì, ⁇
-『“解凍ソフトの、超すごい版”みたいな感じかな。』=Giống như một phiên bản siêu đỉnh của phần mềm解冻 (giải đông)
+『ロストした人の魂を、元の身体に戻す蘇生魔法。\nコンプレッションデータをアバター状態にするプログラム。\nまあ要するに──』=『Ma thuật hồi sinh đưa linh hồn đã mất trở về thể xác ban đầu. Một chương trình đưa dữ liệu nén vào trạng thái avatar. Nói đơn giản thì,──』
+『“解凍ソフトの、超すごい版”みたいな感じかな。』=『Giống như một phiên bản siêu đỉnh của phần mềm解冻 (giải đông)』
 よ、良かった……\n……ですが……=Th-Thật tốt quá... Nhưng...
 ──傀儡の糸を切ったところで、状況は何も変わらぬわ！\nその程度の冷気など、忽ちのうちに燃やし尽くしてくれる……！=-Cắt đứt sợi dây marionette cũng chẳng thay đổi được gì! Lượng không khí lạnh đó sẽ đốt cháy cậu thành tro trong tích tắc...!
 いくらプリンセスフォームだからって、\nあいつ一人じゃ、ムチャもイイトコだわ……！\n助けに、行かないと……！=Chỉ vì cô ấy ở dạng công chúa chứ không có nghĩa là cô ấy có thể tự làm được...! Mình phải đi cứu cô ấy...!
@@ -56,10 +56,10 @@ r:"^魔蜘の金糸獲得まで　([0-9/])+ \(本日の残り獲得可能数：(
 えっ、ホマレさん！？\nそれに、大丈夫って──=Hả? Homare-san?! Và chị nói sẽ ổn mà!
 『ふふっ。\nみんなの仲間が、今そっちに向かってるから～』=He he. Bạn bè của mọi người đang trên đường đến đó rồi~
 仲間、って……！？=Bạn bè...?!
-──ぴいぃぃぃ～～～～っ！！！=⁇ Piiiiiiiiii!!!
-──ナーナさんっ？=-Nana-san?
+──ぴいぃぃぃ～～～～っ！！！=──Piiiiiiiiii!!!
+──ナーナさんっ？=-Naana-san?
 はぁはぁっ……やっと着いた～\nって！！！\nなにあのおっきいクモ～～～ッ！？！=*thở dốc*... Cuối cùng cũng đến được rồi!!! Con nhện khổng lồ kia là sao vậy?!
-ナーナさま、危険です！\nどうかお下がりください……！=Tiểu thư Nana, nguy hiểm lắm! Xin hãy lùi lại...!
+ナーナさま、危険です！\nどうかお下がりください……！=Tiểu thư Naana, nguy hiểm lắm! Xin hãy lùi lại...!
 てかあんた、なにしにきたのよ……！？=Khoan, mục đích của cậu đến đây là gì...!?
 えっと……えっと。\nナーナ、よわっぴいウサギさんだけど……\nでもでも……お友だちを、運ぶくらいはできるからっ──=Ưm... Ưm. Nahna, đây là thỏ bông xù... Nhưng, nhưng... Em ít nhất cũng có thể mang bạn bè theo~
 おねがい！\nほーちゃーーーんっ！=Làm ơn! Hoo-chaaan!
@@ -71,12 +71,12 @@ r:"^魔蜘の金糸獲得まで　([0-9/])+ \(本日の残り獲得可能数：(
 助かりました、ホウオウさま！=Cảm ơn, Master Ho-oh!
 おのれっ……！\n権能を失くした鶏肋風情がっ……！=Nguyền rủa các ngươi...! Các đốt xương gà đã mất sức mạnh...!
 あ、あなたが持ってっちゃった私の権能！\n必ず返してもらいますから！\nやっちゃってください、騎士さんたち～っ！=Ồ, chính ngươi đã lấy sức mạnh của ta! Ta sẽ lấy lại chắc chắn! Làm đi, Kishi-san!
-ありがとうございます、ほーちゃん！　ナーナちゃん！\nおかげでまた、全力全開で戦えますっ！\nいいえ──=Cảm ơn nhiều lắm, Ho-chan! Nana! Nhờ có các cậu, mình lại có thể chiến đấu với đầy đủ sức mạnh rồi! Nô~
+ありがとうございます、ほーちゃん！　ナーナちゃん！\nおかげでまた、全力全開で戦えますっ！\nいいえ──=Cảm ơn nhiều lắm, Ho-chan! Naana! Nhờ có các cậu, mình lại có thể chiến đấu với đầy đủ sức mạnh rồi! Nô~
 シェフィちゃんが、戻ってきてくれたんですから！\nさっきまでのわたしたちとは、一味も二味も違いますよっ！！=Shepherd, cậu về rồi! Cậu hoàn toàn khác chúng tớ!
-私が眠っているあいだに、頼もしい仲間がたくさん増えたみたいね。\nぜひ紹介してもらいたいけど、まずは──=Trong lúc mình ngủ, có vẻ cậu đã kết được nhiều bạn đáng tin cậy. Mình muốn được giới thiệu với họ, nhưng trước tiên ⁇
+私が眠っているあいだに、頼もしい仲間がたくさん増えたみたいね。\nぜひ紹介してもらいたいけど、まずは──=Trong lúc mình ngủ, có vẻ cậu đã kết được nhiều bạn đáng tin cậy. Mình muốn được giới thiệu với họ, nhưng trước tiên──
 必ず、この戦いに勝利しましょう！=Hãy để chúng ta giành chiến thắng trong trận chiến này, bất cứ điều gì xảy ra!
 プレシアちゃんっ……？=Precia...?
-──シェフィちゃんっ！！=⁇ Sheffy!!
+──シェフィちゃんっ！！=──Sheffy!!
 はっはっはっ……！=Ha ha ha...!
 シェフィちゃんっ……！！=Sheffy...!!
 ……ただいま、おに──いっ！？=...Anh về rồi, onii?!
@@ -86,7 +86,7 @@ r:"^魔蜘の金糸獲得まで　([0-9/])+ \(本日の残り獲得可能数：(
 今更そんな小娘一人助けたところで！=Đã quá muộn để cứu một cô bé như thế rồi!
 やってみなくちゃわからないわ！=Mình sẽ biết khi thử!
 貴様も、我が傀儡となるが良い！=Cậu cũng sẽ trở thành con rối của ta!
-──はあああっ！=⁇ Haaaaah!
+──はあああっ！=──Haaaaah!
 行って！=Lên! Lên!
 
 

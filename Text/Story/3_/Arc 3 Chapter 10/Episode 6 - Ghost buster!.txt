@@ -1,5 +1,5 @@
 ゴーストバスター！=Bắt Ma!
-{playername}たちは過去に倒したはずの魔物やゴウシンらの幽霊を、合流した\nコッコロたちと共に撃退する。一方でペコリーヌとリリはサツキと、キャ\nルとプレシアはユキノと遭遇し危機に陥るのだった。={playername} và những người khác cùng Kokkoro và những người đã tham gia đuổi bắt các con ma của quái vật và Goushin, những kẻ họ đã đánh bại trong quá khứ. Trong lúc đó, Pecorine và Riri gặp Satsuki và rơi vào nguy hiểm, và Kyaru và Presia gặp Yukino, cũng phát hiện mình trong một cuộc khủng hoảng.
+{playername}たちは過去に倒したはずの魔物やゴウシンらの幽霊を、合流した\nコッコロたちと共に撃退する。一方でペコリーヌとリリはサツキと、キャ\nルとプレシアはユキノと遭遇し危機に陥るのだった。={playername} và những người khác cùng Kokkoro và những người đã tham gia đuổi bắt các con ma của quái vật và Goushin, những kẻ họ đã đánh bại trong quá khứ. Trong lúc đó, Pecorine và Lily gặp Satsuki và rơi vào nguy hiểm, và Kyaru và Precia gặp Yukino, cũng phát hiện mình trong một cuộc khủng hoảng.
 一方。\nジオ・ニヴルヘルの湿地帯にて、怪しい霧の中に閉じ込められた\n{playername}たちは……=Trong lúc đó.\nỞ đầm lầy Gio Niflhel,\n{playername} và những người khác bị mắc kẹt trong một làn sương đáng ngờ...
 魔物の幽霊……なのか！？=Các con ma của quái vật...?!
 ……！\nこれって……=...!\nĐây là...
@@ -122,7 +122,7 @@
 そちらにいらっしゃるのは……\nノウェムさまに、オクトーさまでございますね。\nご無沙汰しております。=Những người kia là...\nTiểu thư Novem và ông Octo, phải không?\nĐã lâu rồi.
 よっ！\nご主人様と合流できてよかったなオマエ。=Yo!\nThật tuyệt khi cậu có thể đoàn tụ với chủ nhân.
 はい。\nですがまだこれから、ペコリーヌさまやキャルさまたちを\nお捜ししなくてはなりませんが……=Vâng. Đúng vậy, nhưng từ điểm này trở đi,\nchúng ta phải tìm kiếm Tiểu thư Pecorine và Tiểu thư Kyaru...
-リリちゃんやプレシアちゃん、\nハッピーちゃんにオニギリちゃんもですね。\nみんな無事だといいんですけど……=Riri-chan, Precia-chan, và Happy-chan với Onigiri-chan nữa.\nHy vọng mọi người đều bình an...
+リリちゃんやプレシアちゃん、\nハッピーちゃんにオニギリちゃんもですね。\nみんな無事だといいんですけど……=Lily-chan, Precia-chan, và Happy-chan với Onigiri-chan nữa.\nHy vọng mọi người đều bình an...
 急いで捜しに行きましょう。\n霧も晴れたみたいだしね。=Hãy nhanh lên và đi tìm.\nCó vẻ như sương mù đã tan.
 あ、ホントだ。\n霧がなくなってる……\n幽霊たちを倒したからかな？=Ồ, cậu nói đúng.\nSương đã tan rồi...\nCó lẽ là vì chúng ta đã đánh bại ma quỷ chăng?
 ……あの霧の原因とか、幽霊たちが現れた原因とか。\nもしかしたら、ゴウシン議長の怨念のせいかもって思ったけど……\nどうも、違うみたいだね。=......Nguyên nhân của lớp sương đó, hay lý do tại sao ma quỷ xuất hiện.\nTôi từng nghĩ có thể là oán khí của Chủ tịch Gorschin, nhưng.....\nHóa ra không phải vậy.
@@ -168,12 +168,12 @@
 ま、しばらくはこのまま腹芸を続けるしかないかしら。\n頼りないウチのお姫様を鍛えるには、これくらいの荒療治が必要だし。\n……それでも、ダメそうなら──=Ừ, bây giờ, tôi đoán tôi sẽ phải tiếp tục trò đóng kịch này.\nĐể rèn luyện công chúa không đáng tin của chúng ta, loại tình yêu khắc nghiệt này là cần thiết.\n... Nếu vẫn không hiệu quả, thì──
 『では引き続き、よろしくお願いします。\nああ、そうそう──』='Vậy thì, tôi mong được làm việc với cô tiếp tục từ đây.\nÀ, nhân tiện──'
 『貴女のお仲間──雪女と鬼の娘は、優秀ですね。\nこちらの依頼をきちんと遂行して。\n「私たちの敵」の一部を、捕らえたようですよ』='Đồng đội của cô──Yukino và Cô gái Quỷ, khá giỏi đấy.\nHọ đã thực hiện yêu cầu của chúng ta đúng cách.\nHọ dường như đã bắt giữ một số "kẻ thù của chúng ta".'
-少し前──\n{playername}と離れ離れになったペコリーヌとリリは、\n広大な砂漠をあてもなく進んでいた。=Một lúc trước──Pecorine và Riri,\nnhững người đã bị tách khỏi {playername},\nđang lang thang vô định qua sa mạc rộng lớn.
+少し前──\n{playername}と離れ離れになったペコリーヌとリリは、\n広大な砂漠をあてもなく進んでいた。=Một lúc trước──Pecorine và Lily,\nnhững người đã bị tách khỏi {playername},\nđang lang thang vô định qua sa mạc rộng lớn.
 目印も、オアシスも、おいしそうな魔物も……\nなんにもないです……\nこの砂漠、広すぎです～……=Không có điểm nhận diện, không có ốc đảo, thậm chí không có quái vật ngon nào...\nỞ đây không có gì cả... \nSa mạc này thật quá rộng lớn~...
 はい……まさに空々漠々、広大無辺でございます。\n砂が細かくて、大変歩きにくいですし……=Vâng... Nó thực sự rộng lớn và bao la, với phạm vi vô tận.\nCát mịn quá, rất khó để đi qua...
 しかも……今まさに、空中の裂け目から砂が降ってきております。\nこのような光景は、寡聞にして存じ上げません。=Hơn nữa... Ngay bây giờ, cát đang rơi từ khe hở trên trời.\nQuang cảnh như vậy, tôi không biết đến nó trong kiến thức hạn chế của mình.
 そうですね……\nエルピス島の砂漠も暑くて広くて大変でしたけど。\nここは寒くて、食べ物が少なくて……ほんとに大変です。=Đúng vậy...\nSa mạc của Đảo Elpis nóng, rộng và thử thách, nhưng...\nỞ đây trời lạnh, ít đồ ăn... thật khó khăn.
-それに……\nリリちゃん、気付いてますか？=Và...\nRiri-chan, cô có để ý không?
+それに……\nリリちゃん、気付いてますか？=Và...\nLily-chan, cô có để ý không?
 この砂漠の砂みたいなの……ぜんぶ、骨ですよ。=Những thứ này trông như cát sa mạc...\nToàn xương.
 え、ええっ……！？\n本当なのですか、ペコリーヌ様っ……=Ơ-Ơ...!?\nĐúng vậy sao, Cô Pecorine...
 はい。とっても細かく砕かれちゃってるので、\n獣のものか、人間のものか、魔物のものか\nあるいは全部が混ざったものか……分かりませんけどね。=Vâng. Vì nó được nghiền rất mịn,\nem không phân biệt được là của thú, người, quái vật,\nhay có lẽ là hỗn hợp tất cả chúng...
@@ -188,7 +188,7 @@
 ……異世界から来た姫ってのは、手前だな。=......Cô là công chúa từ thế giới khác, phải không?
 俺の棒っきれが、用があるっつうんでな。\n──ちっとツラ貸してくんな。=Gậy của ta có chuyện cần làm,\n──đưa mặt ngươi ra đây một chút.
 こ、この方は……？=K-Kia là người nào...?
-分かりませんけど……敵意全開って感じですね。\nお腹はペコペコですけど、がんばりましょうリリちゃん……！=Em không biết, nhưng... cảm giác họ đầy thù địch.\nEm đói lắm rồi, nhưng cố lên nhé, Riri-chan...!
+分かりませんけど……敵意全開って感じですね。\nお腹はペコペコですけど、がんばりましょうリリちゃん……！=Em không biết, nhưng... cảm giác họ đầy thù địch.\nEm đói lắm rồi, nhưng cố lên nhé, Lily-chan...!
 ──行くぜ。=Đi thôi.
 ……そして、さらに少し前。\nジオ・ニヴルヘルの久遠氷河にて、負傷したオニギリちゃんを守りつつ\nゾンビの群れと戦っていたキャルとプレシアだったが……=......Và rồi, một chút trước đó. Tại Sông Băng Vĩnh Cửu Gio Nivlhel,\nKyaru và Precia đang chiến đấu với một đàn xác sống\nđể bảo vệ Onigiri-chan bị thương......
 うおおぉぉー=Whoooooaaa!

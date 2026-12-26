@@ -7,7 +7,7 @@ Chapter Titles
 
 Chapter 4
 ──レディ・アラクネ。\nジオ・ゲヘナの掌握と破壊を目論む六凶・魔蜘は、\n{playername}たちに幾重もの罠を仕掛け、絡め取ろうとする。=...Tiểu thư Arachne. Một trong Sáu Ác Nhân, Bàn Tay Phép Thuật, người âm mưu chiếm đoạt và phá hủy Gio Gehenna. Cô ấy đã thiết lập nhiều lớp bẫy cho {playername} và bạn bè của cậu ấy, cố gắng quấn lấy họ.
-民を護ることに専念していたネフィ＝ネラを不意打ちで排除すると、\nペコリーヌたちに傀儡の糸を仕掛け同士討ちさせるアラクネ。\nさらには──=Sau khi đột ngột loại bỏ Nephy Nella, người tận tụy bảo vệ người dân của mình, Arachne đã giăng dây con rối lên Pecorine và những người khác, khiến họ đánh nhau với nhau. Hơn nữa...
+民を護ることに専念していたネフィ＝ネラを不意打ちで排除すると、\nペコリーヌたちに傀儡の糸を仕掛け同士討ちさせるアラクネ。\nさらには──=Sau khi đột ngột loại bỏ Nephi Nella, người tận tụy bảo vệ người dân của mình, Arachne đã giăng dây con rối lên Pecorine và những người khác, khiến họ đánh nhau với nhau. Hơn nữa...
 氷像に閉じ込められていたシェフィの魂が、\n粉々に砕かれた。=Lin hồn của Sheffy, bị mắc kẹt trong bức tượng băng, đã vỡ vụn thành từng mảnh.
 ──誰もがそう思った時、\n{playername}は模索路晶からコッコロを通じて渡されていた\n『蘇生プログラム』を使用する。そして──=...Ngay khi mọi người nghĩ rằng mọi thứ đã kết thúc, {playername} đã sử dụng "Chương Trình Sinh Hồi" đã được Akira Mosakuji trao cho cậu ấy thông qua Kokkoro. Và rồi...
 皆さんに、癒しの加護を！\nそ～れ！=Chúc cho tất cả các người nhận được phước lành chữa lành! Nhận lấy cái này!
@@ -36,12 +36,12 @@ Chapter 4
 ぶぅ！=Buu?
 うんうん♪\nよかったね、よかったねっ──=Ừ, ừ♪ Tuyệt quá, rất tốt~
 ……はぁああぁぁ～……=...Haaaaahhh...
-ナーナさんっ！？\nどこか、ケガでもっ……=Nana-san!? Có chỗ nào bị thương không...?
+ナーナさんっ！？\nどこか、ケガでもっ……=Naana-san!? Có chỗ nào bị thương không...?
 あ、あはは……\nそっ、そーゆうワケじゃないんだけどぉ……=A-Ahaha... Kh-Không phải như vậy...
-ナーナさん、安堵のあまり腰が抜けてしまったようですね。\n無理もありません。=Có vẻ Nana-san đã mất thăng bằng do sự nhẹ nhõm vì kết cục như vậy. ...Tôi không thể trách cô ấy về điều đó.
+ナーナさん、安堵のあまり腰が抜けてしまったようですね。\n無理もありません。=Có vẻ Naana-san đã mất thăng bằng do sự nhẹ nhõm vì kết cục như vậy. ...Tôi không thể trách cô ấy về điều đó.
 ほーちゃん様。\n先ほどは、大変助かりました。\nあの癒しの御加護のお陰で、最後までアラクネと戦うことができました。=Tiểu thư Ho-chan. Chị thực sự đã cứu chúng tôi khỏi tình thế nguy hiểm trước đó. Nhờ phước lành chữa lành của chị, chúng tôi đã có thể chiến đấu với Tiểu thư Arachne đến tận cuối cùng.
 なんのなんの。私は恩返しをしたまでのこと。\nしかし……\n……今ので、溜めていた神力はすべて使い果たしてしまったようです。=Không có gì, không có gì. Đó chỉ là sự đền đáp cho những gì cậu đã làm! Nhưng... có vẻ tôi lại đã dùng hết toàn bộ thần lực tích lũy được cho đến giờ.
-ですが……皆さんのところにたどり着くまで、力を温存できたのは\nナーナさんが恐怖を堪え、アラクネの糸を避けて運んでくれたからです。\n大変良い働きでした。褒めてつかわしますよ。=Nói thì... tôi chỉ có thể giữ được sức mạnh cho đến khi gặp mọi người vì Nana ở đây đã chịu đựng được nỗi sợ hãi và tránh được sợi chỉ của Arachne một cách dễ dàng. Cô đã làm rất tốt, Nana. Tôi sẽ khen cô về điều đó.
+ですが……皆さんのところにたどり着くまで、力を温存できたのは\nナーナさんが恐怖を堪え、アラクネの糸を避けて運んでくれたからです。\n大変良い働きでした。褒めてつかわしますよ。=Nói thì... tôi chỉ có thể giữ được sức mạnh cho đến khi gặp mọi người vì Naana ở đây đã chịu đựng được nỗi sợ hãi và tránh được sợi chỉ của Arachne một cách dễ dàng. Cô đã làm rất tốt, Naana. Tôi sẽ khen cô về điều đó.
 えへへ……\nあ、ありがとぉ～……=Ehehe... C-Cảm ơn...
 おっとそうです！\nアラクネから、少しでも力を取り返さなくっちゃ！\n皆さんに、私を手伝う権利を──=Ồ, nhắc mới nhớ! Tôi cần đảm bảo lấy lại một phần sức mạnh đã mất từ Arachne giờ cô ta đã bị đánh bại! Mọi người, tôi sẽ cho phép các người quyền giúp đỡ tôi và...
 ……ほーちゃんさん。\nちょっとだけ、待ってあげてください。\n今はお兄さんたち、やっと念願が叶ったところなんですから。=...Hoo-chan. Hãy chờ một chút. Ngay bây giờ... ước nguyện mà Onii-san và bạn bè của cậu ấy đã mang theo bấy lâu cuối cùng đã trở thành sự thật...
@@ -83,7 +83,7 @@ Chapter 4
 えっ？　えっと……お、王家の装備を奪おうとしたり。\nバンディシャーク号でお城を砲撃したり。\n魔物と戦っているところに乱入したり、温泉で勝負したりとか……=Hả? Ưm... Chúng em đã cố gắng đánh cắp các trang bị hoàng gia khác nhau. Chúng em đã bắn pháo vào các lâu đài bằng Bandyshark. Chúng em xông vào khi các cậu đang chiến đấu với quái vật, và chúng em có một cuộc thi đấu tại suối nước nóng ở đây...
 ……あらためて考えると、とんでもないというか。\n開いた口が塞がりませんね……=...Nhắc mới nhớ, tất cả những việc đó nghe thật kinh khủng. Em cũng không biết nói gì...
 うﾞっ！\nすみませんすみませんっ、……でも……=Ơi! Em xin lỗi, em thực sự rất xin lỗi... Tuy nhiên...
-……リリさんたちの言うとおり。\n今回の姉さんが、いつもと違うっていうのは……わたしも思ってて。\nいつも好き勝手する姉さんが、誰かの命令に従うだなんて……=...Đúng như Riri và Quria vừa nói. Em cũng nghĩ rằng lần này Chị lớn khác với thường ngày. Chị lớn luôn làm bất cứ điều gì mình muốn, nhưng đột nhiên cô ấy bắt đầu tuân theo mệnh lệnh của người khác...
+……リリさんたちの言うとおり。\n今回の姉さんが、いつもと違うっていうのは……わたしも思ってて。\nいつも好き勝手する姉さんが、誰かの命令に従うだなんて……=...Đúng như Lily và Quria vừa nói. Em cũng nghĩ rằng lần này Chị lớn khác với thường ngày. Chị lớn luôn làm bất cứ điều gì mình muốn, nhưng đột nhiên cô ấy bắt đầu tuân theo mệnh lệnh của người khác...
 ……もう、教えてくれてもいいよね？\n何があったの？　姉さん。=...Bây giờ cô có thể nói cho chúng tôi biết rồi, phải không? Chuyện gì đã xảy ra với cô, Chị lớn?
 弁明など聞くつもりはない。\n我を出し抜こうとしたならば──=Tôi không có ý định nghe những lời biện minh của cô. Nếu cô cố gắng lừa tôi...
 直ちにお前の妹たちを、我が爪で引き裂いてくれようぞ。\n熟れた柘榴の如くになア。\nクカカカッ──=Tôi sẽ xé các chị của cô ra bằng vuốt ngay bây giờ. Giống như những quả lựu chín mọng. Kukakaka~
@@ -93,20 +93,20 @@ Chapter 4
 ──たとえ、どんな理由にせよ。\n貴方たちを許すわけにはいきません。=...Lý do không thực sự quan trọng. Các cô gái KHÔNG THỂ được tha thứ.
 アネモネ様……=Tiểu thư Anemone...
 人的な被害は、最小限に済んだみたいですが──\n媛がいなければ、最初に同士討ちを仕掛けられた時点で\n全滅していたかもです。=Có vẻ như thương vong về người được giữ ở mức tối thiểu, nhưng nếu không có Công chúa... chúng ta có thể đã bị tiêu diệt hoàn toàn ngay lần đầu tiên chúng ta cố giết lẫn nhau.
-この方々にも、何やら事情はあったかもしれませんが。\nネフィ＝ネラさんもやられてしまったようですしね……=Thật là những cô gái đó có thể đã có hoàn cảnh của mình, tuy nhiên với việc Nephy Nella bị giết một cách dễ dàng như vậy...
+この方々にも、何やら事情はあったかもしれませんが。\nネフィ＝ネラさんもやられてしまったようですしね……=Thật là những cô gái đó có thể đã có hoàn cảnh của mình, tuy nhiên với việc Nephi Nella bị giết một cách dễ dàng như vậy...
 え～っ！！\nネラちゃん、やられちゃったの～っ！！？=EEEEEHHHHHHH?! HỌ THẬSỰ GIẾT NELLA-CHAN RỒI HẢ?!
 ネラさん……=Nella-san...
 なんともはや。\n惜しい人物を亡くしたものよ喃。=Ôi, thật là một sự xấu hổ lớn. Một cảm giác mất mát lớn đối với một nhân vật vĩ đại rất thân thiết với cô.
 「ぴゃあぁっ！？」\n「ぴよぉぉっ！？」=""PYAAAAAHH?!"" ""PIYOHHHHHH?!""
 ──媛。\nご無事ですか。=...Công chúa. Vậy cô vẫn ổn.
 無事などでありんせん。\n華氏一万余にも耐える我が身が、物の見事に全身大火傷の有様。\n今ようやっと、蘇生が叶った次第也。=Tôi không dám nói như vậy. Cơ thể tôi, vốn có thể chịu được nhiệt độ trên 10.000 độ Fahrenheit, đã bị bỏng rộng khắp. Tôi vừa mới tự hồi sinh xong.
-良かった～～！\nネフィ＝ネラさんが死んじゃってたら、\nジオ・ゲヘナも大変なことになっちゃってましたからね。=May quá! Nếu cô thực sự chết, Nephy Nella, Gio Gehenna sẽ gặp rắc rối to.
+良かった～～！\nネフィ＝ネラさんが死んじゃってたら、\nジオ・ゲヘナも大変なことになっちゃってましたからね。=May quá! Nếu cô thực sự chết, Nephi Nella, Gio Gehenna sẽ gặp rắc rối to.
 ペコリーヌ姫、騎士殿や皆様も。\n斯様な不始末を晒して仕舞い、誠に相済みませぬ。\nそれと──=Công chúa Pecorine, Đức Hiệp Sĩ, và tất cả mọi người. Tôi thực sự xin lỗi vì đã khiến các vị trải qua những hành vi sai trái của tôi. Và còn...
 モネや？\nわっちが弑されたと思い、心配したかえ？=Mone? Cô thực sự tin rằng tôi bị giết? Cô đã lo lắng phải không?
 ──……してません。\nいえ、少し……しましたけど──=......Tôi không. Không. Có lẽ tôi có...... chỉ một chút thôi.
 不意を突かれたとしたって──\nちょっと動きを止められるくらいが、せいぜいで。\n媛が本当に負けるとは──思ってませんでしたから。=Ngay cả khi cô bị bất ngờ như vậy... Thông thường cô chỉ sẽ dừng lại tức thời. Tối đa thôi. Tôi chưa bao giờ nghĩ rằng cô sẽ bị đánh bại như vậy, Công chúa.
 否々。\nあわや負ける所であったよ……\nお前さまらに万一あらば、其れ即ち、わっちの敗着に外ならぬ故。=Không, không. Tôi thực sự đã suýt thua... Nếu có điều gì xảy ra với tất cả các vị, tôi cũng như đã bị đánh bại rồi.
-……そういえば。\nカレイドフェニックスの暴走した際も、ネフィ＝ネラさまは\nわたくしたちや臣民のみなさまを守るために力を使っておられましたね。=...Nhớ lại thì, khi Kaleido Phoenix phát điên, Ngài Nephy-Nella đã dùng sức mạnh để bảo vệ chúng tôi và tất cả thuộc hạ của ngài.
+……そういえば。\nカレイドフェニックスの暴走した際も、ネフィ＝ネラさまは\nわたくしたちや臣民のみなさまを守るために力を使っておられましたね。=...Nhớ lại thì, khi Kaleido Phoenix phát điên, Ngài Nephi-Nella đã dùng sức mạnh để bảo vệ chúng tôi và tất cả thuộc hạ của ngài.
 得てして攻め入るよりも、守り庇う方が難きもの。\n此度は先手を打たれ、敵の本陣が判りかねたのもありまするが。\nかてて加えて──=Thường thì việc phòng thủ và bảo vệ khó hơn tấn công. Lần này, chúng ta bị bất ngờ và không thể xác định vị trí trại chính của kẻ thù. Dù sao thì...
 一度喪はれし掌中の珠を、再び取り戻すなど。\n如何にわっちといえど、叶う仕儀にはありんせん。=Để lấy lại một viên ngọc đã từng mất trong lòng bàn tay... Dù mạnh mẽ đến đâu, đó cũng không phải thứ có thể dễ dàng đạt được.
 而して──\nシェフィ殿、と申されました喃。\n無事に黄泉返りを遂げられましたこと、嬉しく思いまする。=Về một chủ đề tương tự... Tôi tin là Ngài Sheffy. Tôi rất vui khi thấy ngài đã có thể trở về an toàn từ tận đáy cõi âm.
@@ -135,7 +135,7 @@ Chapter 4
 シェフィちゃんお帰りパーティー！\nですから☆=Đó là một món ăn trên bàn tiệc chào mừng Sheffy trở về! Đó là lý do☆
 ……ふふっ。いつも通りね、ペコリーヌさん。\nそれじゃ、お言葉に甘えさせてもらっちゃおうかしら。\n聞きたいことも、いっぱいあるし。=...Hehe. Pecorine, cô thực sự chưa bao giờ thay đổi. Vậy thì, tôi nghĩ tôi sẽ nhận lời đề nghị của cô. Có nhiều chuyện tôi muốn hỏi cô.
 えんかい。\nかんげい。=Chào mừng. Tiệc.
-それならわたしたちも、お料理いっぱい頑張ります♪\n……いいですか？　ネフィ＝ネラさん。=Trong trường hợp đó, chúng tôi cũng sẽ giúp đỡ phần việc nấu nướng♪ ...Điều đó ổn với ngài, Thưa Ngài Nephy Nella?
+それならわたしたちも、お料理いっぱい頑張ります♪\n……いいですか？　ネフィ＝ネラさん。=Trong trường hợp đó, chúng tôi cũng sẽ giúp đỡ phần việc nấu nướng♪ ...Điều đó ổn với ngài, Thưa Ngài Nephi Nella?
 勿論であり申す。\n元より会議の後には、盛大なる晩餐を執り行う腹積もりでありますれば。=Tất nhiên. Chúng tôi đã lên kế hoạch tổ chức một bữa tiệc lớn sau cuộc họp xuyên thế giới.
 ありがとうございます☆\nそれじゃあ行きましょう、シェフィちゃん！　みなさん！=Cảm ơn rất nhiều☆ Vậy thì đi thôi, Sheffy! Mọi người!
 「ええ！」\n「はいっ♪」="Được!"  "Được♪"
@@ -150,7 +150,7 @@ New Titlecards
 Player Prompts
 許してあげようかな……=Có lẽ tôi sẽ tha thứ cho cô...
 許さない。=Tôi sẽ không tha thứ cho cô.
-ネフィ＝ネラさん！？=Nephy Nella?!
+ネフィ＝ネラさん！？=Nephi Nella?!
 
 Cutscene
 え、っと……=Ừm, thì...
@@ -214,7 +214,7 @@ Chapter 5
 一方──\nジオ・ゲヘナの鬼岩城塞では、\n勝利を記念する盛大な宴が行われていた。=Trong khi đó, tại Demon's Foot Fortress của Gio Gehenna, một bữa tiệc lớn được tổ chức để kỷ niệm chiến thắng gần đây.
 かんぱーーーいっ！=CỐC CỐC!
 わ～っ！\nはちみつドリンクっていうの、おいし～っ♪=Ồ! Đồ uống làm từ mật ong NGON QUÁ TRỜI! ♪
-ナーナさん、私にも一口っ……\nそちらを飲んだら、とっても神力が回復しそうな気がするので……！=Nana-san, để tôi uống một ngụm nữa... Nếu tôi uống, tôi cảm thấy thần lực của mình sẽ được phục hồi rất nhiều...!
+ナーナさん、私にも一口っ……\nそちらを飲んだら、とっても神力が回復しそうな気がするので……！=Naana-san, để tôi uống một ngụm nữa... Nếu tôi uống, tôi cảm thấy thần lực của mình sẽ được phục hồi rất nhiều...!
 ……ふぅ。\nこの甘さ……辛さとは正反対の、慣れ親しんだ味。\n染みわたります。本当に……=...Phew. Vị ngọt này... trái ngược với vị cay, một vị quen thuộc. Nó thấm vào trái tim tôi. Thật sự...
 えへへっ♪　姫さまの無事を伝えるために、ジオ・テオゴニアまで\nひとっ飛びして。ついでにいろいろ食べ物を持ってきましたからっ！\nささっ、シェフィさんもどうぞっ♪=Ehehe♪ Tôi bay hẳn đến Gio Teogonia để thông báo cho mọi người rằng Nàng công chúa an toàn. Và nhân tiện, tôi cũng mang về tất cả đồ ăn mà tôi có thể tìm thấy! Nào, Sheffy, cậu cũng có thể ăn một chút♪
 どうもありがとう。\nえっと……クローチェさん、だったかしら？=Cảm ơn rất nhiều. Ưm... Croce, phải không?
@@ -227,7 +227,7 @@ Chapter 5
 ふむ──であれば、わっちが。\n身体を分離させる程度の手妻、朝駆の駄賃に在り申す。=Hừm... Trong trường hợp đó, tôi sẽ làm vậy. Mẹo tách cơ thể tôi thành các phần rất đơn giản.
 ──張り合わないでください、媛。\nはしゃぎすぎです。=...Xin đừng coi đây là cuộc thi đua, Công chúa. Công chúa đang hào hứng quá.
 何をか言わんや、モネ。\n燥ぎもするというものよ。\n騎士殿の御家族を取り戻し、こうして宴に招くことが出来たのだから喃。=Đừng phá bữa tiệc thế, Mone. Tôi rất vui. Tôi mừng vì chúng ta đã lấy lại được gia đình của hiệp sĩ và cuối cùng cũng mời họ tất cả đến một trong những bữa tiệc của chúng ta.
-ネフィ＝ネラさん……ってお呼びして、いいのかしら。\nこちらこそ、本当にありがとうございました。\n国をあげて協力してくれたって、ペコリーヌさんたちから聞いたわ。=Nephy-Nella... Tôi tự hỏi có ổn không khi thân mật với cô như vậy. Tôi mới là người nên cảm ơn cô. Tôi nghe Pecorine và những người khác kể về việc cô và đất nước cô đã giúp đỡ họ bao nhiêu.
+ネフィ＝ネラさん……ってお呼びして、いいのかしら。\nこちらこそ、本当にありがとうございました。\n国をあげて協力してくれたって、ペコリーヌさんたちから聞いたわ。=Nephi-Nella... Tôi tự hỏi có ổn không khi thân mật với cô như vậy. Tôi mới là người nên cảm ơn cô. Tôi nghe Pecorine và những người khác kể về việc cô và đất nước cô đã giúp đỡ họ bao nhiêu.
 礼になど、及びませぬよ。\nペコリーヌ姫や騎士殿には恩義あり、盟約もありますれば。\nなかんずく──=Không cần phải lịch sự hay cảm ơn tôi. Tôi mới là người nợ Công chúa Pecorine và Chủ tướng Hiệp sĩ, hơn nữa chúng ta cũng vừa ký kết một hiệp ước. Nhưng trên hết...
 わっち個人としても。\nお前さまの如き、素直で愛らしき子を救い出せたこと\n誠に嬉しく思いまする也。=Về cá nhân, tôi thực sự rất vui vì đã có thể cứu một đứa trẻ trung thực, đáng yêu như cô.
 えっ？\nあ、ありがとう……？=Hả? C-Cảm ơn...?
@@ -265,7 +265,7 @@ Chapter 5
 お兄の。\nいもうと、どうし。\nなので。=Cô là chị của Onii. Chính vì thế. Cho nên...
 お兄……ひょっとして、{playername}のこと？\nわ、私は別に、妹っていうわけじゃ……="Onii"... cô đang nói về {playername} ư? T-Tôi không phải là em gái thật của anh ấy...
 あと。\nたんまつ、どうし。\nなので。=Nữa. Mọi người khác. Ra chào đi.
-……シェフィさま。\nあらためまして……【アルターメイデン】のギルドマスター\nリリと申します。=...Nữ sĩ Sheffy. Cho phép tôi giới thiệu lại một lần nữa... Tên tôi là Riri, guild master của Alter Maiden.
+……シェフィさま。\nあらためまして……【アルターメイデン】のギルドマスター\nリリと申します。=...Nữ sĩ Sheffy. Cho phép tôi giới thiệu lại một lần nữa... Tên tôi là Lily, guild master của Alter Maiden.
 同じく、クリアです。\nわたしたちは……えっと。\nこの姿を見てもらうのが早いと思うんですけど……=Tương tự, tên tôi là Quria. Còn về chúng tôi... Ừm... Tôi nghĩ sẽ nhanh hơn nếu cô thấy chúng tôi ở dạng khác...
 っ……！　そう、だったのね。\n私も黒い天使のシャドウと戦ったから、よく覚えてる。\n……あなたたちも私と同じ、エリスさんの元『端末』……=...! Ra vậy. Tôi cũng từng chiến đấu với "Black Angel Shadows", nên nhớ rõ lắm. ...Các cô là cựu "Terminal" của Eris, giống hệt tôi...
 ……あ。\nそれじゃあ、この獣人族の子は……=...Ồ. Vậy cô gái người thú này...
@@ -275,7 +275,7 @@ Chapter 5
 ええ、ありがとう……\n……？=Vâng, cảm ơn... Hm...?
 兄様？\nお兄さん？\nひょっとして、やっぱり……{playername}のこと？="Nii-sama"? "Onii-san"? Khi các cô nói thế, các cô đang đề cập đến... {playername}?
 あっ！\nわたくしたちはその、\n敬意と親愛で兄様とお呼びさせていただいているだけで……！=À! Chúng tôi... Ba đứa... chỉ gọi anh ấy là Nii-sama và những cách gì đó tương tự vì sự tôn kính và yêu mến...!
-ふふっ。シェフィさん、おいくつですか？\n──１４歳？　それじゃ、この四人だとリリちゃんが一番上ですね♪\nシェフィさんも、リリちゃんをお姉ちゃんって呼んでいいんですよ？=He he. Sheffy bao nhiêu tuổi rồi?...14 tuổi? Vậy thì trong bốn đứa, Riri-chan vẫn là lớn nhất, đúng không♪? Cô có thể gọi cô ấy là "Chị Riri" nếu muốn, biết đấy.
+ふふっ。シェフィさん、おいくつですか？\n──１４歳？　それじゃ、この四人だとリリちゃんが一番上ですね♪\nシェフィさんも、リリちゃんをお姉ちゃんって呼んでいいんですよ？=He he. Sheffy bao nhiêu tuổi rồi?...14 tuổi? Vậy thì trong bốn đứa, Lily-chan vẫn là lớn nhất, đúng không♪? Cô có thể gọi cô ấy là "Chị Lily" nếu muốn, biết đấy.
 「呼ばないわよっ！？」\n「良くありませんっ……！」="Tôi sẽ không gọi thế!" "Không được đâu..."
 あと。\nハッピー\nちゃん。=Nữa. Đây là Happy-chan.
 ぶっぶぶぅ♪=Bububuu♪
@@ -340,10 +340,10 @@ Chapter 5
 ……た、高笑いしながら走ってきてるあの人も、\nアネモネさんたちの仲間……なのよね？=...Ng-Người đang cười to và chạy tới kia là bạn của cậu đấy, Anemone?
 違います──全然。\nまったく。=Không... Hoàn toàn không phải. Thực tế.
 あっ！\nカノンちゃん～っ♪=À! Kanon-chan~♪
-あぁ～らあらあらお元気そうですわねおたんこナーナさん。\nあたくしのビューティーな背中に不意打ちかけておきながら\nお口からおソース垂らしておディナーなんてイイご身分ですことっ！=Ôi trời, ôi trời, dường như cô đang khỏe re, Nana, thỏ lộn xộn. Ăn đồ ăn sang chảnh như vậy với sốt nhỏ dính trên miệng sau khi cô tấn công phía lưng đẹp đẽ của mình một cách bất ngờ, thật là vô tư!
+あぁ～らあらあらお元気そうですわねおたんこナーナさん。\nあたくしのビューティーな背中に不意打ちかけておきながら\nお口からおソース垂らしておディナーなんてイイご身分ですことっ！=Ôi trời, ôi trời, dường như cô đang khỏe re, Naana, thỏ lộn xộn. Ăn đồ ăn sang chảnh như vậy với sốt nhỏ dính trên miệng sau khi cô tấn công phía lưng đẹp đẽ của mình một cách bất ngờ, thật là vô tư!
 ひぐっ！？\nごめんねごめんねカノンちゃんっ！\n……でもでも、カノンちゃんがしんじゃわなくてホントに良かったぁ──=HIGYUH?! Xin lỗi, em xin lỗi, Kanon-chan! ...Nhưng, em thực sự mừng vì Kanon-chan không chết...
 おナメじゃないですわポンコツウサギが！\nアナタなんかの斧でこのあたくし様がどーにかなっちまうと\n思ってるんですの有り得ませんわおノットですわ斧だけに！=ĐỪNG COI THƯỜNG TA, THỎ NGU NGỐC, VÔ DỤNG! Cô nghĩ một cái rìu như thế sẽ tiêu diệt ta mãi mãi sao? Điều đó là bất khả thi, nó chỉ là một cái rìu, so với sự hoàn hảo của ta!
-そぉぉんなコトよりも！\nどちらにいらっしゃいますの！？\nあたくしやナーナさんを操ってくれたレディ・アラクネは！=QUAN TRỌNG HƠN! Cô ấy đâu?! "Nữ Chủ Arachne" đã điều khiển mình và Nana-san!
+そぉぉんなコトよりも！\nどちらにいらっしゃいますの！？\nあたくしやナーナさんを操ってくれたレディ・アラクネは！=QUAN TRỌNG HƠN! Cô ấy đâu?! "Nữ Chủ Arachne" đã điều khiển mình và Naana-san!
 あたくし様の華麗なるマンティコア流毒殺剣術で、\nおぎゃふんオーマイガッと言わせて差し上げますわ！\n六凶がなんぼのもんじゃいお命とったらあ！　ですわ～っ！=Với Kiếm Thuật Độc Dạng Manticore tuyệt vời của mình, ta sẽ khiến cô ta khóc và cầu xin tha thứ, hét lên "ÔI CHÚA ơi!"! Sẽ là một sự thua lỗi cho Sáu Tên Ác nếu nghĩ một trong số chúng có thể lấy mạng ta, cô biết chứ?! DESUWAAAAA~!
 えっと。\nもう、倒してしまいましたけど……=Ưm... Chúng ta đã đánh bại cô ta rồi, khó...
 勝利の宴に沸く鬼岩城塞に、カノンの絶叫が響き渡った──……=Tiếng hét của Kanon vang vọng khắp Pháo Đài Bàn Chân Quỷ, nơi một bữa tiệc chiến thắng đang được ăn mừng...
@@ -355,7 +355,7 @@ Player Prompts
 ミソラちゃんも会いたがってるよ。=Misora cũng muốn gặp cậu
 
 New Titlecards
-シェフィ・リリ=Sheffy Riri
+シェフィ・リリ=Sheffy Lily
 ミーア=Mia
 
 Chapter 6
@@ -363,7 +363,7 @@ Chapter 6
 はぐはぐっ！\nもぐもぐっ！\nがふがふがぶがぶっ……ぷはぁ！　ですわっ！=Haguhagu! Nhai, nhai! Gafugafugabugabu...... Puhaa! Đúng là thứ này!
 なぁ～にが魔蜘ですのレディ・アラクネですの六凶ですの！\nあたくし様の剣の錆にして差し上げる前におくたばりなさるなんて！\nこうなりゃヤケ食いですわじゃんじゃん持って来なさいな～っ！="Nữ Chủ Arachne" là cái quái gì vậy, "Sáu Tên Ác", "Nhện Ma Thuật"?! Các người định bỏ cuộc và bị đánh bại trước khi ta có thể biến các người thành gỉ sắt cho thanh kiếm của ta ư?! Đã đến nước này, ta sẽ ăn càng nhiều hơn vì tuyệt vọng! LẤY THÊM CHO TA!
 も、もってきたけどぉ……\nこんなに食べられる？　カノンちゃん……=T-Tớ mang thêm đây nhưng... Cậu thực sự ăn được nhiều vậy sao, Kanon-chan...?
-うっさいですわねナーナさん！\n早くお寄越しなさいなこっちは血が足りてねぇんですのよ主にどこかの\nお知能に問題アルミラージさんのせいでっ！=Ồn quá đi, Nana-san! Mau đưa đây cho tôi! Tay tôi đang thiếu máu tươi đây! Và chủ yếu là vì một cô Ms. Al-miraj nào đó dường như đang tranh cãi trí tuệ vô cớ!
+うっさいですわねナーナさん！\n早くお寄越しなさいなこっちは血が足りてねぇんですのよ主にどこかの\nお知能に問題アルミラージさんのせいでっ！=Ồn quá đi, Naana-san! Mau đưa đây cho tôi! Tay tôi đang thiếu máu tươi đây! Và chủ yếu là vì một cô Ms. Al-miraj nào đó dường như đang tranh cãi trí tuệ vô cớ!
 ぴぃぃっ！？\nごごごごめんなさい～っ！！=PIIIII?! T-T-Tớ xin lỗi~!!
 ──血の気は十分、足りてそうですが。=...Hah. Theo tôi thấy thì cậu có vẻ đang có quá nhiều máu dồn lên đầu đấy.
 わたしも。\nたべる。\nまけない。=Em cũng vậy. Ăn. Em không thể thua.
@@ -457,7 +457,7 @@ Chapter 6
 気持ちは、とてもよくわかりますが……リンド。\n騎士を困らせてはいけませんよ。=Tôi hiểu cảm xúc của cô, Lind, nhưng cô không được làm phiền Hiệp sĩ như vậy.
 わたしたちは、この宴が終われば国へ帰らなくてはなりません。\nだから、今の貴重な時間を楽しみ……そして\nジオ・ゲヘナの方々との親睦も、深めさせていただきましょう。=Chúng ta phải quay về đất nước sau bữa tiệc này. Vì vậy, hãy tận hưởng khoảng thời gian quý giá còn lại... và củng cố tình bạn với người dân Gio Gehenna và các vị khách khác.
 宣なるかな。魔蜘の討伐に尽力し、\n我が臣民を御守り下さったジオ・テオゴニアの皆々様……\n笑顔にせずにお帰り頂くは、媛の名が廃るというものであり申す。=Tôi sẽ đưa ra tuyên bố. Đối với tất cả người dân Gio Teogonia có mặt ở đây, những người đã làm việc chăm chỉ để đánh bại Nhện Ma Thuật và bảo vệ các thần dân trung thành của tôi... Nếu các vị rời đi mà không có nụ cười trên mặt, đó sẽ là một sự nhục nhã cho tên Công chúa này, tôi nói vậy.
-ヲ～ッホッホッホ！　おだらしありませんわねぇネフィ＝ネラ！\nアナタのそのプリンセスの座、この高貴かつ気品に溢れまくり～な\nあたくし様が代わって差し上げても構いませんでしてよっ！？=Ô HÔ HÔ HÔ! Cô lóng ngóng quá, Nephy Nella! Ngai vàng công chúa của cô cao quý và tràn đầy sang trọng vậy, nên với một hai nhục nhạc trong tên, tôi không nên lấy chỗ của cô ngay bây giờ sao?!
+ヲ～ッホッホッホ！　おだらしありませんわねぇネフィ＝ネラ！\nアナタのそのプリンセスの座、この高貴かつ気品に溢れまくり～な\nあたくし様が代わって差し上げても構いませんでしてよっ！？=Ô HÔ HÔ HÔ! Cô lóng ngóng quá, Nephi Nella! Ngai vàng công chúa của cô cao quý và tràn đầy sang trọng vậy, nên với một hai nhục nhạc trong tên, tôi không nên lấy chỗ của cô ngay bây giờ sao?!
 ……はて。騒ぎ続きで、失念しておったわ。\n我が宝を盗み、九頭竜権現の封を解いた痴れ者にも──\n罰を与えねばなるまいな。=...Vậy thì. Tôi đã quên mất vì mọi rối rắm xảy ra giữa chừng. Kẻ ngốc đã trộm kho báu của tôi và mở khóa Thủy Long Bảy Đầu vẫn đang chờ hình phạt.
 ──ひっ！！？\nああああたくしをどうするおつもりなのですの！？\nこここここっちはケガ人でしてよケガ人っ！=EEEEEKKKK!!? C-C-Cô định làm gì với tôi chính xác!? T-T-Tôi bị thương, t-T-Tôi bị thương đấy!
 祝いの席ならば、血生臭い仕儀は申さぬ。\n此処は一つ──芸のひとつも披露して貰わねばなるまいて。=Vì chúng ta đang vui vẻ ăn mừng ở đây, tôi sẽ không yêu cầu hay đòi hỏi bất cứ điều gì đẫm máu từ cô. Thay vào đó, tôi sẽ yêu cầu cô cho tôi xem một hai mánh khóe.
@@ -465,9 +465,9 @@ Chapter 6
 わたしですかっ？=Tôi ư?!
 お前さまは確か、『はぐ』を好んでおられましたな。\nカノンもまた、袖すり合うを好む者なれば。\n是非思い切り、『はぐ』をして頂けませんかの。=Theo tớ nhớ thì cậu thích " ôm " đúng không? Kanon ở đây cũng là người thích chạm vai với người khác. Làm ơn, làm ơn hãy tặng cô ấy một " cái ôm " bằng tất cả trái tim mình đi.
 わぁ～っ、いいんですかっ？\nそれじゃあクローチェ、いきますっ♪=Ồ, cậu chắc chứ? Vậy thì Croce tới đây! ♪
-ヲ～ッホッホ何かと思えばその程度ですの！？\n馬ボーンに当てられて、随分お甘くなったものですわねネフィ＝ネラ……\nあっ──ちょっ何この娘っ力強すぎぃいいいっだだだああああっ！？=Ô HÔ HÔ! Tôi đang thắc mắc sẽ là gì, nhưng đây là tất cả sao?! Cô đã trở nên khá ngây thơ sau khi bị mê hoặc bởi thằng con trai nô lệ xuất thân thấp hèn, phải không Nephy Nella...? À... chờ đã, sao cô gái này lại MẠNH QUÁ THẾ, AAAAAAAAHHHHHHHHHHHH!?
+ヲ～ッホッホ何かと思えばその程度ですの！？\n馬ボーンに当てられて、随分お甘くなったものですわねネフィ＝ネラ……\nあっ──ちょっ何この娘っ力強すぎぃいいいっだだだああああっ！？=Ô HÔ HÔ! Tôi đang thắc mắc sẽ là gì, nhưng đây là tất cả sao?! Cô đã trở nên khá ngây thơ sau khi bị mê hoặc bởi thằng con trai nô lệ xuất thân thấp hèn, phải không Nephi Nella...? À... chờ đã, sao cô gái này lại MẠNH QUÁ THẾ, AAAAAAAAHHHHHHHHHHHH!?
 ん。\nかれー\nおいし。=Ừm. Cà ri. Ngon.
-わぁ～、本当です！\nご家庭の味とジオ・ゲヘナのスパイスが噛み合って、\n思わず走りたくなるくらいおいしいですよ～っ！=Ồ, cậu nói đúng! Sự kết hợp giữa hương vị nấu tại nhà và gia vị Gio Gehenna ngon đến mức khiến tớ muốn chạy nhanh hơn! ( Ghi chú: Đùa về chế độ Caravan )
+わぁ～、本当です！\nご家庭の味とジオ・ゲヘナのスパイスが噛み合って、\n思わず走りたくなるくらいおいしいですよ～っ！=Ồ, cậu nói đúng! Sự kết hợp giữa hương vị nấu tại nhà và gia vị Gio Gehenna ngon đến mức khiến tớ muốn chạy nhanh hơn!
 き、気に入ってもらえて、良かったです……えへへ。=T-Tớ mừng là cậu thích... Hehehe.
 そんなにも、美味なのですか？\nわたしも、一匙くらいなら……=Ngon đến thế ư? Vậy tớ cũng muốn thử, nếu chỉ một muỗng thôi...
 止めときましょうね、ライラエルさま。\n他の世界のプリンセスの前で、のたうち回りたくなければ。=Để tớ ngăn cậu lại đây, Công Chúa Lyrael. Nếu cậu không muốn quằn quại trước mặt các công chúa từ thế giới khác, thì đấy.
@@ -480,25 +480,25 @@ Chapter 6
 水が合わない、というのもありますね。\n私たちに憑いている霊獣たちも、あまり調子が出ないようですし。=Có thể đơn giản là môi trường xung quanh thiếu nước không có lợi cho chúng ta. Con vật tinh linh chúng ta mang theo dường như cũng không khỏe lắm.
 どうか気になさらないでください、ヴァイオレット様。グレイス様。\nこの期間を使って、わたくしたちも修行に励むことが出来ましたので。=Xin đừng lo lắng về chuyện đó, Lady Violet. Lady Grace. Chúng tôi đã tận dụng khoảng thời gian quý giá này để rèn luyện thêm và mở rộng mối quan hệ.
 ぱわー\nあっぷ。\nたぶん。=TĂNG SỨC MẠNH. ...Có lẽ.
-……ネフィ＝ネラさん。\n王家の装備についての見解、\n教えてくれてありがとうございました。=...Nephy Nella. Cảm ơn cô rất nhiều vì đã chia sẻ quan điểm về trang bị của hoàng gia với tôi.
+……ネフィ＝ネラさん。\n王家の装備についての見解、\n教えてくれてありがとうございました。=...Nephi Nella. Cảm ơn cô rất nhiều vì đã chia sẻ quan điểm về trang bị của hoàng gia với tôi.
 何ほどのことやありけむ。\nされど、努々お気をつけくだしゃんせ。\n身に修めた訳ではない力とは、即ち諸刃の剣なれば。=Chuyện đó không đáng là gì, không cần cảm ơn tôi. Tuy nhiên, xin hãy cẩn thận. Một sức mạnh bạn chưa làm chủ là một con dao hai lưỡi.
 ……はい。\n必ず。=...Vâng. Chắc chắn rồi.
 ……？\nペコリーヌさん？=...Hm? Pecorine?
 シェフィちゃんっ☆\nぎゅーーーーっ！=Sheffy-chan☆ *Núi ẹc ẹc ẹc ẹc ẹc ẹc ẹc ẹc ẹc ẹc*!
 きゃっ！？\nま、待ってペコリーヌさん！　そんなに強くハグされたら、\nこのあいだのカノンさんみたくなっちゃうから……！=Eek?! C-Chờ đã, Pecorine! Nếu cậu ôm tớ chặt như vậy, tớ sẽ thành ra y hệt Kanon mấy hôm trước...!
-それ、お忘れになってくださいませんこと！？\nしかもあの後、ネフィの命で様々な芸をやらされて……=Cậu có thể quên chuyện đó đi được không?! Và sau đó, tôi đã bị ép phải biểu diễn đủ trò ở dưới sự chỉ đạo của Nephy.
+それ、お忘れになってくださいませんこと！？\nしかもあの後、ネフィの命で様々な芸をやらされて……=Cậu có thể quên chuyện đó đi được không?! Và sau đó, tôi đã bị ép phải biểu diễn đủ trò ở dưới sự chỉ đạo của Nephi.
 えへへっ♪\nカノンちゃんといっしょに玉乗りするの、\nと～っても面白かったよ！=Hehehe♪ Làm trò cân bóng với Kanon-chan vui QUÁ LUÔN!
 うっさいですわねおたんこウサギさん！\nアナタなんかあのバカぢからロボさんたちと御一緒に、\nジオ・テオゴニアに移住なさったらよろしいんじゃありませんこと！？=IM ĐI, con thỏ lêu lổng! Đáng lẽ cậu nên chuyển sang sống ở Gio Teogonia cùng với con robot lêu lổng đó cơ mà!
-んﾞ～～～、ナーナ、それもちょっと考えたんだけどぉ～……=Nnngh, Nana thực sự đã suy nghĩ về chuyện đó một lúc rồi...
-でもでも。\nナーナのお友だちがいるのは、ジオ・ゲヘナだから！\nいじゅう？　とかは、しなくていいかな～って♪=Nhưng, nhưng... Nơi có bạn bè của Nana là ở đây trong Gio Gehenna! Tớ sẽ không nói là "nhiều" nhưng tất cả đều quý giá với Nana♪
-あっ、でもでもでも！\n騎士ちゃんたちが呼んでくれたら、\nナーナいつでもついてっちゃうからねー♪=À, nhưng mà, NHƯNG! Nếu Hiệp Sĩ gọi, Nana sẽ theo anh ấy đến bất cứ đâu~♪
+んﾞ～～～、ナーナ、それもちょっと考えたんだけどぉ～……=Nnngh, Naana thực sự đã suy nghĩ về chuyện đó một lúc rồi...
+でもでも。\nナーナのお友だちがいるのは、ジオ・ゲヘナだから！\nいじゅう？　とかは、しなくていいかな～って♪=Nhưng, nhưng... Nơi có bạn bè của Naana là ở đây trong Gio Gehenna! Tớ sẽ không nói là "nhiều" nhưng tất cả đều quý giá với Naana♪
+あっ、でもでもでも！\n騎士ちゃんたちが呼んでくれたら、\nナーナいつでもついてっちゃうからねー♪=À, nhưng mà, NHƯNG! Nếu Hiệp Sĩ gọi, Naana sẽ theo anh ấy đến bất cứ đâu~♪
 騎士さんたちについていきたいという気持ちは、私も同様ですが。\n奪われた権能はアラクネを倒しても、見つかりませんでした。\nどうやら、散り散りになってしまったみたいで……=Tớ cũng cảm thấy như vậy, muốn được theo Hiệp Sĩ và những cuộc phiêu lưu của anh ấy. Ngay cả sau khi đánh bại Arachne, tớ cũng không tìm thấy bất kỳ sức mạnh bị đánh cắp nào của mình. Có vẻ như nó thực sự đã bị rải rác khắp nơi...
 ヲ～ッホッホ！\n結局お役立たずですわねホウオウさんったら！=Ô HÔ HÔ! Vậy cuối cùng, cô vẫn sẽ vô dụng thôi, cô Ho-ou!
 ──カノンさんに言われたくは、ないと思いますけど……=...Tôi không nghĩ cô nên là người nói vậy, Kanon...
 うぅっ……でもですね。\n少しずつでも力を取り戻していけば……\n以前のように大空を羽ばたくこともできるはずです。=Ugh... Nhưng cậu biết đấy. Nếu tớ có thể lấy lại sức mạnh dù chỉ một chút mỗi lần... Tớ rốt cuộc vẫn sẽ có thể bay qua bầu trời giống như trước.
 ですから……そのときこそ、騎士さん。\nあなたに私を連れていく権利、差し上げますから！=Đó là lý do... Khi thời điểm đó đến, anh Hiệp Sĩ. Tớ sẽ trao cho anh quyền được mang theo tớ!
 ふふっ。\nはい！=Hehe. Vâng!
-……うぅっ……\nなんだかナーナとちがう気が……=...Ugh... Phản ứng kiểu đó khác với Nana...
+……うぅっ……\nなんだかナーナとちがう気が……=...Ugh... Phản ứng kiểu đó khác với Naana...
 はああぁぁっ！？\n行きませんわよひょっとしてまだアナタあたくし様を奴隷か何かだと\n思ってらっしゃるノーカンですわよあんなのノーカンッ！！=HAAAAHHHHH!? Tớ không đi! Đừng nói với tớ rằng anh vẫn nghĩ tớ là nô lệ của anh hay gì đó! Chuyện đó không tính, chuyện đó không tính!!
 ……で、ですけど……=...T-Tuy nhiên...
 アナタがたが、もっと真剣にお願いするなら。\n少しくらいは、考えてあげないことも……\n……そうですわ──=Nếu anh hỏi tớ một cách nghiêm túc và đúng mực hơn nữa, tớ có thể sẽ nghĩ về nó ít nhất một chút... Đúng vậy~
@@ -541,7 +541,7 @@ Player Prompts
 今はいいかな……=Không biết cậu có ổn không...
 待ってるね、ほーちゃん。=Mình sẽ chờ cậu, Ho-chan
 必ず見つけます。=Mình chắc chắn sẽ tìm thấy chúng
-……もしかして、ネフィ＝ネラさんは……=...Nephy Nella, phải chăng ngươi...
+……もしかして、ネフィ＝ネラさんは……=...Nephi Nella, phải chăng ngươi...
 カノンちゃんも待ってるから。=Mình cũng sẽ chờ cậu, Kanon
 
 Cutscene
@@ -798,20 +798,20 @@ Player Prompts
 エリスさんなら知ってるかも。=Eris có thể biết.
 
 Substory
-ジオ・ゲヘナ、密林の一角にて。\nリリは鍛錬のため、{playername}と共に魔物と戦っていた。=Trong một góc của khu rừng rậm ở Gio Gehenna, Riri đang chiến đấu với quái vật cùng {playername} để rèn luyện.
+ジオ・ゲヘナ、密林の一角にて。\nリリは鍛錬のため、{playername}と共に魔物と戦っていた。=Trong một góc của khu rừng rậm ở Gio Gehenna, Lily đang chiến đấu với quái vật cùng {playername} để rèn luyện.
 そこですっ……ていっ！！=Được rồi... TEI!!
 ふぅ……お褒めにあずかり光栄です。\nですがやはり、黒い天使の力を振るう時に比べれば、\n力不足と言わざるを得ません。=Phew... Tôi vinh dự khi nhận được lời khen của cậu. Tuy nhiên, so với khi tôi sử dụng sức mạnh của Black Angel, tôi phải thừa nhận sức mạnh của mình vẫn còn thiếu.
 己に課した使命をやり遂げるため、\nそして兄様の手助けに報いるためにも、\nさらなる鍛錬を重ねなければ……=Để hoàn thành nhiệm vụ tôi đã đặt ra cho bản thân, và để đền đáp sự giúp đỡ của Nii-sama, tôi phải tiếp tục rèn luyện chăm chỉ hơn nữa...
 あらあらあらぁ～？\n誰かと思えば、馬ボーンとそのお仲間じゃありませんの。=Ôi trời, ôi trời, ôi trời~? Tôi đang tự hỏi ai đây, hóa ra là cậu bé nô lệ và bạn cậu.
 カノン様？　なぜここに……\n療養中と聞き及んでおりましたが、\nお怪我はもう大丈夫なのでしょうか？=Tiểu thư Kanon? Tại sao cô lại ở đây...? Tôi nghe nói cô đang dưỡng bệnh. Vậy thì tôi có thể cho rằng cô đã ổn chứ?
 フンッ、見くびらないでくださいな！\n不意打ちとはいえ弱っちいおたんこウサギにどつかれた程度で、\nあたくしが深手を負うはずありませんでしょう？=Hmph, đừng coi thường tôi! Dù đó là đòn tập kích bất ngờ, làm sao tôi có thể bị thương nặng chỉ bởi một đòn rìu từ một con thỏ yếu ớt như vậy, phải không?
-ふぅ、ふぅ……\nカノンさん、もうちょっとゆっくり歩いてくださ～い……\nってあれ？　リリさんに騎士さんではありませんか。=Phew, phew... Kanon, làm ơn đi chậm lại một chút... Khoan, hả, kia chẳng phải Knight và Riri?
+ふぅ、ふぅ……\nカノンさん、もうちょっとゆっくり歩いてくださ～い……\nってあれ？　リリさんに騎士さんではありませんか。=Phew, phew... Kanon, làm ơn đi chậm lại một chút... Khoan, hả, kia chẳng phải Knight và Lily?
 ほーちゃん様も、ご健勝で何よりです。\n本日はお二人そろって、どうなさったのでしょう。=Tôi rất vui vì cô cũng khỏe, Lady Ho-chan. Tôi tự hỏi hai người đang làm gì ở đây.
 それはあたくし様の台詞ですわ。\n馬ボーンさんたちはこんなところで何をなさってらっしゃいますの？\nまさか、そちらも例の魔物を狙って……？=Đó thực ra mới là câu của tôi ở đây. Một cậu bé nô lệ và những người bạn vui vẻ của cậu đang làm gì trong khu rừng như vậy? Đừng nói với tôi là các cậu cũng đang săn lùng những quái vật đó...?
 例の魔物、とは？=Cái gì về quái vật...?
 あら、知らないのでしたらお気になさらず。\nアナタがたはそこで思う存分油を売っていなさいな、\nヲ～ッホッホッホ……=Ôi trời, nếu các cậu không biết thì đừng lo về nó. Các cậu có thể ở đó và lười biếng thoải mái, OOOH HO HO HO...
 では教えて差し上げましょう！\n実は最近、密林で新種の魔物が出没しているんです。\n私たちはそれを討伐しにきたんですよ。=Vậy thì tôi sẽ là người giải thích! Gần đây, một loài quái vật mới đã xuất hiện trong khu rừng rậm này. Chúng tôi đã đến để trấn áp chúng.
-このお焼き鳥！　残念ニワトリ頭さん！\nナーナさんのみならず、アナタまでお口ガバガバなんですの！？\nライバル増やしてあたくしのおみ足を引っ張るおつもりで！？=MỒI GÀ RÁN! Thật xấu hổ, ông đầu gà! Không chỉ Nana, mà cả cô cũng lắm mồm!? Cô định làm chậm chúng tôi bằng cách tăng thêm đối thủ à!?
+このお焼き鳥！　残念ニワトリ頭さん！\nナーナさんのみならず、アナタまでお口ガバガバなんですの！？\nライバル増やしてあたくしのおみ足を引っ張るおつもりで！？=MỒI GÀ RÁN! Thật xấu hổ, ông đầu gà! Không chỉ Naana, mà cả cô cũng lắm mồm!? Cô định làm chậm chúng tôi bằng cách tăng thêm đối thủ à!?
 ライバルなどではなく、協力者なのでは？\n騎士さんたちが手伝ってくれるのなら、大変心強いです！\nあなたがたには、私たちを援護する権利を──=Chúng không phải là đối thủ, mà là đồng minh phải không? Sẽ rất yên tâm nếu cậu giúp chúng tôi, Knight! Tôi sẽ ban cho cậu quyền được hỗ trợ chúng tôi...
 んなモンあげるんじゃねぇですわ！\n最初に申しましたでしょう、このあたくし様がリハビリがてら、\nちょちょいとひねって差し上げると！！=Đừng nói với tôi thế! Tôi chưa nói với cô ngay từ đầu sao? Tôi làm việc này như một hình thức phục hồi chức năng vì tôi cần một biến cố để bắt đầu cử động lại!!
 ですがカノンさん、こうして私を連れてきたではないですか。\nこの偉大にして優雅なる聖鳥の助力が必要だったということですよね？=Nhưng Kanon, cô đã đưa tôi đến đây, phải không? Cô chắc chắn cần sự hỗ trợ của con chim thánh vĩ đại và duyên dáng này, đúng không?
@@ -834,7 +834,7 @@ Substory
 おんぎゃーーーーっ！！！=ÔNG GÀAAAAAAAAA!!!
 カノンさーーーん！！！=KANON-SAAAAAAAN!!!
 な、なんという強さ……\nそれに何より……お美しすぎ、るッ……=S-Sức mạnh... Và trên hết... vẻ đẹp...
-カノンさんがあっさりと……私たちじゃもう勝ち目がないです！\nリリさんたち、あの魔物と知り合いなんですか！？\n見逃してもらえるようお願いしてください！=Kanon bị hạ gục dễ dàng... Chúng ta không còn cơ hội nữa! Riri và Hiệp sĩ, các ngươi có quen biết con quái vật đó không?! Hãy nhờ chúng buông tha chúng ta!
+カノンさんがあっさりと……私たちじゃもう勝ち目がないです！\nリリさんたち、あの魔物と知り合いなんですか！？\n見逃してもらえるようお願いしてください！=Kanon bị hạ gục dễ dàng... Chúng ta không còn cơ hội nữa! Lily và Hiệp sĩ, các ngươi có quen biết con quái vật đó không?! Hãy nhờ chúng buông tha chúng ta!
 ま、魔物ではない……はずです。\nすみません、まだ状況に思考が追いついておらず……=N-Nó không phải là quái vật thực sự... Ta tin thế. Xin lỗi, suy nghĩ của ta chưa kịp bắt kịp tình hình...
 おや？\nもしかして、ボクの美しさがどうやって磨かれたのか知りたいのかな？\nなら教えてあげようか……ボクが辿った美しすぎる足跡をね！=Ồ? Có lẽ các ngươi muốn biết sắc đẹp của ta được nuôi dưỡng như thế nào? Vậy ta sẽ nói cho các ngươi biết... những bước chân đẹp đẽ mà ta đã bước đi!
 ボクはシズルさんに連れられて、この世界に来たんだ。\nでもなんか暑くてむしむしべたべたするし、一刻も早く帰りたくてさ。=Shizuru đưa ta đến thế giới này, nhưng nó khá nóng và ẩm, và ta muốn về nhà càng sớm càng tốt.
@@ -845,7 +845,7 @@ Substory
 なるほど……？\nすみません、どういう理屈なんでしょうか……=Ra vậy...? Xin lỗi, đó là loại lập luận gì vậy...
 というわけでボクは、強さを追い求めた果てに\nこの美しい体を手に入れたんだ。やったね♪=Và vì vậy, trong hành trình theo đuổi sức mạnh, ta somehow có được cơ thể đẹp đẽ này. Thấy chưa♪
 待ってください！\n一番大事な過程が省かれていませんか！？=Khoan đã! Bước quan trọng nhất đã bị bỏ qua rồi sao?!
-私たちの中でも、私やネフィ＝ネラさんのような強い力の持ち主なら\nより魔物に近い姿に変身することもできますが……\nまさか、ユキさんも？=Trong chúng ta - những nữ quái vật - những người có sức mạnh mạnh như ta và Nephy Nella có thể biến hình thành dạng gần với quái vật... Nhưng liệu Yuki-san có cũng vậy không?
+私たちの中でも、私やネフィ＝ネラさんのような強い力の持ち主なら\nより魔物に近い姿に変身することもできますが……\nまさか、ユキさんも？=Trong chúng ta - những nữ quái vật - những người có sức mạnh mạnh như ta và Nephi Nella có thể biến hình thành dạng gần với quái vật... Nhưng liệu Yuki-san có cũng vậy không?
 お、お待ちください。\nユキ様はわたくしたちと同じ人間のはずです。\n尋常でなく高い美意識を持っているだけで……=K-Khoan đã. Tiểu thư Yuki là cùng loại người với chúng ta. Cô ấy chỉ có gu thẩm mỹ bất thường cao...
 もしや、ユキ様の美意識があまりに強すぎる故に、\nジオ・ゲヘナの方々と同じ性質を持った……\nということなのでしょうか……=Có thể gu thẩm mỹ của Tiểu thư Yuki mạnh đến mức cô ấy phát triển cùng đặc điểm với người dân của Gio Gehenna...?
 そ、そうですね。\n重要なのは、ユキ様が変貌した理由などではありません。=Đ-Đúng đó. Điều quan trọng bây giờ không phải là tại sao Tiểu thư Yuki đã biến hình.
@@ -857,7 +857,7 @@ Substory
 本当に？　断るなんてもったいないなぁ。\nキミはそんなに立派な羽を持っているのに。\nもっと美しくなる素質を感じるよ。=Thật sao? Từ chối thì quá lãng phí rồi. Ngươi có đôi cánh tuyệt vời như vậy. Ta cảm thấy ngươi có tiềm năng trở nên đẹp hơn nữa.
 え？　立派な羽？\nそ、そうですか、変な人ですけど見る目はあるみたいですねぇ……=Hehehe? Đôi cánh tuyệt vời? T-Ta hiểu rồi. Ngươi khá là người kỳ quặc, nhưng dường như có mắt tinh đời với những thứ tốt...
 ほーちゃん様、落ち着いてください！\n甘言に惑わされてはなりませんっ……！=Tiểu thư Hoo-chan, xin hãy bình tĩnh! Đừng để mấy lời ngọt ngào đơn thuần lừa dối dễ dàng như vậy...!
-リリさんだって、この強さが欲しくはないの？\nこの美しい羽ばたきひとつで、どんな相手もなぎ倒せるよ。\nキミの前に敵はいなくなるだろうね。=Riri, ngươi cũng không muốn sức mạnh này sao? Chỉ với một cái vỗ đôi cánh đẹp đẽ này, ngươi có thể hạ gục bất kỳ đối thủ nào. Sẽ không còn kẻ thù nào đứng trước mặt ngươi.
+リリさんだって、この強さが欲しくはないの？\nこの美しい羽ばたきひとつで、どんな相手もなぎ倒せるよ。\nキミの前に敵はいなくなるだろうね。=Lily, ngươi cũng không muốn sức mạnh này sao? Chỉ với một cái vỗ đôi cánh đẹp đẽ này, ngươi có thể hạ gục bất kỳ đối thủ nào. Sẽ không còn kẻ thù nào đứng trước mặt ngươi.
 そ、そこまで強くなれるのですか……？\nわたくしがあのような姿になれば……\n兄様のお役に立ち、末永くお供させていただくことも……=T-Ta có thể mạnh đến thế...? Nếu ta có thể trở thành như thế... ta có thể hữu ích cho Nii-sama, và ta có thể đồng hành cùng anh ấy mãi mãi...
 はっ！　も、申し訳ありません、兄様！\nわたくしは決して、安易に強くなろうなどという\n怠惰な考えは……=Hah! T-Tôi xin lỗi sâu sắc nhất, Nii-sama! Tôi sẽ không bao giờ, không bao giờ nghĩ đến việc trở nên mạnh mẽ một cách lười biếng theo cách rẻ mạt và dễ dàng như vậy...
 ちょっとちょっと、どうして邪魔をするんだい？\nキミだって、最高に強くて究極に美しいボクを見られて\n心が喜びに満ちているはずだろう。=Này, này, {playername}, tại sao ngươi lại cản đường ta? Ta chắc rằng trái tim ngươi cũng tràn ngập niềm vui khi thấy ta, người mạnh nhất và đẹp nhất.

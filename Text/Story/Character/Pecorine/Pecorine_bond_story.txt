@@ -253,7 +253,7 @@ Eheheh!\nFood always tastes better\nwhen you have someone to share it with, don'
 楽しみにしててくださいね、\n{playername}くん♪=Cậu nên chuẩn bị cho một bữa tiệc đi, {playername}!
 それ食べて栄養つけて、\nどんどんお魚を釣っちゃいましょう！=Và rồi chúng ta có thể dùng năng lượng đó\nđể bắt thêm đống cá nữa!
 まだまだ、夜釣りは終わりませんよ～！\n{playername}くんと一緒なら、きっと大漁です！\nあはは～☆=Đêm câu cá hôm nay vừa mới bắt đầu thôi!\nVới vận may của cậu, chúng ta sẽ có một mẻ cá lớn nhất!\nAhahah!~☆
-ペコリーヌの言葉が通じない{playername}。更にアメスの見せた夢の中でも、翻訳機無しでは会話ができない。彼女は外国からの旅行者だった。目覚めると、アメスの尽力で会話できるように戻っていた。={playername}, người không thể hiểu lời nói của Pecorine. Hơn nữa, ngay cả trong giấc mơ do Ames tạo ra, cô ấy cũng không thể giao tiếp mà không có thông dịch viên. Cô ấy là một du khách từ một đất nước xa lạ. Khi tỉnh dậy, nhờ nỗ lực của Ames, cô ấy đã có thể trò chuyện trở lại.
+ペコリーヌの言葉が通じない{playername}。更にアメスの見せた夢の中でも、翻訳機無しでは会話ができない。彼女は外国からの旅行者だった。目覚めると、アメスの尽力で会話できるように戻っていた。={playername}, người không thể hiểu lời nói của Pecorine. Hơn nữa, ngay cả trong giấc mơ do Ameth tạo ra, cô ấy cũng không thể giao tiếp mà không có thông dịch viên. Cô ấy là một du khách từ một đất nước xa lạ. Khi tỉnh dậy, nhờ nỗ lực của Ameth, cô ấy đã có thể trò chuyện trở lại.
 『えっへっへ、\nまた美味しいお店を見つけたんですよ～！』=Hehehe...\nTớ tìm thấy một nhà hàng siêu ngon cách đây không lâu!
 『わたしもお腹ペコペコなので、\n良かったらご一緒しません？』=Tớ cũng đói bụng rồi,\nthế nào chúng ta cùng đi chứ?
 『お昼に会うのは珍しいですね、\nこれからランチですか？』=Hiếm khi chúng ta gặp nhau lúc trưa nhỉ?\nCậu đang định đi ăn phải không?
@@ -755,7 +755,7 @@ mimiを貸す。=Cho cô ấy mượn mimi.
 さ、さあさあ{playername}くん、修行を続けちゃいましょう♪\nわたしも、今日はへとへとになるまで剣を振ることにします！=N-Như vậy thì, {playername}! Hãy quay lại luyện tập thôi! ♪\nTớ cảm thấy sẵn sàng vung thanh kiếm\ncho đến khi kiệt sức!
 まずは、自分の身を守れるくらい、強くなりましょうね！\nわたしが相手になるので、かかってきてください！=Trước tiên, hãy để tớ làm cho cậu đủ mạnh để tự bảo vệ bản thân!\nTớ sẽ cho cậu nhiều lần luyện tập, nên hãy tấn công tớ đi!
 それから、{playername}とペコリーヌは\n日が暮れるまで剣を交わらせるのだった。=Vậy là {playername} và Pecorine đã tập luyện cùng nhau\ncho đến khi mặt trời lặn hẳn phía chân trời.
-剣の修行の後、アメスの夢をみるペコリーヌたち。夢の中で主人公に助けられたペコリーヌは会見で{playername}の存在を匂わす発言をし、報道陣に自分の騎士にしたいと発表するのだった。=Sau buổi luyện kiếm, Pecorine và những người khác mơ về Amess. Trong giấc mơ, Pecorine, người được nhân vật chính cứu, phát biểu gợi ý sự hiện diện của {playername} tại một buổi họp báo, và tuyên bố với báo chí rằng cô ấy muốn làm hiệp sĩ cho anh ấy.
+剣の修行の後、アメスの夢をみるペコリーヌたち。夢の中で主人公に助けられたペコリーヌは会見で{playername}の存在を匂わす発言をし、報道陣に自分の騎士にしたいと発表するのだった。=Sau buổi luyện kiếm, Pecorine và những người khác mơ về Ameth. Trong giấc mơ, Pecorine, người được nhân vật chính cứu, phát biểu gợi ý sự hiện diện của {playername} tại một buổi họp báo, và tuyên bố với báo chí rằng cô ấy muốn làm hiệp sĩ cho anh ấy.
 二人で剣を交わし、\n修行に励んだペコリーヌと{playername}。=Sau một buổi tập luyện dài,\nPecorine và {playername} đều kiệt sức hoàn toàn.
 ふぅ☆　{playername}くん、おつかれさまでした！\n今日はここまでにしましょう！=Ôi! Cậu làm tốt lắm hôm nay, {playername}!\nChúng ta nghỉ ngơi thôi, nhé?
 修行初日から頑張っちゃいましたね♪\nぐっすり眠って、明日もがんばりましょう！=Ngày đầu tiên của chúng ta, chúng ta đã làm hết sức! ♪\nHãy nghỉ ngơi để sẵn sàng cho một ngày làm việc vất vả khác!

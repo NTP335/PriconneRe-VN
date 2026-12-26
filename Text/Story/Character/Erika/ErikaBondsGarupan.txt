@@ -132,12 +132,12 @@ Chapter 2
 この肉、まだ貯蔵庫に残ってる！？\nこれを使えば、黒森峰のハンバーグの味を\n再現できるかもしれないわ！=Loại thịt này trong khoanh kho chứa vẫn còn chứ!? Nếu dùng thứ này, biết đâu tôi có thể tái hiện được chuẩn vị bánh Hamburg của Kuromorimine đấy!
 ……いえ、まだよ。\nなんの肉かわかれば、それを買いに行けばいいだけ。\nどこかに手がかりとか残ってない？=……Không, vẫn chưa được. Chỉ cần biết đây là thịt gì thì chúng ta cứ đi mua thêm là xong. Liệu có manh mối nào còn sót lại ở quanh đây không?
 よし、お手柄……！\nメモに書いてある内容は……！？=Tuyệt lắm, lập công rồi đấy……! Nội dung viết trên tờ giấy ghi chú là……!?
-……「ジオ・ゲヘナのエリマキレックスの肉」？\nなんか聞いたことない動物の名前なんだけど……=……「Thịt của Erimachirex ở Geo Gehenna」? Nghe tên cái con động vật này lạ hoắc, tôi chưa từng nghe thấy bao giờ luôn……
+……「ジオ・ゲヘナのエリマキレックスの肉」？\nなんか聞いたことない動物の名前なんだけど……=……「Thịt của Erimachirex ở Gio Gehenna」? Nghe tên cái con động vật này lạ hoắc, tôi chưa từng nghe thấy bao giờ luôn……
 ……って、魔物のこと！？\nわたしたちが里の近くで戦ったりした、あの魔物よね！？\n魔物って食べられるの！？=……Ớ, hóa ra là quái vật sao!? Là cái con quái vật giống như con chúng ta từng chạm trán ở gần ngôi làng đúng không!? Quái vật mà cũng ăn được á!?
 確かに、わたしも今まさに食べたけど！\nこっちの世界だと普通のことなのかしら……？=Đúng là chính tôi cũng vừa mới ăn xong thật! Nhưng ở thế giới bên này thì chuyện đó là bình thường sao……?
 抵抗感はあるけど……\nこの肉以外だと再現は不可能そうだったし……\nみんなにも作ってあげるって約束しちゃったし……=Dù trong lòng thấy hơi cấn và có chút bài xích thật…… Nhưng nếu không dùng loại thịt này thì có vẻ bất khả thi để tái hiện lại hương vị đó…… Với lại tôi cũng lỡ hứa là sẽ làm cho mọi người ăn thử rồi……
 ああもう、悩んでも仕方ないわ！\n今は前進あるのみ！\nこの魔物が生息している場所に案内して！=Ái chà bực thật đấy, có ngồi đây đau đầu suy nghĩ cũng chẳng giải quyết được gì! Giờ thì chỉ có nước thẳng tiến thôi! Mau dẫn tôi đến nơi mà con quái vật này sinh sống đi!
-理想の味に近い魔物……エリマキレックスを探しに、\nエリカと{playername}は凶悪な魔物が多く生息する\n灼熱の地、『ジオ・ゲヘナ』へとやってきた。=Để săn lùng con quái vật có hương vị gần với độ lý tưởng nhất…… Erimachirex, Erika và {playername} đã đặt chân đến 『Geo Gehenna』, vùng đất thiêu đốt nóng nực và là nơi trú ngụ của vô vàn loài quái vật hung tợn.
+理想の味に近い魔物……エリマキレックスを探しに、\nエリカと{playername}は凶悪な魔物が多く生息する\n灼熱の地、『ジオ・ゲヘナ』へとやってきた。=Để săn lùng con quái vật có hương vị gần với độ lý tưởng nhất…… Erimachirex, Erika và {playername} đã đặt chân đến 『Gio Gehenna』, vùng đất thiêu đốt nóng nực và là nơi trú ngụ của vô vàn loài quái vật hung tợn.
 想像の何倍も大きいんだけど！？=Kích thước của nó to hơn gấp bao nhiêu lần so với tôi tưởng tượng thế này!?
 硬い……！\nこんなの重戦車相手に豆鉄砲を撃ち込んでいる\nようなものじゃない……！=Da nó cứng quá……! Đánh kiểu này khác gì đang dùng súng đồ chơi bắn gãi ngứa cho một chiếc xe tăng hạng nặng chứ……!
 撤退！　撤退よ！\n火力も手数も何もかも！\n今の戦力じゃまったく足りてないわ！=Rút lui! Phải rút quân ngay thôi! Cả hỏa lực, quân số lẫn mọi thứ! Với lực lượng hiện tại của chúng ta thì hoàn toàn không có cửa đấu lại nó đâu!
@@ -167,8 +167,8 @@ Chapter 2
 不具合で機能が制限されちゃってるところはありますが、\n普通に動くぶんには問題ないですしっ！\nポポおじいさんに見せれば直してもらえるのでっ！=Dù đang gặp chút sự cố khiến vài chức năng bị giới hạn, nhưng nếu chỉ đi lại hoạt động bình thường thì không vấn đề gì sứt áっ! Với lại chỉ cần mang về cho ông nội Popo xem qua là ông sửa được ngay liền hàっ!
 それは大丈夫と言っていいのかしら……？\nとにかく、その……\nわたしたちのせいで、ごめんなさい。=Như thế mà cũng gọi là ổn được hả trời……? Dù sao thì, cái đó…… Để em ra nông nỗi này, bọn chị xin lỗi nhé.
 いえいえっ！\nわたしがやりたくてやったことですからっ！\nエリカさんたちのお役に立てたなら何よりですよーっ！=Không có chi đâu ạっ! Là do tự bản thân em muốn ra tay giúp đỡ màっ! Giúp ích được cho chị Erika và anh đây là em vui lắm rồi ạーーっ!
-あ、えっとですねっ！\n今度、とっても甘いお菓子でお茶会をすることになったので、\nジオ・ゲヘナまでフルーツを採りにきたんですっ♪=À, chuyện là thế này nàyっ! Sắp tới bọn em định tổ chức một buổi tiệc trà với rất nhiều bánh kẹo siêu ngọt ngào, nên em mới lặn lội đến tận Geo Gehenna để hái trái cây đấy ạっ♪
-ジオ・ゲヘナのフルーツで作るフルーツティーは、\nとってもスパイスが効いてて、甘いお菓子に合うみたいなのでっ！\nわたし、味はわかりませんけど、お茶会は大好きなんですっ♪=Trà trái cây được pha từ hoa quả ở vùng Geo Gehenna nghe bảo có vị cay nồng rất đặc trưng, cực kỳ hợp khi ăn kèm với bánh kẹo ngọt luôn áっ! Dù bản thân em chẳng cảm nhận được mùi vị gì đâu, nhưng em vẫn thích tham gia tiệc trà lắm lắm luônっ♪
+あ、えっとですねっ！\n今度、とっても甘いお菓子でお茶会をすることになったので、\nジオ・ゲヘナまでフルーツを採りにきたんですっ♪=À, chuyện là thế này nàyっ! Sắp tới bọn em định tổ chức một buổi tiệc trà với rất nhiều bánh kẹo siêu ngọt ngào, nên em mới lặn lội đến tận Gio Gehenna để hái trái cây đấy ạっ♪
+ジオ・ゲヘナのフルーツで作るフルーツティーは、\nとってもスパイスが効いてて、甘いお菓子に合うみたいなのでっ！\nわたし、味はわかりませんけど、お茶会は大好きなんですっ♪=Trà trái cây được pha từ hoa quả ở vùng Gio Gehenna nghe bảo có vị cay nồng rất đặc trưng, cực kỳ hợp khi ăn kèm với bánh kẹo ngọt luôn áっ! Dù bản thân em chẳng cảm nhận được mùi vị gì đâu, nhưng em vẫn thích tham gia tiệc trà lắm lắm luônっ♪
 ……とはいえ、困っちゃいましたね～\nこのままだとお茶会に遅れちゃうかも？=……Nhưng mà, tình hình này thì căng quá chịu chết mất thôi~ Cứ đà này thì khéo em bị trễ giờ hẹn tiệc trà mất thôi?
 あの魔物、まだこっちを捜してるわね……\n焦っても状況の打開には繋がらないわ。\nしばらくはここでおとなしく息をひそめて……=Con quái vật đó vẫn đang ráo riết sục sạo tìm kiếm chúng ta quanh đây kìa…… Có cuống lên lúc này cũng chẳng giải quyết được gì đâu. Trước mắt cứ giữ im lặng, nín thở nằm im chịu trận ở đây một lúc xem sao……
 ごめんなさいっ！\nまた何か謎のエラーがっ！=Em xin lỗi hai người nhiều nhaっ! Hệ thống lại vừa nhảy thêm một cái lỗi bí ẩn gì nữa rồi nèっ!
@@ -224,7 +224,7 @@ Player Prompts
 魔物のお肉、おいしいよね！=Thịt quái vật công nhận là ngon tuyệt cú mèo luôn nhỉ!
 
 Chapter 3
-次の日。\nジオ・ゲヘナで夜を明かした{playername}たちは、\nエルフの里に戻るため出発の準備を始める。=Ngày hôm sau. Nhóm của {playername} sau khi trải qua một đêm ở Geo Gehenna đã bắt đầu chuẩn bị hành lý để khởi hành quay trở về làng Elves.
+次の日。\nジオ・ゲヘナで夜を明かした{playername}たちは、\nエルフの里に戻るため出発の準備を始める。=Ngày hôm sau. Nhóm của {playername} sau khi trải qua một đêm ở Gio Gehenna đã bắt đầu chuẩn bị hành lý để khởi hành quay trở về làng Elves.
 ……荷物はこれで全部ね。\nクローチェさんも大丈夫そう？=……Hành lý thế này là đủ hết rồi đấy. Croce cũng thấy ổn rồi chứ em?
 はいっ♪\nエリマキレックスのお肉のおすそわけ、ありがとうございますっ！=Vâng ạ♪ Em cảm ơn chị nhiều vì đã chia cho em một phần thịt của Erimachirex nhaっ!
 気にしなくていいわ。\n里のみんなのぶんとして考えても、\nわたしたちだけじゃ食べきれない量だったから。=Không có gì phải khách sáo đâu. Kể cả có tính luôn phần cho mọi người ở trong làng thì lượng thịt này chỉ có hai đứa tụi chị cũng không tài nào ăn hết sạch được.
@@ -232,7 +232,7 @@ Chapter 3
 待ってくださいっ！=Mọi người chờ em chút đã ạっ!
 ……？\nなにかしら？=……? Có chuyện gì thế em?
 呼びとめちゃってごめんなさいっ！\nでも、もらったお肉のお礼をなにかできないかなー……\nって思いましてっ！=Em xin lỗi vì đột nhiên lại gọi mọi người giữ lại nhaっ! Nhưng mà em cứ suy nghĩ mãi xem có cách nào để đáp lễ cho phần thịt mà hai người vừa tặng cho em không ấy ạっ!
-エリカさんとナイトさんがよければ、\nわたしと一緒にこれからジオ・テオゴニアに行きませんかっ？\nおいしいお菓子がたくさんある国なんですっ。=Nếu chị Erika và anh Hiệp sĩ không phiền thì lát nữa hai người có muốn cùng em đến vùng đất Geo Teogonia một chuyến không ạっ? Nơi đó là một đất nước có cực kỳ nhiều loại bánh kẹo ngon luôn áっ.
+エリカさんとナイトさんがよければ、\nわたしと一緒にこれからジオ・テオゴニアに行きませんかっ？\nおいしいお菓子がたくさんある国なんですっ。=Nếu chị Erika và anh Hiệp sĩ không phiền thì lát nữa hai người có muốn cùng em đến vùng đất Gio Teogonia một chuyến không ạっ? Nơi đó là một đất nước có cực kỳ nhiều loại bánh kẹo ngon luôn áっ.
 ……お誘いはうれしいんだけど。\n里のみんなを待たせちゃってるし、お礼とかは別に──=……Chị rất vui vì lời mời của em. Nhưng mọi người ở làng đang ngóng tụi chị về rồi, nên chuyện đáp lễ thì không cần thiết đâu──
 甘いフルーツとか、おいしいケーキとかっ！\nたくさんたくさんありますよっ！=Ở đó có cả trái cây ngọt lịm này, rồi cả những chiếc bánh kem ngon tuyệt cú mèo nữa nàyっ! Nhiều vô số kể luôn ạっ!
 ……ケーキ？=……Bánh kem á?
@@ -242,8 +242,8 @@ Chapter 3
 ……行くわよ。=……Đi thôi, triển luôn.
 何も言わないで。\nハンバーグに……アイアシェッケ。\nこの組み合わせの前に、撤退はありえない。=Cậu đừng nói thêm câu gì nữa. Bánh Hamburg ăn kèm với…… Eierschecke. Đứng trước sự kết hợp hoàn hảo này thì trong từ điển của tôi không có hai từ "rút lui".
 西住流なら前進あるのみ！\nついでに、特訓の合間のおやつ分も確保するわよ……！=Đã theo trường phái Nishizumi thì chỉ có nước thẳng tiến thôi! Nhân tiện đây, tôi phải tranh thủ gom thật nhiều để làm phần bánh ăn vặt giữa các giờ huấn luyện đặc biệt mới được……!
-チーズケーキのために決意を固めたエリカは、\n{playername}を連れて、\nクローチェが暮らすジオ・テオゴニアへとやってきた。=Sau khi hạ quyết tâm sắt đá vì món bánh Cheese Cake, Erika đã dắt theo {playername} cùng đi theo Croce đặt chân đến vùng đất Geo Teogonia, nơi cô bé Người máy sinh học này đang sinh sống.
-……さっきのジオ・ゲヘナってところと違って、\n今度は随分とメルヘンチックな場所ね。\nこれはこれでフワフワしすぎてて落ち着かないけど……=……Khác hẳn với cái nơi nóng nực như thiêu đốt Geo Gehenna vừa nãy, vùng đất này trông cứ như bước ra từ trong truyện cổ tích ấy nhỉ. Cơ mà phong cảnh ở đây cứ bồng bềnh thơ mộng quá mức làm tôi thấy không được quen cho lắm……
+チーズケーキのために決意を固めたエリカは、\n{playername}を連れて、\nクローチェが暮らすジオ・テオゴニアへとやってきた。=Sau khi hạ quyết tâm sắt đá vì món bánh Cheese Cake, Erika đã dắt theo {playername} cùng đi theo Croce đặt chân đến vùng đất Gio Teogonia, nơi cô bé Người máy sinh học này đang sinh sống.
+……さっきのジオ・ゲヘナってところと違って、\n今度は随分とメルヘンチックな場所ね。\nこれはこれでフワフワしすぎてて落ち着かないけど……=……Khác hẳn với cái nơi nóng nực như thiêu đốt Gio Gehenna vừa nãy, vùng đất này trông cứ như bước ra từ trong truyện cổ tích ấy nhỉ. Cơ mà phong cảnh ở đây cứ bồng bềnh thơ mộng quá mức làm tôi thấy không được quen cho lắm……
 このあたりは金平糖の花畑ですねっ！\nチーズケーキはこの先の丘を越えたところに\nたくさん咲いてますよっ♪=Khu vực xung quanh đây là cánh đồng hoa kẹo đường Konpeito đấy ạっ! Còn bánh Cheese Cake thì mọc nở rộ nhiều lắm ở phía bên kia ngọn đồi trước mặt kia kìaっ♪
 ……咲く？　ケーキが？=……Nở rộ á? Bánh ngọt mà cũng biết nở hoa mọc trên cây hả?
 むむっ、反応を検知っ！\n見えてきましたっ！\nチーズケーキの花吹雪ですっ！=Hửm, hệ thống phát hiện có phản xạ năng lượng rồi nèっ! Em nhìn thấy rồiっ! Là một cơn mưa hoa tuyết Cheese Cake kìa các anh chị ơiっ!
@@ -274,7 +274,7 @@ Chapter 3
 っ……なんでもないわ……！=ッ……Không có gì đâu……!
 とにかく、任務完了よ。\n協力に感謝するわ、クローチェさん。=Dù sao thì, nhiệm vụ đã hoàn thành xuất sắc. Rất cảm ơn sự phối hợp tác chiến của em nhé, Croce.
 こちらこそ、ご一緒できてとっても楽しかったですっ！\nここでお別れなのは、ちょっと寂しいですけど……=Em cũng vậy ạ, được đồng hành cùng hai người em vui lắm luôn áっ! Phải nói lời chia tay ở đây thì trong lòng em có chút đượm buồn và luyến tiếc thật, nhưng mà……
-エリカさんさえよければっ！\n今度、ジオ・テオゴニアのみなさんと一緒にお茶会をしましょうっ。\nいつでも歓迎しますのでっ♪=Nếu chị Erika không chêっ! Lần tới chúng mình hãy cùng tổ chức một buổi tiệc trà với tất cả mọi người ở Geo Teogonia nha. Nơi đây lúc nào cũng dang rộng vòng tay chào đón chị ghé chơi đấy ạっ♪
+エリカさんさえよければっ！\n今度、ジオ・テオゴニアのみなさんと一緒にお茶会をしましょうっ。\nいつでも歓迎しますのでっ♪=Nếu chị Erika không chêっ! Lần tới chúng mình hãy cùng tổ chức một buổi tiệc trà với tất cả mọi người ở Gio Teogonia nha. Nơi đây lúc nào cũng dang rộng vòng tay chào đón chị ghé chơi đấy ạっ♪
 お茶会……か。\nそうね、たまにはそういうのもいいかもね。=Tiệc trà sao…… À. Phải rồi, thi thoảng đổi gió tham gia mấy buổi tiệc như thế cũng không tồi đâu.
 つかの間の友情を育んだ二人は、\n別れを惜しみながらもいつかの再会を約束するのだった──=Sau khi vun đắp một tình bạn đẹp đẽ dù chỉ trong khoảng thời gian ngắn ngủi, cả hai người lưu luyến vẫy tay chào tạm biệt nhau và cùng hẹn ngày tái ngộ vào một dịp không xa──
 隊長！　おかえりなさい！=Đội trưởng! Chị đã về rồi ạ!

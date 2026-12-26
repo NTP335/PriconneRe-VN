@@ -1,5 +1,5 @@
 幸雨澄花の記憶から抽出されたデータから、七冠全ての力をもった存在が\n生まれる。それに対抗するため、ラビリスタは七冠のメンバーを招集、全\n員の力で過去から生まれた強敵を打ち倒すのであった。=Từ dữ liệu trích xuất từ ký ức của Yukisame Sumika, một tồn tại mang sức mạnh của tất cả Thất Quan đã được sinh ra. Để đối đầu với mối đe dọa này, Labyrista đã triệu tập các thành viên của Thất Quan, và bằng sức mạnh của tất cả mọi người, họ đã đánh bại kẻ thù hùng mạnh sinh ra từ quá khứ.
-自身の記憶が狙われているという、\nアメスの元となった少女、幸雨澄花。\n彼女に異変が起き、あふれ出す記憶を垣間見る{playername}。=Thiếu nữ là nguyên mẫu của Ames, Yukisame Sumika, nói rằng ký ức của mình đang bị nhắm tới. Một sự cố xảy ra với cô ấy, và {playername} đã thoáng nhìn thấy những ký ức đang tuôn trào.
+自身の記憶が狙われているという、\nアメスの元となった少女、幸雨澄花。\n彼女に異変が起き、あふれ出す記憶を垣間見る{playername}。=Thiếu nữ là nguyên mẫu của Ameth, Yukisame Sumika, nói rằng ký ức của mình đang bị nhắm tới. Một sự cố xảy ra với cô ấy, và {playername} đã thoáng nhìn thấy những ký ức đang tuôn trào.
 その同時刻──=Vào cùng thời điểm đó──
 ……うん？\nこの揺れはなんだ、なにが起きている？=……Hửm? Sự rung chấn này là sao, chuyện gì đang xảy ra vậy?
 過去のクリスティーナ=Christina trong quá khứ

@@ -48,8 +48,8 @@ Rin
 ええー？　こんだけ人数いるならさ\n一人ぐらいいなくても…\n…って空気じゃないわけね\nはいはい、あたしも働きますよー=Ể～? Đông người thế này thì thiếu một người chắc cũng chẳng sao đâu nhỉ...\n...Mà xem ra không khí hiện tại không cho phép thế nhỉ.\nRồi rồi, tôi cũng chịu khó chiến đấu cùng mọi người là được chứ gì──
 うぅ…あんなのもうバグでしょ！？\nこんな無理ゲーに参戦したんだもん\n終わったらしばらく働かないから！\nダラダラゴロゴロするからね～！=Hừm... Đám đó rõ ràng là lỗi game mất rồi chứ gì nữa!? Đã lỡ tham gia vào cái trò chơi bất khả thi này rồi, nên khi mọi chuyện kết thúc, tôi nhất định sẽ không thèm làm việc gì nữa đâu đấy! Tôi sẽ cứ lười biếng nằm ườn ra lăn lóc cho mà xem~
 
-Nana
-ナーナだって頑張れるんだよっ！\n騎士ちゃんに、そう教わったもん！\nだから、すごく怖いけど…でもっ…\nナーナ、逃げたりしないよぉっ！=Nana cũng cố gắng hết mình được mà! Knight-chan đã dạy em điều đó cơ mà! Thế nên, dù có rất sợ... nhưng mà... Nana sẽ không trốn chạy đâu!
+Naana
+ナーナだって頑張れるんだよっ！\n騎士ちゃんに、そう教わったもん！\nだから、すごく怖いけど…でもっ…\nナーナ、逃げたりしないよぉっ！=Naana cũng cố gắng hết mình được mà! Knight-chan đã dạy em điều đó cơ mà! Thế nên, dù có rất sợ... nhưng mà... Naana sẽ không trốn chạy đâu!
 強そうな敵さんがいっぱい～っ！？\nこーなったら、ウルトラとっておき\nドーナツ！　ちょっと湿気てるけど\n…はい騎士ちゃん、あーんっ♪=Trông toàn là kẻ địch có vẻ mạnh không thôi~!? Nếu tình hình đã thế này thì phải đem món bánh Donut siêu đặc biệt ra thôi! Tuy hơi bị ẩm ướt một tí xíu nhưng mà... Nào, Knight-chan, há miệng ra nào ── "Aaaaa"♪
 
 Yukari
@@ -129,7 +129,7 @@ Isla
 来たね、お姉さんの出番ってやつ♪\nキミと一緒に戦えるなんて、あたし\nテンション最高潮だよ！　あははっ\nさ、思いっきり暴れちゃおっか！=Đến lúc chị đây ra sân rồi đây♪\nĐược chiến đấu cùng với cậu thế này khiến tớ phấn khích tột độ luôn đấy! Ahaha!\nNào, cùng quẩy hết mình thôi nào!
 
 Violet
-リーザ…どうしてもわたくしたちの\n前に立ちはだかるというのですね\nならばわたくしも覚悟を決めました\nこの手であなたを、倒します…！=Lisa... Hóa ra cậu vẫn khăng khăng muốn ngáng đường bọn tớ bằng mọi giá cơ à. Nếu đã vậy thì tớ cũng đã hạ quyết tâm rồi. Tớ sẽ chính tay đánh bại cậu...!
+リーザ…どうしてもわたくしたちの\n前に立ちはだかるというのですね\nならばわたくしも覚悟を決めました\nこの手であなたを、倒します…！=Liza... Hóa ra cậu vẫn khăng khăng muốn ngáng đường bọn tớ bằng mọi giá cơ à. Nếu đã vậy thì tớ cũng đã hạ quyết tâm rồi. Tớ sẽ chính tay đánh bại cậu...!
 
 Yui
 わたしたちの世界のためにも\nこの世界のためにも、\n絶対に負けられない…！\nがんばろうね、騎士クン=Vì thế giới của chúng ta, và cũng vì cả thế giới này nữa,\nchúng ta tuyệt đối không được phép thua cuộc...!\nCùng cố gắng hết mình nhé, Kỵ sĩ-kun!
@@ -144,7 +144,7 @@ Rino
 これぞまさに『四面そば』…\n敵多すぎでもう大盛りですけど\n秘密結社の一員として、妹として\nこの世界の平和は守り通しますっ！=Đây đích thị là tình cảnh "tứ bề thọ địch"… Dù kẻ địch đông đúc quá trời quá đất giống như một tô mì đầy ụ, nhưng với tư cách là một thành viên của hội kín, và cũng là một người em gái... Em nhất định sẽ bảo vệ nền hòa bình của thế giới này cho đến cùng!
 
 Yukino
-リ、リ、リーザちゃ…！\nリーザちゃはあてのこと、ヘタレの\nホジナシって思ってっかもだけど…\n前より成長したとこ、見せっから！=L-L-Lisa-cha...! Cậu có thể nghĩ tớ là một đứa vô tích sự, nhát gan... nhưng tớ sẽ cho cậu thấy tớ đã trưởng thành hơn trước nhiều rồi đấy nhé!
+リ、リ、リーザちゃ…！\nリーザちゃはあてのこと、ヘタレの\nホジナシって思ってっかもだけど…\n前より成長したとこ、見せっから！=L-L-Liza-cha...! Cậu có thể nghĩ tớ là một đứa vô tích sự, nhát gan... nhưng tớ sẽ cho cậu thấy tớ đã trưởng thành hơn trước nhiều rồi đấy nhé!
 田舎者で世間知らずなあてだけど…\n騎士さと一緒にいろんなとこ行って\n大切な思い出、いっぱいできたよ…\nだから守りてぇんだ、この世界…！=Dù tớ chỉ là một đứa nhà quê chẳng biết gì ngoài đời... nhưng nhờ đi đến bao nhiêu nơi cùng Kỵ sĩ-sa, tớ đã có được biết bao nhiêu kỷ niệm quý giá... Thế nên tớ mới muốn bảo vệ... thế giới này!
 
 Hiyori
@@ -204,7 +204,7 @@ Ayumi
 
 Satsuki
 いつ死んでもいいなんて\nもう思っちゃいねぇさ\nこの悪玉どもより、図太くしぶとく\n生き抜いてやろうじゃねぇか=Ý niệm muốn chết quách đi cho rồi, tao sớm đã dẹp bỏ nó từ lâu rồi nhé! Tao nhất định sẽ sống dai hơn, lỳ lợm hơn và sống khỏe hơn cái đám ác ôn, tồi bại này cho tụi mày xem!
-リザ公…手前ェどの面下げて\n俺の前に出てきやがった\nまァいいさ、何聞いても今更だ\nここで落とし前つけてもらうぜ=Công tước Lisa... Đồ khốn, mặt dày thế nào mà dám xuất hiện trước mặt tao hả?\nThôi cũng được, giờ có nói gì đi nữa thì cũng muộn rồi.\nChuẩn bị trả giá cho món nợ này đi!
+リザ公…手前ェどの面下げて\n俺の前に出てきやがった\nまァいいさ、何聞いても今更だ\nここで落とし前つけてもらうぜ=Công tước Liza... Đồ khốn, mặt dày thế nào mà dám xuất hiện trước mặt tao hả?\nThôi cũng được, giờ có nói gì đi nữa thì cũng muộn rồi.\nChuẩn bị trả giá cho món nợ này đi!
 
 Mahiru
 こんな舞台で漫才したって\nみんなもお天道さんもどんよりだべ\n安心して笑ってられる世界を\nオラたちで取り戻すど！　おー！=Biểu diễn tấu hài trên một cái sân khấu thế này thì\nđến cả ông mặt trời cũng phải ủ rũ u ám cho mà xem!\nChúng ta hãy cùng nhau giành lại một thế giới mà\nmọi người có thể vô tư cười đùa trong yên bình thôi nào! Ồ —!
@@ -287,7 +287,7 @@ Chloe
 なっつ、狐のねえさんいるじゃん\nまだ現役で悪モンやってたんだ\nてか中ボスポジに降格してるくね？\n世界の敵界隈、意外とせちがれーな=Hoài niệm ghê ta, có cả chị đại hồ ly ở đây nữa kìa!\nTính ra vẫn còn đang bám trụ làm kẻ ác kỳ cựu cơ à?\nMà hình như bị giáng cấp xuống làm mid boss hay sao rồi ý nhỉ?\nCái giới phe phản diện này dạo này cũng khắc nghiệt phết đấy chứ lị!
 
 Violet
-恐るべき方々ばかりです…\nですがわたくしは絶対に退きません\nジオ・ニヴルヘルの姫として\nこの世界を守ると決めたのです！=Toàn là những vị khách vô cùng đáng sợ và khủng khiếp...\nNhưng mà ta tuyệt đối sẽ không lùi bước đâu!\nVới tư cách là Công chúa của Geo Niflhell...\nTa đã hạ quyết tâm sẽ bảo vệ thế giới này bằng mọi giá!
+恐るべき方々ばかりです…\nですがわたくしは絶対に退きません\nジオ・ニヴルヘルの姫として\nこの世界を守ると決めたのです！=Toàn là những vị khách vô cùng đáng sợ và khủng khiếp...\nNhưng mà ta tuyệt đối sẽ không lùi bước đâu!\nVới tư cách là Công chúa của Gio Nivlhel...\nTa đã hạ quyết tâm sẽ bảo vệ thế giới này bằng mọi giá!
 
 Illya
 ここはいずれわらわが支配する世界\nつまり、わが領地に等しきもの…\n奴らのような不届き者の蛮行、\n見過ごすわけにはいかぬわ！=Nơi này sớm muộn gì cũng sẽ là thế giới do một tay ta thống trị,\nNói cách khác, nó chẳng khác nào lãnh thổ riêng của ta cả...\nMấy hành vi ngang ngược, vô lễ của cái đám vô lại đó,\nta quyết không thể làm ngơ cho qua chuyện được đâu nhé!
@@ -346,7 +346,7 @@ Wakana
 
 Lului
 姫姉しゃまも騎士しゃんも\nみなしゃん戦ってるんでしゅ\nあたちだって負けましぇん！\n一生懸命がんばりましゅ～！=Công chúa tỷ tỷ và cả hiệp sĩ ca ca nữa,\nmọi người đều đang chiến đấu cơ mà,\nem cũng sẽ không chịu thua kém đâu!\nNhất định em sẽ cố gắng hết mình cho xem～!
-リーザ姉しゃまが裏切ったなんて\nあたち、信じたくないでしゅ…！\nだから直接聞きにいきましゅ\n吸盤ぜんぶで捕まえてでも…！=Chị Lisa mà phản bội ư, em... em tuyệt đối không muốn tin chút nào hết...!\nThế nên em phải tự mình đến hỏi cho ra lẽ mới được...\nCho dù có phải dùng tất cả mấy cái xúc tu để tóm chặt lấy chị ấy đi nữa...!!
+リーザ姉しゃまが裏切ったなんて\nあたち、信じたくないでしゅ…！\nだから直接聞きにいきましゅ\n吸盤ぜんぶで捕まえてでも…！=Chị Liza mà phản bội ư, em... em tuyệt đối không muốn tin chút nào hết...!\nThế nên em phải tự mình đến hỏi cho ra lẽ mới được...\nCho dù có phải dùng tất cả mấy cái xúc tu để tóm chặt lấy chị ấy đi nữa...!!
 
 Creditta
 ああもうはあもう、あっちこっち\n滅茶苦茶にしてくださってからに！\n復興費用の賠償はどなたに\n請求すればよろしいのかしら！？=Trời ơi là trời, thật tình đấy!\nQuậy cho nát bét cả trong lẫn ngoài, đông sang tây thế này rồi đấy!\nThế rốt cuộc là chị phải đi đòi bồi thường chi phí tái thiết từ cái mặt mũi đứa nào bây giờ hả hả!?
@@ -358,7 +358,7 @@ Muimi
 
 Lyrael
 穢らわしい、色狂いの山羊めが\n我が従僕を傀儡としてくれた借り、\n兆倍──否、京倍にして\n返してくれようぞ。崩雷夜天！=Đồ con dê dơ bẩn, dâm đãng kia...\nMón nợ ngươi dám biến thuộc hạ trung thành của ta thành con rối điều khiển,\nta sẽ bắt ngươi trả gấp một nghìn tỷ lần... không, gấp mười triệu tỷ lần!\nLÔI ĐỘNG MÀN ĐÊM - BÙNG NỔ!!
-ジオ・テオゴニアの姫として\nこの星に生きる一個として\nこれ以上の蹂躙を許すわけには\nいきません。そうですね？　騎士=Với tư cách là Công chúa của Geo Teogonia,\nvà là một sinh linh đang sinh sống trên tinh cầu này,\nta tuyệt đối không thể dung thứ cho sự tàn phá thêm nữa.\nĐúng không hả, Hiệp sĩ?
+ジオ・テオゴニアの姫として\nこの星に生きる一個として\nこれ以上の蹂躙を許すわけには\nいきません。そうですね？　騎士=Với tư cách là Công chúa của Gio Teogonia,\nvà là một sinh linh đang sinh sống trên tinh cầu này,\nta tuyệt đối không thể dung thứ cho sự tàn phá thêm nữa.\nĐúng không hả, Hiệp sĩ?
 
 Ruka
 世界の危機とあっちゃあ\nアタシたち黄昏時の住人でも\n黙っちゃいられないね！\nひとっ働きさせてもらおうかい！=Đã là nguy trọng của cả thế giới rồi thì\ndù có là người của Đoàn Lữ Hành Lúc Chạng Vạng đi nữa\nthì tụi này cũng không thể làm ngơ ngồi yên được đâu nha!\nNào, cùng nhau làm một vố ra trò cho nên chuyện thôi nào!
@@ -377,7 +377,7 @@ Misora
 騎士さんと力を合わせればどんな\n敵もほにゃららら～★　って感じで\nなんとかなると思うんですよねー\nほら、主人公補正ってやつで♪=Chỉ cần hợp sức với anh Hiệp sĩ thì dù có là kẻ thù nào đi nữa cũng sẽ kiểu blah-blah-blah~★ rồi mọi chuyện sẽ đâu vào đấy thôi ấy mà～\nNào, nhờ có cái gọi là hào quang nhân vật chính đấy nhé♪
 
 Grace
-リーザ…今度こそ、決着の時ね\nいくら頭数を揃えても私は…いえ\n私と騎士氏は絶対に負けないわ\nこの槍で、冥界に送り返してあげる=Lisa... Cuối cùng cũng đến lúc chúng ta giải quyết dứt điểm rồi đây.\nCho dù các người có kéo đông đến đâu đi nữa thì tôi... không,\ncả tôi và ngài Hiệp sĩ sẽ tuyệt đối không bao giờ thua cuộc.\nDùng cây thương này, tôi sẽ tiễn cô quay về âm phủ!
+リーザ…今度こそ、決着の時ね\nいくら頭数を揃えても私は…いえ\n私と騎士氏は絶対に負けないわ\nこの槍で、冥界に送り返してあげる=Liza... Cuối cùng cũng đến lúc chúng ta giải quyết dứt điểm rồi đây.\nCho dù các người có kéo đông đến đâu đi nữa thì tôi... không,\ncả tôi và ngài Hiệp sĩ sẽ tuyệt đối không bao giờ thua cuộc.\nDùng cây thương này, tôi sẽ tiễn cô quay về âm phủ!
 うーわ。あっちもこっちも\nボス級だらけじゃないですか\nま、ヴァイオレット姫には\n指一本触れさせませんけどね=Uwah. Hướng nào cũng toàn là mấy thể loại trùm sò xuất hiện không thế này...\nChà chà, nhưng mà đố đứa nào dám sờ đến một sợi tóc của công chúa Violet đấy nhé.
 
 Yuni

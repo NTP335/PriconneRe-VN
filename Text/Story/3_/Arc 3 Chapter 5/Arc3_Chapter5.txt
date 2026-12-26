@@ -10,7 +10,7 @@ Summary:
 
 恐竜型の魔物=Quái Thú Khủng Long
 巨大怪獣=Quái Thú Khổng Lồ
-リリ・ハッピーちゃん=Riri&Happy-chan
+リリ・ハッピーちゃん=Lily&Happy-chan
 
 ロストしてしまった人々を捜す{playername}たちは、\n裏世界『ジオ・テオゴニア』から『ジオ・ゲヘナ』へと旅立った。\nだが──=Tiếp tục tìm kiếm những người mất tích, {playername} và bạn bè của cậu ấy đã hành trình từ Thế Giới Đảo Ngược của "Gio Teogonia" đến "Gio Gehenna". \nVà─
 ──シャアアアアアッ！
@@ -62,7 +62,7 @@ Summary:
 それじゃあそれまで、おやつでガマンします！\nキャルちゃ～んっ！=Em sẽ ăn vài món snack cho đến lúc đó.\nKyaru～chan!
 くっつくなぁっ！\nただでさえクソ暑いんだから～っ！=Đừng dính vào em như thế! Nóng quá rồi!
 はな。=Hoa.
-えっ！？\nプレシアちゃん、お耳じゃなくてお鼻狙いですか！？\nたしかにキャルちゃん、お鼻もかわいくておいしそうですけど！=Eeeh?! Muốn mũi thay vì tai à, Precia-chan?!\nĐúng là mũi Kyaru-chan cũng dễ thương và ngon lành quá! (Chú thích: 'Hana' vừa nghĩa là 'hoa' vừa nghĩa là 'mũi')
+えっ！？\nプレシアちゃん、お耳じゃなくてお鼻狙いですか！？\nたしかにキャルちゃん、お鼻もかわいくておいしそうですけど！=Eeeh?! Muốn mũi thay vì tai à, Precia-chan?!\nĐúng là mũi Kyaru-chan cũng dễ thương và ngon lành quá!
 だぁっ、やめろバカどもっ！\n人の鼻を珍味みたいな扱いすんじゃないわよ～っ！=Này, dừng lại các đồ ngốc! Đừng coi mũi người ta như đồ ăn vặt!
 んーん。\nはな。=Mm～ *lắc đầu*\nHoa.
 おはな。=Rất nhiều hoa
@@ -283,7 +283,7 @@ Summary:
 んなもんほっとけ！\nっつうか全速力で逃げろ！\n丸焼きになっても知らねーぞっ！=Bỏ đi! Chạy nhanh còn kịp! \nĐừng đổ lỗi cho tôi nếu cuối cùng các cậu thành thịt nướng!
 老境により見境を無くした魔鳥は暴走し、\nその圧倒的な炎の力を世界すべてに撒き散らさんとしていた。=Con chim quái vật, đã mất lý trí vì tuổi già, điên cuồng tàn phá, rải sức mạnh hỏa diễm áp đảo khắp toàn thế giới.
 如何なさりんす？　お前さまらや。=Các cậu định làm gì?
-……迷う必要なんて、ありません。\nわたしたちは、この世界でさがしものを\nしなくちゃいけないんです。=...Không có lý do gì để chúng ta do dự. \nCó thứ chúng ta đang tìm kiếm trong thế giới này.\n(Ghi chú: Ở đây có chơi chữ...)
+……迷う必要なんて、ありません。\nわたしたちは、この世界でさがしものを\nしなくちゃいけないんです。=...Không có lý do gì để chúng ta do dự. \nCó thứ chúng ta đang tìm kiếm trong thế giới này.
 フェニックスをなんとかせねば、\nジオ・ゲヘナが燃え尽きるというのなら……是非もありません。=Nếu Phượng Hoàng phải được xử lý để ngăn Gio Gehenna thiêu thành tro... thì không còn lựa chọn nào khác.
 ……って。\n勢いよく答えちゃったのは\nまぁいいとして……=...Được rồi, bỏ qua việc tại sao chúng ta lại hăng hái với câu trả lời như vậy...
 「どうしよ～っ？」\n「どうしましょう……？」="Chúng ta nên làm gì?"\n"Phải làm sao đây...?"
@@ -550,7 +550,7 @@ Summary:
 ……はぁ、はぁっ……=...Haah, haah...
 やはり、シャドウを出すのは負担が大きいです……\n……でも……=Như dự đoán, việc phát ra nhiều bóng tối vẫn khiến chúng ta bị tổn thương lớn... \n...Nhưng vẫn...
 リアさん……！\nまだ、大丈夫ですよね……！？=Ria...! Cậu vẫn tiếp tục được chứ...!?
-……は、はいっ、リリちゃんっ……\nプレシアちゃんもっ……=...Ừ-Ừ, Riri-chan... \nPrecia-chan cũng vậy...
+……は、はいっ、リリちゃんっ……\nプレシアちゃんもっ……=...Ừ-Ừ, Lily-chan... \nPrecia-chan cũng vậy...
 ん。\nまだ。\nやれる。=Ừm. Chưa.\nCó thể tiếp tục.
 『シャドウ──=『Bóng tối──
 ──ヲ～～～ッホッホッホッホ♪=Ohohoho♪
@@ -622,7 +622,7 @@ Summary:
 しょうがない……！\nいったん下りるわよ、あんたたちっ！=Không còn lựa chọn nào khác...!\nHãy hạ xuống trước mọi người!
 ですが、キャル様……！=Nhưng, tiểu thư Kyaru...!
 あんたたちも、体力限界でしょ！？\nシャドウ出すたびしんどそうにしてるくせに！=Tất cả các cậu đã đến giới hạn rồi!\nMỗi lần triệu hồi bóng tối, cậu trông như sắp sập bất cứ lúc nào!
-っ……\nリリちゃん、プレシアちゃん！\nここは、一度下がりましょう……！=...Ugh!\nRiri-chan, Precia-chan! Chúng ta hãy rút lui trước...!
+っ……\nリリちゃん、プレシアちゃん！\nここは、一度下がりましょう……！=...Ugh!\nLily-chan, Precia-chan! Chúng ta hãy rút lui trước...!
 困りましたね……\n鳳凰自身の炎による自傷は元より、\nわたくしたちもかなり攻撃を加えているのですが。=Điều này khá là phiền phức...\nKhông chỉ nó tự làm tổn thương mình bằng ngọn lửa của chính nó, chúng ta còn đánh trúng nó vài cái nữa.
 あの生きた焼き鳥さんが、本当にこんがり焼き上がるまでは\nあともう二押しくらいは必要っぽいですね。\n……というか……=...Nhưng con gà chưa nướng kia vẫn cần ít nhất vài bước nữa để nướng chín hoàn hảo nhỉ...
 手傷を負わせた結果。\nより見境なく飛び回るようになって──\nこっちの被害が、深刻です。=Và do những vết thương, nó trở nên còn liều lĩnh hơn.\n─Trong khi phía chúng ta đã chịu tổn thất nghiêm trọng.
@@ -707,7 +707,7 @@ Summary:
 『シャドウ・ランページ』……！！=『Cuộc Phóng Đại Bóng Tối』...!!
 ──キュオオオオオッ！！=*Tiếng rít*
 ……えっ？\nフェニックスさんの動きが、変わった……？=...Hả? \nCử động của Phoenix đã thay đổi...?
-あらぬ方へと、飛び去ろうと──\nいえ。\nまるでリリさまたちから、逃げるかのようにも見えますが……=Có vẻ như nó cố ý bay đi sai hướng\n—Hay nói đúng hơn, cố ý bỏ chạy khỏi nhóm của Lady Riri...
+あらぬ方へと、飛び去ろうと──\nいえ。\nまるでリリさまたちから、逃げるかのようにも見えますが……=Có vẻ như nó cố ý bay đi sai hướng\n—Hay nói đúng hơn, cố ý bỏ chạy khỏi nhóm của Lady Lily...
 否。\n……なんともはや。\nこの土壇場に……=Không.\n...Thật thú vị.\nNgay vào phút chót...
 媛──あの動きは、どういう？=Công chúa, điều này cho thấy điều gì?
 『彼女』の目が覚めたのでありんしょう。\n【アルターメイデン】──\nあの初心な娘御らの意気を受け、ほんの幽かに。=Có vẻ như 'cô ấy' đã tỉnh dậy.\nVì những thiếu nữ ngây thơ ─【Alter Maiden】─ đã khuấy động những gì còn lại trong cô ấy bằng quyết tâm chân thành của họ, dù chỉ là mơ hồ.
@@ -759,7 +759,7 @@ Cutscene:
 ……カレイドフェニックスの最期を見届けた\n{playername}とネフィ＝ネラは、鉄の蛇に乗って\n仲間たちの元へと帰還した。=...Sau khi chứng kiến những phút giây cuối cùng của Phượng Hoàng Kaleidoscope, {playername} và Nephi-Nela trở về đồng đội trên con rắn sắt.
 {playername}っ！={playername}!
 キャルちゃん、平気……！？=Kyaru-chan, cậu ổn chứ...!?
-あたしはぜんぜん大丈夫よ。\nでも、リリたちの方が……=Tớ hoàn toàn ổn. \nNhưng Riri và mấy người kia thì...
+あたしはぜんぜん大丈夫よ。\nでも、リリたちの方が……=Tớ hoàn toàn ổn. \nNhưng Lily và mấy người kia thì...
 兄、様……=Nii-sama...
 ……ぷしゅう。=...Pushu.
 し、心配しないでください、お兄さん。キャルさんも。\n少し休んだので、もう大丈夫ですから……=K-Không cần lo cho bọn tớ, Onii-san. Cậu và Kyaru nữa.\nBọn tớ đã nghỉ ngơi một lúc rồi, nên giờ应该 ổn rồi...

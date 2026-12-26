@@ -4,7 +4,7 @@
 活動の輪を広げるため、ネアとカリザを勧誘するミソラたち。嫌がるカリザだが『勝てば入部、負ければクラブ改名』という取引でネアとミソラは水上尻相撲を行う。ミソラが勝利したため二人は入部することに。=Misora cố gắng tuyển Nea và Kariza để mở rộng câu lạc bộ của mình. Mặc dù Kariza phản đối, Misora và Nea thỏa thuận: Nếu Misora thắng, Nea và Kariza sẽ gia nhập câu lạc bộ. Nhưng nếu Nea thắng, câu lạc bộ sẽ được đổi tên. Misora cuối cùng đã thắng, vì vậy Nea và Kariza đã gia nhập câu lạc bộ.
 
 多くの人で賑わうビーチ。\nそこを活動拠点としたイイコトクラブは、\nイイコトと称して、パトロールを行っていた。=Bãi biển tấp nập du khách. Câu lạc bộ Làm Điều Tốt hiện đang dùng nơi đây làm căn cứ, tuần tra khu vực nhân danh "làm điều tốt".
-人が多いとパトロールのしがいもありますねー\n騎士さん、リリちゃん。\nそっちはどーでした？=Có nhiều người thế này thì việc tuần tra cũng đáng giá.\nKishi-san, Riri-chan, bên đó sao rồi?
+人が多いとパトロールのしがいもありますねー\n騎士さん、リリちゃん。\nそっちはどーでした？=Có nhiều người thế này thì việc tuần tra cũng đáng giá.\nKishi-san, Lily-chan, bên đó sao rồi?
 はい……実は、少々苦戦しております。\n違背なさるお客様に、ルールを守るようにお願いしているのですが\nなかなか聞き入れてもらえず……ミソラ様はいかがでしたでしょうか？=Phải... thành thật mà nói, kết quả của chúng tôi rất khiếm khuyết. Chúng tôi đã khuyên du khách tuân thủ nội quy bãi biển, nhưng lời khuyên của chúng tôi không được lắng nghe... Còn cô Misora thì sao?
 そーなんですねー\nこっちは、迷惑客とか？\nしつこいナンパ師とか、シズめときましたよ★=Ừ~\nCó một anh chàng khá phiền phức, phải không?\nAnh ta cứ tán tỉnh em hoài, nên em đã xử lý anh ta rồi★
 し、沈める……？\n冗談でございますよね……=X-Xử lý...?\nTôi chỉ hy vọng cô nói đùa thôi...
@@ -45,7 +45,7 @@
 おやおやー\nちょーどイイですねー♪=Ôi chà~ may mắn thật~♪
 あれは、ネア様とカリザ様……？\nとはいえ、勧誘どころではなさそうですが……=Không phải... là tiểu thư Nea và ngài Kariza...?\nNhưng dường như họ không mấy cởi mở với việc tuyển dụng lúc này...
 まぁまぁ、見ててください♪\nおーいネアさん、カリザくーん★\nどーしたんですかー？=Nào nào, cứ xem tôi đã♪\nHeeeey, Nea-saaan, Kariza-kuuun★ Có chuyện gì vậy~?
-お、ミソラちゃんじゃ～ん♪\nてか、リリちゃんも騎士きゅんもいるし。\nレアな組み合わせじゃね？=Ồ, nếu không phải Misora-chan~♪\nCùng Riri-chan và Kishi-kyun nữa.\nĐúng là combo hiếm có, phải không?
+お、ミソラちゃんじゃ～ん♪\nてか、リリちゃんも騎士きゅんもいるし。\nレアな組み合わせじゃね？=Ồ, nếu không phải Misora-chan~♪\nCùng Lily-chan và Kishi-kyun nữa.\nĐúng là combo hiếm có, phải không?
 クソッ。\nめんどくせェ奴らが増えやがった……=Khốn kiếp.\nGiờ lại còn có thêm người phiền phức nữa...
 てか聞いて聞いて～\nせっかく楽しく水かけっこしてんのに、\nカリザきゅん、立ち入り禁止の崖からダイブしよーとすんだよー=Này, nghe đây~\nHai đứa mình đang vui chơi dưới nước, nhưng Kariza-kyun lại đi vào khu cấm và định nhảy vọt xuống vách đá~
 ケッ！\n何しよーと、オレの勝手だろ。\nほっとけクソが。=Hừ! Chuyện của mấy người à?\nTôi muốn làm gì thì làm, đừng có mà bám theo tôi!
@@ -67,7 +67,7 @@ cutscene dialogue
 ふふ、ちゃんと村長さんの許可も取ってますから=Hehe, em đã xin phép sếp rồi.
 ぷはぁ……=Pwah...
 安全性もバッチリです=Mọi biện pháp an toàn đều hoạt động như dự định.
-さんきゅーリリちゃん=Cảm ơn, Riri-chan~
+さんきゅーリリちゃん=Cảm ơn, Lily-chan~
 これならショタも安全に飛び込めるっしょ=Theo cách này, ngay cả một thằng shota cũng có thể nhảy yên tâm.
 じゃあ、約束通りいいですか？=Vậy, đúng như chúng ta thỏa thuận rồi nhỉ?
 もち♡=Chắc chắn rồi♡

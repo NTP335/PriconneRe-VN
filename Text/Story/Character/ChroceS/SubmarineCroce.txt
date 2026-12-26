@@ -56,7 +56,7 @@ Chapter 1
 覇瞳皇帝さんは、わたしが成長したって言ってくれましたっ。\nライラエルさまにエネルギーを充填してもらわなくても大丈夫ですし、\nたくさんの世界で、たくさんの人たちがわたしを受け入れてくれますっ。=Kaiser Insight-san đã từng khen rằng em đã thực sự trưởng thành rồi. Em đã không còn cần phải nhờ đến sự tiếp viện năng lượng từ Lyrael-sama nữa, và ở muôn hình vạn trạng các thế giới khác nhau, đã có rất nhiều người sẵn sàng mở rộng vòng tay chào đón em.
 それでもっ。わたしは、ライラエルさまのシュヴァリエですからっ！=Dù cho là vậy đi nữa. Em vẫn mãi là vị hiệp sĩ trung thành của Lyrael-sama cơ mà!
 ──はいっ！！！=──Vâng ạ!!!
-{playername}とクローチェはライラエルと話すため、\nジオ・テオゴニアへ向かう準備を進めるのであった。=Để có thể trực tiếp đối thoại với Lyrael, {playername} và Croce bắt đầu tất bật chuẩn bị hành trang lên đường hướng về Geo Teogonia.
+{playername}とクローチェはライラエルと話すため、\nジオ・テオゴニアへ向かう準備を進めるのであった。=Để có thể trực tiếp đối thoại với Lyrael, {playername} và Croce bắt đầu tất bật chuẩn bị hành trang lên đường hướng về Gio Teogonia.
 
 Player Prompts
 あれ、この声は……？=Ơ, giọng nói này là...
@@ -84,7 +84,7 @@ New Titlecards
 海水浴客の男性=Nam du khách tắm biển
 
 Chapter 2
-ライラエルと話をするため、ジオ・テオゴニアへやってきた\n{playername}とクローチェは──={playername} và Croce đã đến Geo Teogonia để nói chuyện với Lyrael...
+ライラエルと話をするため、ジオ・テオゴニアへやってきた\n{playername}とクローチェは──={playername} và Croce đã đến Gio Teogonia để nói chuyện với Lyrael...
 チェンジ・クローチェ、エアリアルっ！=Biến hình Croce, dạng Trên không!
 換装完了っ！　ナイトさんっ、わたしの背中に乗ってくださいっ！\nキャッスル・オブ・パルフェまでひとっ飛びしちゃいますよ～っ！=Hoàn tất thay đổi trang bị! Knight-san, xin hãy leo lên lưng em nhé! Tụi mình sẽ bay một mạch thẳng tới Lâu Đài Parfait luôn nha~ạ!
 はいっ、管理者なのでっ♪\n『さかさまの塔』からユニットを射出して、合体すれば、\nどんな姿も自由自在ですっ♪=Vâng ạ, vì em là Người quản lý mà♪ Chỉ cần phóng các khối đơn vị từ 'Tháp Đảo Ngược' ra rồi hợp thể lại, em có thể biến hóa thành bất kỳ hình dạng nào tùy thích luôn đấy♪
@@ -95,7 +95,7 @@ Chapter 2
 クローチェ～！　どこにいってたんじゃ！\nオマエがシュヴァリエを解任されたと聞いて、ワシは、ワシは～！=Croce ơi~! Con đã đi đâu bạt tông bạt tích vậy hả! Nghe tin con bị bãi nhiệm chức danh Hiệp sĩ (Chevalier) mà ông đây, ông đây lo muốn chết khiếp luôn nè~t!
 ポポおじいさんってば、わたしはどこにも行ったりしませんよ～っ。\nシュヴァリエのことも、これからライラエルさまと\nお話ししに行くつもりですっ。=Ông nội Popo này, con có đi đâu mất tăm mất tích đâu nào~. Về chuyện Hiệp sĩ, con cũng đang định đi gặp Lyrael-sama để thưa chuyện trực tiếp đây ạ.
 そ、そうじゃ！　ライラエルさまと言えば、大変なんじゃよ！=Đ, Đúng rồi đấy! Nhắc tới Lyrael-sama mới nhớ, đang có chuyện lớn cực kỳ nguy cấp rồi con ơi!
-突然、火を噴く巨大な魔物がラモリール平原に現れて、暴れだしてな……\nたぶん、ジオ・ゲヘナのほうから紛れ込んだ魔物だと思うんじゃが……！=Bỗng dưng có một con quái vật khổng lồ phun lửa xuất hiện ở Bình nguyên Lamoril rồi nổi điên quậy phá tơi bời hoa lá... Chắc là con quái vật nào đó lọt sổ đi lạc từ vùng đất Geo Gehenna sang đây rồi...!
+突然、火を噴く巨大な魔物がラモリール平原に現れて、暴れだしてな……\nたぶん、ジオ・ゲヘナのほうから紛れ込んだ魔物だと思うんじゃが……！=Bỗng dưng có một con quái vật khổng lồ phun lửa xuất hiện ở Bình nguyên Lamoril rồi nổi điên quậy phá tơi bời hoa lá... Chắc là con quái vật nào đó lọt sổ đi lạc từ vùng đất Gio Gehenna sang đây rồi...!
 ライラエルさまが、この間の戦いで皆も疲れておるだろうと\nお一人で討伐に向かわれてしまったんじゃ！=Vì nghĩ rằng mọi người vừa trải qua trận chiến vừa rồi chắc hẳn đều đã mệt rã rời, nên Lyrael-sama đã một thân một mình lao đi chinh phạt nó luôn rồi!
 えっ！？\nライラエルさまが……っ？=Hả...!?\nLyrael-sama đã... đơn thương độc mã đi sao...?
 ナイトさん、行きましょうっ！\nポポおじいさん、ライラエルさまが向かったのは平原のどのへんか\n教えてくださいっ！=Đi thôi nào Knight-san! Ông nội Popo ơi, xin hãy chỉ cho con biết Lyrael-sama đã đi hướng nào ở ngoài bình nguyên với ạ!
@@ -105,7 +105,7 @@ Chapter 2
 エアリアルブラストームッ！！=Bão lốc không chiến - Aerial Blastormmm!!
 クローチェさんと、騎士さん……っ？\nあ、ありがとうございます……！=Là Croce-san và cả... Knight-san ư? C-Cảm ơn hai người nhiều lắm ạ...!
 大丈夫ですかっ、ヴルムちゃんっ、リンドちゃんっ？\nどこか怪我とかは……っ。=Hai em có sao không, Wyrm-chan, Lind-chan? Có bị thương ở đâu không đấy...
-あたしたちなら大丈夫ですよ。\nジオ・ゲヘナのほうから流れ込んだか知らないですけど、\n数が多くて厄介なだけで。=Tụi em hoàn toàn khỏe mạnh bình thường không sao hết. Chẳng biết có phải trôi dạt tràn sang từ Geo Gehenna hay không nữa, chỉ là số lượng quá đông đúc nên hơi phiền phức chút thôi.
+あたしたちなら大丈夫ですよ。\nジオ・ゲヘナのほうから流れ込んだか知らないですけど、\n数が多くて厄介なだけで。=Tụi em hoàn toàn khỏe mạnh bình thường không sao hết. Chẳng biết có phải trôi dạt tràn sang từ Gio Gehenna hay không nữa, chỉ là số lượng quá đông đúc nên hơi phiền phức chút thôi.
 それよりも、ライラエルさまが一番厄介そうな魔物の\nところへ向かっていっちゃったんで。\nここはあたしと姉貴でなんとかしますから、追ってください。=Hơn thế nữa, Lyrael-sama đã một mình lao thẳng đến chỗ con quái vật trông có vẻ nguy hiểm và phiền phức nhất rồi kìa. Chỗ này cứ để hai chị em em lo liệu xử lý, anh chị cứ mau đi đuổi theo ngài ấy đi.
 ……でも……っ。=...Nhưng mà...
 心配ないって言ってんでしょ。\n──それに、クロさんはライラエルさまに用があるんじゃないんですか？=Đã bảo là không phải lo lắng gì cơ mà.──Vả lại, chẳng phải chị Kuro đang có chuyện hệ trọng cần tìm Lyrael-sama lắm cơ à?
@@ -154,23 +154,23 @@ Player Prompts
 自分で換装できるの……！？=Cậu có thể tự động thay đổi trang bị cơ thể mà không cần ai hỗ trợ luôn á...?!
 
 Chapter 3
-クローチェとライラエルが和解してから数日後。\nジオ・テオゴニアに滞在していた{playername}は、\n折を見てランドソルへ戻ろうかと考えていたが──=Vài ngày sau khi Croce và Lyrael giảng hòa.{playername}, người vẫn đang lưu lại ở Geo Teogonia, đang tính toán xem khi nào có cơ hội thuận lợi thì sẽ quay trở lại Landosol──
+クローチェとライラエルが和解してから数日後。\nジオ・テオゴニアに滞在していた{playername}は、\n折を見てランドソルへ戻ろうかと考えていたが──=Vài ngày sau khi Croce và Lyrael giảng hòa.{playername}, người vẫn đang lưu lại ở Gio Teogonia, đang tính toán xem khi nào có cơ hội thuận lợi thì sẽ quay trở lại Landosol──
 騎士。\n呼び立てに応じていただき、感謝します。=Hỡi vị Kỵ sĩ.\nCảm ơn anh/cậu đã đáp lại lời triệu tập của ta.
 ……クローチェのこと、改めてお礼を言わせてください。\nあなたがあの子の背を押してくれたおかげで、\nわたしたちはお互いの本音を語り合うことができました。=...Về chuyện của Croce, xin hãy cho phép ta được gửi lời cảm ơn đến anh/cậu một lần nữa. Nhờ có anh/cậu đã đẩy em ấy một bước tiến về phía trước, mà chúng ta mới có thể cởi mở giãi bày những tâm sự thật lòng với nhau.
 ……騎士。\nランドソルに戻る前にもう一つだけ、\nわたしからあなたにお願いをしてもいいでしょうか。=...Hỡi vị Kỵ sĩ.\nTrước khi anh/cậu quay trở lại Landosol, ta có thể nhờ vả anh/cậu thêm một điều này nữa được không?
 はい。\n重ねてになり、申し訳なくはありますが……=Vâng ạ.\nTa biết là lại nhờ vả dồn dập thế này thì thật phiền phức cho anh/cậu, nhưng mà...
 ……わたしからの試練を、受けてほしいのです。=...Ta muốn anh/cậu hãy đón nhận thử thách từ ta.
-{playername}が連れてこられた平原には\nジオ・テオゴニアの民が大勢集まっていた。=Trên đồng bằng mà {playername} được dẫn tới, đông đảo người dân của Geo Teogonia đã tề tựu đông đủ từ lúc nào.
+{playername}が連れてこられた平原には\nジオ・テオゴニアの民が大勢集まっていた。=Trên đồng bằng mà {playername} được dẫn tới, đông đảo người dân của Gio Teogonia đã tề tựu đông đủ từ lúc nào.
 わ～っ、にぎやかですねっ。\nいったいなにがはじまるんでしょう……っ？=Oa~ náo nhiệt quá đi mất.\nKhông biết là sắp có chuyện gì bắt đầu diễn ra đây ta...?
 ──皆、よく集まってくれました。=──Mọi người, cảm ơn vì đã tề tựu đông đủ ở đây.
-わたしたち、ジオ・テオゴニアの民は、多くの戦いを乗り越えました。\n今日、このように平和な日を過ごせるのも、皆の尽力があったからです。=Chúng ta, những người dân của Geo Teogonia, đã vượt qua vô vàn trận chiến gian khổ. Ngày hôm nay, việc chúng ta có thể tận hưởng những khoảnh khắc bình yên thế này hoàn toàn là nhờ vào sự nỗ lực hết mình của tất cả mọi người.
-わたしから皆に、改めて感謝の言葉を。\nそして、その労をねぎらうために、今日はジオ・テオゴニアの\n国民すべてが参加する、大規模な茶会を開きたく思います。=Từ đáy lòng, ta muốn gửi lời cảm ơn sâu sắc đến tất cả mọi người một lần nữa. Và để khích lệ, an ủi tinh thần làm việc vất vả đó, hôm nay ta muốn tổ chức một buổi tiệc trà quy mô lớn với sự tham gia của toàn thể người dân Geo Teogonia.
+わたしたち、ジオ・テオゴニアの民は、多くの戦いを乗り越えました。\n今日、このように平和な日を過ごせるのも、皆の尽力があったからです。=Chúng ta, những người dân của Gio Teogonia, đã vượt qua vô vàn trận chiến gian khổ. Ngày hôm nay, việc chúng ta có thể tận hưởng những khoảnh khắc bình yên thế này hoàn toàn là nhờ vào sự nỗ lực hết mình của tất cả mọi người.
+わたしから皆に、改めて感謝の言葉を。\nそして、その労をねぎらうために、今日はジオ・テオゴニアの\n国民すべてが参加する、大規模な茶会を開きたく思います。=Từ đáy lòng, ta muốn gửi lời cảm ơn sâu sắc đến tất cả mọi người một lần nữa. Và để khích lệ, an ủi tinh thần làm việc vất vả đó, hôm nay ta muốn tổ chức một buổi tiệc trà quy mô lớn với sự tham gia của toàn thể người dân Gio Teogonia.
 お茶会ですかっ？\nみなさん全員で参加だなんて……なんだか楽しそうですっ♪=Tiệc trà á ư?\nMọi người cùng tham gia đông đủ thế này... nghe có vẻ vui ghê cơ chứ♪
 ……あれっ？\nでもここには、お茶もお菓子も見当たりませんけどっ……=...Ủa lạ nhỉ?\nNhưng mà ở đây, em chẳng thấy có trà hay bánh kẹo gì ở đâu cả...
 ふふ、よいところに気づきましたね、クローチェ。\n今回の茶会は……せっかくなので、皆がふれあえる\nレクリエーションにしようと思うのです。=Fufu, em đã tinh ý nhận ra điểm thú vị rồi đấy, Croce.\nNhân cơ hội hiếm có này, ta muốn biến buổi tiệc trà lần này thành một sự kiện giải trí gắn kết để mọi người có thể giao lưu và tương tác lẫn nhau.
 レクリエーション……ですか？=Sự kiện giải trí... ạ?
 姫さんが考案された催しかぁ。\nははっ、気合が入っちまうな！=Là trò chơi do chính Công chúa đại nhân nghĩ ra cơ à.\nHaha, nghe thế thôi là đã thấy hào hứng sục sôi cả người rồi đây!
-皆には二人一組になってもらい、限られた刻限の中で\nこのジオ・テオゴニアの地から茶菓子となるものを\n集めてもらいます。=Ta muốn mọi người chia thành từng cặp hai người, và trong khoảng thời gian giới hạn, hãy đi thu thập những nguyên liệu có thể làm bánh kẹo tráng miệng ngay trên mảnh đất Geo Teogonia này.
+皆には二人一組になってもらい、限られた刻限の中で\nこのジオ・テオゴニアの地から茶菓子となるものを\n集めてもらいます。=Ta muốn mọi người chia thành từng cặp hai người, và trong khoảng thời gian giới hạn, hãy đi thu thập những nguyên liệu có thể làm bánh kẹo tráng miệng ngay trên mảnh đất Gio Teogonia này.
 組み合わせは、故あってわたしが取り決めました。\n今から一覧を配るので、各自で目を通してください。=Các cặp đôi đã được ta sắp xếp theo một dụng ý nhất định. Giờ ta sẽ phát danh sách, mỗi người hãy tự xem lại phần của mình nhé.
 え～っと……\nあっ、わたしはナイトさんとペアみたいですっ！\nよろしくお願いしますね、ナイトさんっ♪=Hưm... để xem nào...\nÁ, hình như em được xếp chung một cặp với Knight-san rồi nè!\nRất mong được anh/cậu chiếu cố nhiều nha, Knight-san♪
 もっとも品質がよく、もっとも多くの茶菓子を集めた者たちには、\n特別な褒賞も用意しています。\nとはいえ、くれぐれも怪我などはしないように。=Những ai thu thập được những món tráng miệng chất lượng hảo hạng nhất với số lượng nhiều nhất sẽ nhận được phần thưởng đặc biệt từ ta. Dù vậy, hãy nhớ cẩn thận đừng để bị thương đấy nhé.
@@ -227,7 +227,7 @@ Chapter 3
 約束通り。\nあなたたちには褒賞……この『誓いの果実』を贈ります。=Đúng như những gì đã hứa từ trước.\nTa xin trao tặng phần thưởng này cho hai người... chính là 'Quả của Lời Thề' đây.
 これは……モモですかっ？\nなんだかハートみたいな形してますねっ。=Đây là... quả đào hả ngài?\nTrông hình dáng cứ ngộ ngộ tựa như trái tim ấy nhỉ.
 わわわっ！？　内部センサーがものすっごく反応してますっ！\nこのモモ、すっごくすっごく甘いみたいですっ！=Wawawa...!?\nCảm biến nội tại của em đang phát tín hiệu phản hồi cực kỳ khủng khiếp luôn nè!\nQuả đào này, hình như ngọt lịm phát hờn luôn ấy ạ!
-……その果実は本来、ジオ・テオゴニア王家の者が\n真に信頼を置ける配下へ贈るものです。\nこの果実を分け合った主従は、永久の誓いで結ばれると伝わっています。=...Theo truyền thống, loại quả này vốn dĩ là vật phẩm quý giá mà hoàng tộc Geo Teogonia chỉ ban tặng cho những bề tôi mà họ đặt trọn vẹn niềm tin tuyệt đối.\nNgười ta truyền tụng rằng, mối quan hệ Chủ - Tớ cùng nhau chia sẻ loại quả này sẽ được gắn kết chặt chẽ bởi một lời thề vĩnh cửu.
+……その果実は本来、ジオ・テオゴニア王家の者が\n真に信頼を置ける配下へ贈るものです。\nこの果実を分け合った主従は、永久の誓いで結ばれると伝わっています。=...Theo truyền thống, loại quả này vốn dĩ là vật phẩm quý giá mà hoàng tộc Gio Teogonia chỉ ban tặng cho những bề tôi mà họ đặt trọn vẹn niềm tin tuyệt đối.\nNgười ta truyền tụng rằng, mối quan hệ Chủ - Tớ cùng nhau chia sẻ loại quả này sẽ được gắn kết chặt chẽ bởi một lời thề vĩnh cửu.
 えっ……？\nそ、そんな大切なもの、いただいちゃっていいんですかっ？=Hả...?\nM, Một vật quan trọng nhường ấy, em nhận nó thật sự không sao chứ ạ?
 構いません。\n慕ってくれる国民や、あなたというかけがえのない友人……\nそれらをすでに得ているわたしには、必要のないものですから。=Hoàn toàn không vấn đề gì cả.\nBởi vì những thứ quý giá như thần dân luôn kính trọng ta, hay một người bạn tri kỷ vô giá là em...\nTa đều đã có đủ cả rồi, nên loại quả này đối với ta chẳng còn cần thiết nữa.
 ですが、クローチェ。\nマスターを必要とするあなたには、\nそれを分け合うべき相手がいるのではないですか？=Thế nhưng, Croce.\nĐối với một người luôn khao khát có một vị Master như em, chẳng phải bên cạnh em đã có sẵn một đối tượng thích hợp nhất để cùng chia sẻ nó rồi sao?
@@ -280,7 +280,7 @@ Chapter 4
 というわけでナイトさんっ！　再充填してくださ～いっ！=Thế nên là Knight-san ơi!\nXin hãy tiếp thêm năng lượng cho em đi nà~o!
 ええっ……あの人たち、こんなところでなにやってるんだろう……=Ể... Hai người kia đang làm gì ở chốn đông người thế này chứ...
 こ、こんな人前で抱き合うなんて！=Trời ơi, sao lại ôm nhau thắm thiết ngay giữa chốn đông người thế này cơ chứ!
-ナイトさんが案内してくれるんですかっ？\nえへへ、ジオ・テオゴニアとは反対ですねっ。=Là Knight-san sẽ dẫn em đi tham quan sao?\nEhehe, ngược lại hoàn toàn so với ở Geo Teogonia nhỉ.
+ナイトさんが案内してくれるんですかっ？\nえへへ、ジオ・テオゴニアとは反対ですねっ。=Là Knight-san sẽ dẫn em đi tham quan sao?\nEhehe, ngược lại hoàn toàn so với ở Gio Teogonia nhỉ.
 わたし、この世界のこともっともっと知りたいですっ。\n行きましょう、ナイトさんっ！=Em muốn tìm hiểu thêm thật nhiều, thật nhiều nữa về thế giới này.\nĐi thôi nào, Knight-san!
 ナイトさんっ、ナイトさんっ。\n一人でアイスを買えましたっ！=Knight-san ơi, Knight-san!\nEm đã tự mình mua được kem rồi nè!
 これがアイス……いただきますっ。\nもぐもぐ……甘くておいしいです～っ！=Đây chính là kem sao... Em xin phép thưởng thức ạ.\nNhai nhai... Vị ngọt lịm ngon tuyệt cú mèo luôn～!
@@ -301,7 +301,7 @@ Chapter 4
 そうなんですかっ？　ライラエルさまは、その方のことについて\n詳しいことを教えてくれませんでしたけど……=Thế ạ? Dù rằng Lyrael-sama không hề tiết lộ cụ thể bất cứ điều gì chi tiết về người đó cho em biết cả...
 でもっ、ライラエルさまは\nもっともっといろんなものを見てきなさいって言ってくれてっ。=Nhưng mà, Lyrael-sama vẫn ân cần căn dặn em rằng hãy đi thật nhiều nơi và chiêm ngưỡng thật nhiều điều kỳ thú mới mẻ hơn nữa.
 今はこの義体もテスト段階みたいですけどっ、\nいつかはもっとたくさんの人に行き渡るようになるかもって！=Hiện tại cơ thể nghĩa thể này có vẻ vẫn đang trong giai đoạn thử nghiệm thôi ạ, nhưng em nghe nói trong tương lai không xa, nó có thể sẽ được phổ biến rộng rãi cho rất nhiều người luôn đấy!
-そうしたらっ、ライラエルさまもっ、ジオ・テオゴニアのみなさんもっ！\nいつかこっちの世界にこられるようになるかもしれないですっ！=Nếu viễn cảnh đó thực sự xảy ra... thì có lẽ cả Lyrael-sama lẫn tất cả người dân ở Geo Teogonia đều sẽ có ngày đặt chân đến được thế giới này đấy ạ!
+そうしたらっ、ライラエルさまもっ、ジオ・テオゴニアのみなさんもっ！\nいつかこっちの世界にこられるようになるかもしれないですっ！=Nếu viễn cảnh đó thực sự xảy ra... thì có lẽ cả Lyrael-sama lẫn tất cả người dân ở Gio Teogonia đều sẽ có ngày đặt chân đến được thế giới này đấy ạ!
 えへへっ……=Eheheh...
 いえっ。これで、マスターであるナイトさんにも\nいつでも会いにいけちゃうな～ってっ♪=Không có gì đâu ạ. Em chỉ đang nghĩ ngợi vẩn vơ rằng nhờ vậy mà em có thể thoải mái đến tìm Master của mình bất cứ lúc nào anh muốn thôi nè～♪
 ナイトさんっ。改めて、お願いしたいことがあるんですっ。=Knight-san ơi. Em có một chuyện khẩn thiết muốn thưa lại với anh một lần nữa.

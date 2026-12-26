@@ -8,7 +8,7 @@
 無理です。=Không thể nào.
 うちだって魔法使いに♪=Ngay cả tôi cũng có thể trở thành pháp sư!
 ガーン……せっかく魔法学園に来たけど、うち魔法使えないっぽ～……\nでも諦めないよ♪　うちにだって使える魔法がきっとあるはず！\nちゃんイオとミサキっちに自慢できるよう、がんばっちゃうもんね～♪=Gah... Thật đáng tiếc khi tôi đến học viện phép thuật, nhưng có vẻ tôi không thể dùng phép...\nNhưng tôi sẽ không bỏ cuộc! Chắc chắn có phép thuật tôi có thể dùng!\nTôi sẽ cố gắng hết sức để có thể khoe với Ioki-chan và Misaki-cchi~♪
-究極錬成が解放され、アルケス錬金堂に遊びに行けるようになりました。\nここでは、ギルド【アルケス錬金堂】のみなさまの日常を楽しみつつ、\nEX★5装備を錬成して更なる強化をいたしましょう。=Ultimate Alchemy đã được mở khóa, và bạn có thể ghé thăm Alces Alchemy Shop.\nTại đây, bạn có thể tận hưởng cuộc sống hàng ngày của mọi người tại Guild [Alces Alchemy Shop], trong khi rèn EX★5 trang bị để tăng cường thêm.
+究極錬成が解放され、アルケス錬金堂に遊びに行けるようになりました。\nここでは、ギルド【アルケス錬金堂】のみなさまの日常を楽しみつつ、\nEX★5装備を錬成して更なる強化をいたしましょう。=Ultimate Alchemy đã được mở khóa, và bạn có thể ghé thăm Alces Atelier.\nTại đây, bạn có thể tận hưởng cuộc sống hàng ngày của mọi người tại Guild [Alces Atelier], trong khi rèn EX★5 trang bị để tăng cường thêm.
 EX装備錬成Ptを消費することで錬成を行うことが可能です。錬成を\n行うと、ランダムなサブステータスが４つまで装備に付与されます。\n錬成Ptは、『追憶の戦域』や装備品の分解などで入手できますよ。=Bằng cách tiêu thụ EX Equipment Forging Points, bạn có thể thực hiện rèn. Khi rèn,\ncác thuộc tính phụ ngẫu nhiên sẽ được thêm vào trang bị, tối đa bốn. Forging Points\ncó thể nhận được từ 'Memory Domain' hoặc bằng cách tháo dỡ trang bị.
 次回以降の錬成に必要なコストがアップしますが、お気に入りの\nサブステータスをロックできます。また、『錬成スフィア』を使用して、\nサブステータスのパラメータを最大値にすることもできるようです。=Chi phí cho các lần rèn tiếp theo sẽ tăng lên, nhưng bạn có thể khóa\ncác thuộc tính phụ yêu thích. Ngoài ra, sử dụng một 'Forging Sphere',\nbạn có thể tối đa hóa tham số thuộc tính phụ.
 はい、いつものお礼にささやかだけど受け取って。\nほら、遠慮なんかいらないって。\n子どもは素直に受け取ればいいのよ。=Vâng, hãy nhận món quà nhỏ này như một lời tri ân thường thấy.\nNào, đừng ngần ngại.\nTrẻ con nên nhận đồ một cách duyên dáng.
@@ -102,7 +102,7 @@ EX装備錬成Ptを消費することで錬成を行うことが可能です。�
 あーあー、ガキみてーな寝顔しやがって。\n……だが……くっ、スタイルは悪くねーなこの嬢ちゃん。\nもーちっとオトナの色気ってモンがあったら──=Ôi, ngủ như đứa trẻ đứa này. ...Nhưng... ức, con bé có thân hình tốt đấy. Nếu nó có thêm chút quyến rũ người lớn──
 寝ている女の子をジロジロと眺めるなんて……\n今倒したアラクネの配下の魔物と一緒に、\n永遠の眠りにつきたいんですか？　お父さん。=Nhìn chằm chằm vào một cô gái đang ngủ... Có phải cô ước được gia nhập hàng ngũ quái vật vừa bị đánh bại và rơi vào giấc ngủ vĩnh cửu, Cha?
 ヒッ！？\n待ってシノブ！　パパもう死んでるの～！=Eek!? Khoan, Shinobu! Papa đã chết rồi~!
-永遠の眠りといえば──そうだ！　次なる舞台は冥界ジオ・ニヴルヘル！\n推定・我が魂の故郷！　待ち受けるは闇神か奈落神か──\nってあれ？　常闇の姫君やシグルドらはどこに？=Nói về giấc ngủ vĩnh cửu──phải! Giai đoạn tiếp theo là Underworld Gio-Nivlhel! Ước tính, quê hương tổ tiên của mình! Chờ đón mình, là một vị thần bóng tối hoặc vị thần vực sâu─ này, Công Chúa Bóng Tối và Sigurd đi đâu rồi?
+永遠の眠りといえば──そうだ！　次なる舞台は冥界ジオ・ニヴルヘル！\n推定・我が魂の故郷！　待ち受けるは闇神か奈落神か──\nってあれ？　常闇の姫君やシグルドらはどこに？=Nói về giấc ngủ vĩnh cửu──phải! Giai đoạn tiếp theo là Underworld Gio Nivlhel! Ước tính, quê hương tổ tiên của mình! Chờ đón mình, là một vị thần bóng tối hoặc vị thần vực sâu─ này, Công Chúa Bóng Tối và Sigurd đi đâu rồi?
 ──ヴァイオレット姫たち、ですか。\n元の世界に、帰りましたけど──\n騎士のひとたちも一緒に。=──Anh đang nói về Công Chúa Violet và những người khác ư? Họ đã trở về thế giới ban đầu, cùng với Kishi-Person.
 うええっ！？　そんなぁ……\n連れて行ってもらおうって思ってたのにー！\nというかシグルドも先に行くなんてずるいぞー！=Sao cơ!? Không thể nào... Mình tưởng họ sẽ dẫn mình theo~! Và còn bất công khi Sigurd đi trước!
 今から追いかければすぐに合流できるかもしれませんよ。\n……私も、幽霊たちが暮らす国に興味があります。=Nếu cô đuổi theo họ ngay bây giờ, có thể sớm gặp lại. ...Mình cũng quan tâm đến vùng đất ma quỷ sống.
@@ -111,7 +111,7 @@ EX装備錬成Ptを消費することで錬成を行うことが可能です。�
 えっ……おいハツネ！　次の世界が待っているんだぞー！？\nおーきーろー！　……しょうがない。シノブ！　せーので引っ張るぞ！\nせーのっ！　ぐぬぬ～っ……！=Ơ... Này, Hatsune! Thế giới tiếp theo đang chờ cô~!? Tỉnh~ dậy~!... Không còn cách nào, Shinobu! Chúng ta cùng kéo nhé! Một, hai... đi...!
 スヤァ……むにゃむにゃ……\nまだまだ食べられるよぉ……=Zzz... ừm... em vẫn có thể ăn thêm nữa...
 ──いって、らっしゃい。=──Đi đi, và hãy trở về an toàn.
-さっむうーーーーーーーーー！？　ここ、ここがジオ・ニヴルヘル！？\nややや闇の気配がそこら中に満ちていてわわ私にぴったり……\nいややっぱり寒すぎるぅ！=Quá lạnh! Đây có phải là Gio-Nivlhel không!? Bầu không khí bóng tối đang tràn ngập khắp nơi, rất hợp với mình... nhưng quá lạnh rồi!!
+さっむうーーーーーーーーー！？　ここ、ここがジオ・ニヴルヘル！？\nややや闇の気配がそこら中に満ちていてわわ私にぴったり……\nいややっぱり寒すぎるぅ！=Quá lạnh! Đây có phải là Gio Nivlhel không!? Bầu không khí bóng tối đang tràn ngập khắp nơi, rất hợp với mình... nhưng quá lạnh rồi!!
 スヤスヤ……\nととのうー……=Zzz... cảm thấy tuyệt vời...
 す……凄いですね、ハツネさん。\nこんな環境下でも気持ちよさそうに寝ています……\nあれ、お父さん？　どこに行ったんですか？=W...Ồ, Hatsune-san. Cô ấy ngủ ngon lành ngay cả trong môi trường này... Hử, Cha? Cha đi đâu rồi?
 い、いげね。あてに近寄っちゃあ……=Đừng... đừng đến gần em...
@@ -127,7 +127,7 @@ EX装備錬成Ptを消費することで錬成を行うことが可能です。�
 とりあえず、助かったー……\nこの疾風の冥姫が凍えて死ぬという結末など、後世に残せは……\nん……待て。何か、臭わないか？　肉の腐ったような臭いが……=Trước mắt thì chúng ta đã sống sót... Để lại một câu chuyện nơi Công Chúa Bão Tuyết bị đông cứng đến chết thì không hay... Hm... Khoan. Các cậu không ngửi thấy gì à? Như mùi thịt thối...
 ゾンビの大群！？　逃げましょう、アンナさん、ハツネさん！\n……ハツネさん！？=Một đàn xác sống!? Chạy đi, Anna-san, Hatsune-san! ...Hatsune-san!?
 ふへへ……\n今日はお魚の気分なのだー……=Ehehe... Hôm nay em muốn ăn cá...
-いや寝てる場合かー！　二人で背負うぞシノブ！\nジオ・ニヴルヘルって、こんなのばっかりなのかー！？\n一体どこにいるんだ、シグルドー！=Bây giờ không phải lúc để ngủ! Kéo cô ấy đi, Shinobu! Gio-Nivlhel toàn những thứ như thế này à!? Sigurd đang ở đâu!?
+いや寝てる場合かー！　二人で背負うぞシノブ！\nジオ・ニヴルヘルって、こんなのばっかりなのかー！？\n一体どこにいるんだ、シグルドー！=Bây giờ không phải lúc để ngủ! Kéo cô ấy đi, Shinobu! Gio Nivlhel toàn những thứ như thế này à!? Sigurd đang ở đâu!?
 ショップへようこそ～\nネラさまの腹心…的な私が\n店番させていただきま～す=Chào mừng đến với cửa hàng~ Là trợ lý thân cận nhất của Nera-sama... hay một thứ gì đó tương tự, tôi sẽ trông coi cửa hàng~
 ミーア=Miia
 ああソノ、イロハはいるか？\n刃を交えるだけでは物足りんだろうから、\n今度の休み、オーエドの温泉旅館にでも誘ってみようと思ってな☆=Ồ Sono, Iroha có ở đó không? Chỉ đấu kiếm không thỏa mãn, nên tôi nghĩ đến việc mời cô ấy đến một quán trọ suối nước nóng Oedo trong kỳ nghỉ tiếp theo☆

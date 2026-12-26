@@ -10,7 +10,7 @@ Chapter Names
 ルルィと触手のおもてなし=Lului và màn tiếp đãi bằng xúc tu
 
 Chapter 1
-ペコリーヌにお使いを頼まれた{playername}は\nランドソル自慢の食材を届けにジオ・ニヴルヘルの巨鯨城を\n訪れていた。=Nhận lời nhờ vả đi chạy vặt của Pecorine, {playername} đã đến ghé thăm Cự Kình Thành ở vùng Geo Niflhell để chuyển tới những nguyên liệu đặc sản đầy tự hào của Landosol.
+ペコリーヌにお使いを頼まれた{playername}は\nランドソル自慢の食材を届けにジオ・ニヴルヘルの巨鯨城を\n訪れていた。=Nhận lời nhờ vả đi chạy vặt của Pecorine, {playername} đã đến ghé thăm Cự Kình Thành ở vùng Gio Nivlhel để chuyển tới những nguyên liệu đặc sản đầy tự hào của Landosol.
 おしょうじ、おしょうじ～♪\nうじゅるじゅる～……♪=Lau dọn nhà cửa, lau dọn nhà cửa nào~♪ *Xuýt xoa xuýt xoa*……♪
 どどどどど～\nしぼって～♪ はたいて～♪ じゃばじゃばじゃ～♪=Rầm rầm rầm rầm rầm~ Vắt nước nào~♪ Phủi bụi nào~♪ Rào rào rào rào~♪
 あっ、墨がとびちっちゃいまちたね。\n床が真っ黒になって……いいかんじでしゅ！！\nごしごし～、ぬりぬり～=Úi chà! Mực bị bắn tung tóe mất tiêu rồi ạ. Sàn nhà nhuộm đen thui lùi hết cả…… Trông tuyệt vời ông mặt trời quá đi ạ!! Kỳ cọ kỳ cọ~, bôi bôi trét trét~
@@ -136,7 +136,7 @@ Chapter 2
 …………みなしゃんに、わかってもらえましぇんでした……\n……帰りましょう、騎士しゃん。=……Có vẻ như tất cả mọi người trong tộc đều không thể thấu hiểu được cho nỗi lòng của em rồi ạ…… \n……Chúng ta quay trở về thôi anh kỵ sĩ ơi.
 あたちが上手にお役目もこなしぇないから、\n……また、怒られちゃいまちた。\n巨鯨城に送り込まれた理由をちゃんと考えろ、って……=Cũng chỉ tại em quá vụng về, chẳng thể hoàn thành tốt được trọng trách được giao phó, \n……nên rốt cuộc lại làm cho mọi người phải nổi trận lôi đình mắng mỏ em một trận nữa rồi. Mọi người bảo em phải biết tự vắt óc ra mà suy nghĩ thật kỹ xem lý do vì sao bản thân mình lại bị phái tới nằm vùng ở Cự Kình Thành……
 うじゅ……実は、それだけじゃないんでしゅ。\n『候補』である{playername}しゃんにも、\n知っていてほしいことでしゅ。=Uju…… Thực ra, mọi chuyện không chỉ đơn thuần dừng lại ở mức đó đâu ạ. \nBởi vì anh {playername} là 『Ứng cử viên』 của đời em, nên em cũng rất muốn anh hiểu rõ về điều này.
-あたちが卵から孵るずっと前から、\n『深い庭』とジオ・ニヴルヘルの王家は、争い続けてきたんでしゅ。\nだけど、長い争いはお休みになって……=Từ cái thuở xa xưa khi em còn chưa được bóc vỏ bước ra khỏi quả trứng nữa cơ, \nthì giữa gia tộc "Khu vườn sâu thẳm" và vương triều Geo Niflhell đã luôn xảy ra những cuộc chiến tranh xung đột đẫm máu kéo dài liên miên rồi ạ. Thế nhưng, sau một khoảng thời gian dài đằng đẵng chiến đấu thì hai bên đã quyết định tạm thời đình chiến để nghỉ ngơi……
+あたちが卵から孵るずっと前から、\n『深い庭』とジオ・ニヴルヘルの王家は、争い続けてきたんでしゅ。\nだけど、長い争いはお休みになって……=Từ cái thuở xa xưa khi em còn chưa được bóc vỏ bước ra khỏi quả trứng nữa cơ, \nthì giữa gia tộc "Khu vườn sâu thẳm" và vương triều Gio Nivlhel đã luôn xảy ra những cuộc chiến tranh xung đột đẫm máu kéo dài liên miên rồi ạ. Thế nhưng, sau một khoảng thời gian dài đằng đẵng chiến đấu thì hai bên đã quyết định tạm thời đình chiến để nghỉ ngơi……
 そのために、\n小しゃいあたちは、友好の証として、巨鯨城に送られたんでしゅ。=Và chính vì mục đích đó, \nmột đứa nhỏ bé, thấp cổ bé họng như em mới bị phe mình đem đi gửi gắm vào Cự Kình Thành giống như một minh chứng cho tình hữu nghị giữa hai bên đất nước vậy ạ.
 一応、そういうことになりましゅ。\n……巨鯨城ではみなしゃん、あたちがそうだって知ってましゅ。=Về mặt lý thuyết, bản chất câu chuyện đúng là như vậy đấy ạ. \n……Và toàn thể mọi người ở Cự Kình Thành ai ai cũng đều thấu hiểu rõ về thân phận thực sự này của em cả rồi.
 うじゅ♪ あたちがいうのも変でしゅけど、\n騎士しゃんは、やっぱりいい人でしゅ。=Uju♪ Dẫu cho tự bản thân em nói ra điều này trông có hơi kỳ cục một chút, \nnhưng quả thực anh kỵ sĩ là một người vô cùng tốt bụng và ấm áp vô ngần.

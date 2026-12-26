@@ -1,5 +1,5 @@
 二番ダシ=Lần Rút Thứ Hai
-アネモネは温泉にやってきた{playername}を監視しつつ、旅の目的を訪ねる。一方リリたちはネフィ＝ネラに修行をつけてもらえるよう頼み込んでいた。その折、慌てた様子のナーナの声が聞こえてくる。=Anemone quan sát {playername}, người đã đến suối nước nóng, và hỏi về mục đích chuyến đi. Trong khi đó, Riri và những người khác đang xin Nephi Nela huấn luyện. Ngay lúc đó, họ nghe thấy giọng nói hoảng loạn của Nana.
+アネモネは温泉にやってきた{playername}を監視しつつ、旅の目的を訪ねる。一方リリたちはネフィ＝ネラに修行をつけてもらえるよう頼み込んでいた。その折、慌てた様子のナーナの声が聞こえてくる。=Anemone quan sát {playername}, người đã đến suối nước nóng, và hỏi về mục đích chuyến đi. Trong khi đó, Lily và những người khác đang xin Nephi Nela huấn luyện. Ngay lúc đó, họ nghe thấy giọng nói hoảng loạn của Naana.
 裏世界『ジオ・ゲヘナ』、鬼岩城塞の裏手側──=Phía sau pháo đài đá quỷ trong thế giới ngầm 'Gio Gehenna'──
 ざっぱーーーーん♪♪=Vèo vèo vèo♪♪
 ひゃっ！=Hựa!
@@ -91,7 +91,7 @@
 この世界の媛君であらせられる方ですし。\n当然ながら多事多端……\n本来は、こうしてお話をさせていただくこともご迷惑かと……=Cô ấy là người cai trị thế giới này.\nTất nhiên là bận rộn... Thông thường,\nngay cả nói chuyện như thế này cũng là gánh nặng......
 ……ん。\nごめん。なさい。=...\n...Xin lỗi.
 あいや、お待ちあれ。\n縋る幼子袖にして、媛など名乗る道理はありんせん。=Không, chờ đã.\nTừ chối một đứa trẻ đang cầu xin giúp đỡ không phải là điều một Công Chúa nên làm.
-ましてお前さまらは、不死鳥狩りの立役者であれば。\n細やかなれど、報恩の機を逸すべからずと思い侍り。\nリリ殿やクリア殿も、プレシア殿と揃いかえ？=Hơn nữa, các cô là những người chủ chốt trong cuộc săn Phượng Hoàng.\nDù nhỏ bé, tôi muốn nhân cơ hội này để đền đáp.\nCô Riri và cô Quria, các cô đi cùng cô Precia phải không?
+ましてお前さまらは、不死鳥狩りの立役者であれば。\n細やかなれど、報恩の機を逸すべからずと思い侍り。\nリリ殿やクリア殿も、プレシア殿と揃いかえ？=Hơn nữa, các cô là những người chủ chốt trong cuộc săn Phượng Hoàng.\nDù nhỏ bé, tôi muốn nhân cơ hội này để đền đáp.\nCô Lily và cô Quria, các cô đi cùng cô Precia phải không?
 ……はい。\n強くなりたいという思いは、３人一緒です。=......Vâng.\nKhát vọng trở nên mạnh mẽ của chúng tôi là chung cho cả ba.
 ……何ぞ、経緯が御有りの様子。\n宜しければ、聞かせていただけますかの？=......Có vẻ như đã xảy ra chuyện gì đó.\nNếu các cô không phiền, có thể nói cho tôi biết được không?
 ……えっと。\n実は……=......Ờ.\nThực ra......
@@ -127,7 +127,7 @@
 ──焦ることはありますまいよ。\nお前さまらはまだ駆け出しであるが故。=──Không cần phải vội.\nCác cậu chỉ mới bắt đầu thôi.
 そこへゆけば、お前さまらは運がようござんす。\nわっちや【美食殿】のお歴々以外にも、\n手本とすべき優れた冒険者らの知己は多くおりましょう。ならば──=May mắn thay, các cậu rất may mắn.\nCác cậu không chỉ có tôi và Guild Ẩm Thực\nmà còn còn nhiều nhà mạo hiểm tiêu biểu khác có thể là hình mẫu của các cậu. Vì vậy──
 ぴいぃぃ～っ！！\nたいへんたいへんたいへ～んっ！！=Piiiii!!\nÔi không, ôi không, ôi noooo!!
-……？\nこのお声は……ナーナ様でしょうか？=…?\nGiọng này…\nLà cô Nana phải không?
+……？\nこのお声は……ナーナ様でしょうか？=…?\nGiọng này…\nLà cô Naana phải không?
 ……ああ、否。我以外皆我師也と申せど──\nあれは手本とせぬように。黒き御使いの力など使わずとも、\n今のお前さまらにさえ片手であしらわれる程度だから喃……=……À, không. Mặc dù mọi người đều là thầy của tôi── Đừng dùng cô ấy làm ví dụ. Ngay cả khi không dùng sức mạnh của các thiên thần đen,\ncác cậu cũng có thể đối phó với cô ấy bằng một tay ngay cả bây giờ…
 すごい視線を感じる……=Tôi cảm thấy một ánh mắt rất mạnh mẽ......
 監視って？=Đang theo dõi cậu?

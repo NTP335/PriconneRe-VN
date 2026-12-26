@@ -134,7 +134,7 @@
 それよりさ……{playername}、このあと暇？\n助けてあげたお礼に、ごはんでも奢ってよ。\nおいしいものとか、お腹いっぱい食べたいわ。=Quan trọng hơn... Cậu rảnh sau cái này không, {playername}?\nTôi gần như đã cứu mạng cậu, nên ít nhất cậu có thể làm\nmời tôi ăn tối. Rất nhiều tối.
 何もかもうまくいかない、残念な一日でも。\nおいしいものが食べられたら、\n何となくハッピーって感じになるでしょ♪=Hôm nay tệ quá, nên tôi muốn ăn thứ gì đó thật ngon.\nNgay cả những ngày tồi tệ nhất cũng có thể kết thúc tốt đẹp\nnếu kết thúc bằng một bữa ăn ngon. ♪
 王宮騎士団員=Hiệp sĩ Cung điện Hoàng gia
-{playername}はアメスに不思議な「夢」を見せられる。夢の中で椿ヶ丘駅に佇む{playername}は、財布を無くした希留耶という少女に恫喝される。それは彼とキャルの出会いの場面だった。={playername} được Ames cho xem một giấc mơ "bí ẩn". Trong giấc mơ, {playername} đứng tại Trạm Đồi Trúc và bị một cô gái tên Kiruya, người đánh mất ví, đe dọa. Đó là cảnh gặp gỡ Kyaru của cậu ấy.
+{playername}はアメスに不思議な「夢」を見せられる。夢の中で椿ヶ丘駅に佇む{playername}は、財布を無くした希留耶という少女に恫喝される。それは彼とキャルの出会いの場面だった。={playername} được Ameth cho xem một giấc mơ "bí ẩn". Trong giấc mơ, {playername} đứng tại Trạm Đồi Trúc và bị một cô gái tên Kiruya, người đánh mất ví, đe dọa. Đó là cảnh gặp gỡ Kyaru của cậu ấy.
 ズズズ……\nあ～、ンまい♪=*tuồn*\nÀ, đây mới là thứ ngon. ♪
 薬草入りのお粥が、\n疲れた胃腸に染み渡るわ～……♪=Không có gì tốt hơn một chút\ncháo thuốc cho cơ thể mệt mỏi, căng thẳng. ♪
 あんたも好きなもんを注文しなさいよ。\nここの料理はお腹に優しいのよ、\nおまけに最高に美味しい。=Cứ lấy bất cứ thứ cậu thích đi.\nĐiều tốt nhất về đồ ăn ở đây là vừa\nngon mà không quá nặng bụng.

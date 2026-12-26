@@ -22,8 +22,8 @@ PV
 まあまあ、落ち着いて。\nあんまり言い争ってると外まで聞こえて……あれ？\nクン、クン……！　これは、彼の匂い……！=Nào, nào, bình tĩnh đi. Nếu cậu tiếp tục cãi nhau ồn ào thế này, họ sẽ nghe thấy từ bên ngoài mất... Hả? *hít, hít*...! Đây là mùi của {playername}...!
 お、おかしいな……私の体何か変だよ……\nもしかして、あの薬を飲んじゃったから……？=Đ-Điều này kỳ quái... Mình cảm thấy có gì đó không ổn với cơ thể... Có phải vì mình đã uống viên thuốc đó trước đó...?
 ……そう。\n『伝説の秘薬：No.568』をね……=...Đúng rồi. "Thần Dược Huyền thoại: Số 568", tức là...
-次回、『ノゾミの一日店長記　こちらアルケス錬金堂』=Lần sau, "Nhật ký Quản lý Cửa hàng Một ngày của Nozomi: Đây là Alkes Alchemy Hall"
-……錬金ショップ\nアルケス錬金堂での一日店長のお仕事。\n用意された衣装もかわいいし、とっても楽しみだったけど……=...Đây là câu chuyện về việc mình kết thúc bằng việc làm việc như một quản lý một ngày tại Cửa hàng Giả kim, "Alkes Alchemy Hall". Bộ trang phục họ chuẩn bị cho mình thực sự dễ thương, và mình rất mong chờ điều đó, tuy nhiên...
+次回、『ノゾミの一日店長記　こちらアルケス錬金堂』=Lần sau, "Nhật ký Quản lý Cửa hàng Một ngày của Nozomi: Đây là Alces Atelier"
+……錬金ショップ\nアルケス錬金堂での一日店長のお仕事。\n用意された衣装もかわいいし、とっても楽しみだったけど……=...Đây là câu chuyện về việc mình kết thúc bằng việc làm việc như một quản lý một ngày tại Cửa hàng Giả kim, "Alces Atelier". Bộ trang phục họ chuẩn bị cho mình thực sự dễ thương, và mình rất mong chờ điều đó, tuy nhiên...
 ああ……ダメだ！\n我慢できない……！=À... Không được rồi! Mình không thể kìm nén bản thân thêm nữa...!
 あなたが近くにいると私……！\nはあ……はあ……もう我慢が……っ！=Khi {playername} ở gần, mình...! Hà... hà... Mình không chịu được nữa...!
 は、破廉恥禁止なんだからー！！=B-...HÀNH VI VÔ SỈ LÀ BỊ CẤM!!
@@ -55,7 +55,7 @@ Chapter 1
 だ、誰が悪者よ！=Ai-Ai là kẻ xấu?!
 それよりそのお洋服ってなーに？=Quan trọng hơn, bộ quần áo đó là để làm gì?
 ん？　例のやつ。=Hả? Chúng là cho "chuyện đó".
-あー、わかったっ！\n一日中カンチョーの服だ！=À, giờ hiểu rồi! Bộ đồ này hoàn hảo để làm 'Kan-CHO' suốt cả ngày! (Ghi chú: Đó là kỹ năng 'Một Nghìn Năm Chết Chóc' trong Naruto)
+あー、わかったっ！\n一日中カンチョーの服だ！=À, giờ hiểu rồi! Bộ đồ này hoàn hảo để làm 'Kan-CHO' suốt cả ngày!
 いや一日店長の制服ね。\n一日中カンチョーって尻ぶっ壊れるわ。=Không, đây là đồng phục của quản lý một ngày. Làm 'Kan-CHO' suốt ngày sẽ khiến mông mình đau mất.
 おお～ソノちゃんナイスツッコミだね。\nご褒美にカンチョーを差し上げます！=Ồ, câu trả lời hay đấy, Sono-chan. Như phần thưởng, mình sẽ tặng cậu một 'Kan-CHO' ngay bây giờ!
 いらんわ。\nってかなんでカンチョーがご褒美だと思った？=Mình không muốn đâu. Khoan, sao cậu lại nghĩ đó là 'phần thưởng' chứ?
@@ -86,10 +86,10 @@ Chapter 1
 ……って私、何言ってるんだろ！？=...Khoan đã... Mình đang nói cái gì vậy!?
 やば……キミと二人っきりだから油断しちゃったかも。\nい……今のなしっ！　聞かなかったことにしてね……！？=Chết rồi... Hôm nay chỉ có mình em và cậu, nên có lẽ em đã lơ là. Đ-Đó chẳng là gì cả! Giả vờ như cậu không nghe thấy gì vừa rồi, được chứ...!?
 さ、さーてと……それよりもお店はどこかな？\n地図だとこの辺りのはずなんだけど……=T-Tuy nhiên... Em tự hỏi cửa hàng này ở đâu? Theo bản đồ, lẽ ra phải ở quanh đây...
-えっとね、お店の名前は、アルケス錬金堂。\n『無いものは無いお店』……だってさ。=Để xem, tên cửa hàng là Alkes Alchemy Hall. Khẩu hiệu của họ là 'Một cửa hàng có mọi thứ bạn cần'...
+えっとね、お店の名前は、アルケス錬金堂。\n『無いものは無いお店』……だってさ。=Để xem, tên cửa hàng là Alces Atelier. Khẩu hiệu của họ là 'Một cửa hàng có mọi thứ bạn cần'...
 ……『無いものは無いお店』か。それがほんとならすごいよね！\n何でも置いてある宮殿みたいに大きいお店なのかな？\nだけどこの近所にはそんな建物はないし……='Một cửa hàng có mọi thứ bạn cần', hử? Nếu đúng vậy thì thật kinh ngạc! Để có mọi thứ, cửa hàng phải rất lớn như cung điện, phải không? Nhưng không có tòa nhà nào như vậy trong khu phố này...
 ……小さい。=...Nó nhỏ xíu.
-……あ、看板。\nアルケス錬金堂……うん、ここだね。\n……小さいとか言ってごめんなさいっ！=...À, đây là biển hiệu. Alkes Alchemy Hall... ừ, đúng chỗ này. ...Em xin lỗi vì đã gọi nó là nhỏ!
+……あ、看板。\nアルケス錬金堂……うん、ここだね。\n……小さいとか言ってごめんなさいっ！=...À, đây là biển hiệu. Alces Atelier... ừ, đúng chỗ này. ...Em xin lỗi vì đã gọi nó là nhỏ!
 じゃ、早速入ってみよっか！\nごめんくださーい！=Được rồi, chúng ta vào ngay đi! Xin lỗi!
 ……あれ、鍵が閉まってる。\n約束の時間は合ってるよね……？=...Hả? Cửa bị khóa. Nhưng em chắc đây là giờ hẹn, phải không...?
 ……あのー、すみませーん！\n本日お世話になる【カルミナ】のノゾミでーす！\nどなたかいらっしゃいませんかー！=...À, xin lỗi! Em là Nozomi từ Carmina, hôm nay em sẽ giúp đỡ các cậu! Có ai ở đây không?!
@@ -279,12 +279,12 @@ Chpter 3
 ノゾミンがこんなところに来てくれるなんて！\nしかも一日店長って何やるんだろう？　楽しみだな～！=Who would have thought that Nozomin would come to a place like this! I wonder what she'll be doing as manager for a day? I'm looking forward to it!
 早く開店してくれないかな～\nチラシを見た時から待ちきれなくってさ！=I hope they'll open soon! I couldn't wait ever since I saw the flyer!
 ルイちゃん、ソノちゃん。\n開店準備、いいかな？　それじゃあお店、開けるね！=Lou-chan, Sono-chan. Are you ready to open up shop? Well then, let's open up and start!
-みんな～♪\nアルケス錬金堂一日店長のノゾミだよ～！\n今日は来てくれてありがと～♪=Everyone~♪ One-day Manager of the Alkes Alchemy Hall, Nozomi's here! Thanks for coming today~♪
+みんな～♪\nアルケス錬金堂一日店長のノゾミだよ～！\n今日は来てくれてありがと～♪=Everyone~♪ One-day Manager of the Alces Atelier, Nozomi's here! Thanks for coming today~♪
 うおおおお～～～っ！！\nノゾミーーーン！！！=WHOAAAAAAAAAAAAAAAA!! NOZOMIIIIIIIINNNNNNNNNN!!!
 なっすごい人の数と熱気……っ！！=NWAH! Th-There's so many people and so much energy...!!
 今日はノゾミンから商品を渡してもらえるの！？\nうれしい、じゃあたくさん買っちゃおーっと！=Are they selling Nozomin's related good here today?! I'm so happy! Then I'll buy lots!
 ……あれ？　でも棚に商品ないけど……\nここって何屋さん？=...Huh? But there's no merchandise on the shelf... What kind of store is this?
-ふふ。うちはアルケス錬金堂。\nルイちゃんの錬金術で、\nどんな商品でも作っちゃうお店です。=Fufu. We're the Alkes Alchemy Hall. We are a shop that can make any product using Lou's alchemy.
+ふふ。うちはアルケス錬金堂。\nルイちゃんの錬金術で、\nどんな商品でも作っちゃうお店です。=Fufu. We're the Alces Atelier. We are a shop that can make any product using Lou's alchemy.
 ……なるほど！\n無いものは無いお店ってそういう事なんだ！=...I see! So that's what you meant when you said you're a shop that "has everything"!
 え、なんでも……？\nじゃ、じゃあ誰も持ってないノゾミングッズとか\n買えちゃったり！？=Huh? "Anything"...? Th-Then, maybe I could buy some Nozomin goods that nobody has!?
 え……！？\nさ、さすがにそれは……=Huh...?! T-That kind of thing is...
@@ -366,7 +366,7 @@ Chapter 4
 あはは、機会があれば！=Aha ha, có lẽ nếu có cơ hội!
 その日のお昼休憩。=Giờ nghỉ trưa hôm đó.
 ……ノゾミさんはさ。=...Cậu biết không, Nozomi-san.
-ノゾミでいいよ？\nルイちゃんと私、同い年だし！=Cậu có thể gọi tôi là Nozomi, không cần thêm "-san". Rui-chan, cậu và tôi cũng cùng tuổi mà!
+ノゾミでいいよ？\nルイちゃんと私、同い年だし！=Cậu có thể gọi tôi là Nozomi, không cần thêm "-san". Lou-chan, cậu và tôi cũng cùng tuổi mà!
 ……ノゾミさんは。\nなんでアイドルになりたいって思ったの？=...Nozomi-san. Tại sao cậu muốn trở thành một thần tượng?
 ファンのみんなの笑顔が見たいから！=Bởi vì tôi muốn thấy nụ cười của tất cả người hâm mộ!
 ……っ！\nそっ、即答なのがなんか嘘っぽいわ！=...Ư-Ưm! Trả lời nhanh thế, nghe như là dối lắm!
@@ -499,7 +499,7 @@ Chapter 5
 ……ごめんください。\nこちらに騎士さんは\nいらっしゃいますでしょうか……？=...Xin lỗi vì đột ngột. Ngài Kỵ Sĩ có ở đây không...?
 あ、騎士さん……！\n急にお邪魔して、その……すみません。\n実は、折り入って相談したいことがあって……=À, ngài Kỵ Sĩ...! Xin lỗi vì đột ngột đến thế. Thực ra, có chuyện tớ muốn thảo luận với ngài...
 すみません。\nここに騎士のひと、いますか？\n……って。=Xin phép. Kỵ Sĩ có làm việc ở đây không? ...Khoan.
-「ヴルム！？」\n「姉貴……？」="Rồng?! Chị...?"
+「ヴルム！？」\n「姉貴……？」="Wyrm?! Chị...?"
 へー双子だって面白ーいっ！\nお顔はそっくりだけど、気配がぜんっぜん違うね！\n不思議だな～♪　おねーちゃんたち、よろしくねっ。=Ồ, song sinh thật thú vị! Họ trông giống hệt nhau, nhưng khí chất hoàn toàn khác nhau! Thật kỳ lạ~♪ Các cô nương, rất vui được gặp các cậu!
 おねーちゃん……？\nどう見てもあなたの方がおねーさんでは？="Các cô nương"...? Nhìn thế nào đi nữa, cậu mới là người lớn tuổi ở đây, phải không?
 ……ま、まあそれにはいろいろ事情があんだけどね。\nにしても、裏世界か。私たち、ランドソルに来たばっかりだけど\n他にもまだまだ知らないことがあるんだね……途方もない話だな～=...Ừ-ừm, có nhiều lý do cho việc đó. Dù sao thì, Underworld, hửm? Chúng tớ mới đến Landosol chưa lâu, nhưng vẫn còn nhiều thứ chưa biết... Thật là một câu chuyện đáng kinh ngạc.
@@ -733,7 +733,7 @@ Chapter 6
 すごい……めっちゃ元気になった。\nノゾミちゃん、あんたすごいよ……！=Ồ... Cô ấy thay đổi thật ấn tượng. Nozomi-chan, cô ấy thật tuyệt vời...!
 うんっ！！\nノゾミちゃんの歌とダンスもすっごくかっこよかった！\nアイドルってすごいんだね！！=Yeah!! Tiết mục hát và nhảy của Nozomi thật tuyệt vời! Idol thật phi thường!!
 えへへ、ありがとう♪=Ehehe, cảm ơn nhé♪
-……ルイちゃんも私に任せてくれてありがとう。\n【アルケス錬金堂】のメンバーとして、\nちょっとは貢献できたかな？=...Cảm ơn vì đã tin tưởng và giao việc đó cho mình, Lou-chan. Là thành viên của Alkes Alchemy Hall, không biết mình đã đóng góp được chút nào chưa?
+……ルイちゃんも私に任せてくれてありがとう。\n【アルケス錬金堂】のメンバーとして、\nちょっとは貢献できたかな？=...Cảm ơn vì đã tin tưởng và giao việc đó cho mình, Lou-chan. Là thành viên của Alces Atelier, không biết mình đã đóng góp được chút nào chưa?
 ……ノゾミ。=...Nozomi.
 なに、ルイちゃん♪=Sao thế, Lou-chan?♪
 あなた、明日でクビよ。=Cậu... Từ ngày mai, cậu bị sa thải.
@@ -777,7 +777,7 @@ Chapter 6
 ノゾミは元気を失った客のためステージの装飾を錬成し、アイドルパ\nフォーマンスで元気を取り戻させる。しかしそれを見たルイズマリーは、\nノゾミはアイドルに戻るべきだと痛感し、彼女にクビを言い渡す。=Nozomi sẽ biến đổi trang trí sân khấu cho những khách hàng đã mất năng lượng, và dùng màn trình diễn idol của mình để cổ vũ họ. Nhưng khi Louismarie thấy điều đó, cô ấy nhận ra đau đớn rằng Nozomi nên trở lại làm idol và đã sa thải cô ấy.
 
 Chapter 7
-今日はノゾミがアルケス錬金堂で働く最後の日。\n{playername}は早朝の工房で、\n錬金釜に向かうノゾミを見つけ声をかけた。=Hôm nay là ngày cuối cùng Nozomi làm việc tại Alkes Alchemy Hall. Sáng sớm, {playername} thấy Nozomi hướng về nồi luyện kim trong xưởng và gọi cô ấy.
+今日はノゾミがアルケス錬金堂で働く最後の日。\n{playername}は早朝の工房で、\n錬金釜に向かうノゾミを見つけ声をかけた。=Hôm nay là ngày cuối cùng Nozomi làm việc tại Alces Atelier. Sáng sớm, {playername} thấy Nozomi hướng về nồi luyện kim trong xưởng và gọi cô ấy.
 あ、おはよー\n……っと、ストップ！\nマスクするまで近づかないでっ！=À, chào buổi sáng... AAAHHH, dừng lại! Đừng đến gần mình cho đến khi mình đã đeo mặt nạ!
 うん……でもまだ飲んでないの。\n匂いに敏感なうちにやりたいことがあったから。=Ừ... Nhưng mình vẫn chưa uống đâu. Có việc mình muốn làm trong khi mình vẫn còn nhạy cảm với mùi.
 私ね……みんなへの恩返しに、香水を作りたいの！\n匂いフェチの匂いフェチによる、みんなのための最高の香水を！=Mình muốn làm nước hoa để đáp lại lòng tốt của mọi người! Nước hoa tuyệt nhất từng có cho mọi người, bằng chứng được thử nghiệm bởi một người nghiện mùi!
@@ -833,7 +833,7 @@ Chapter 7
 こんな大型の魔物の自由を一瞬で奪うなんて……\nこれが今まで冒険者たちを返り討ちにした毒ガスか……！=Lấy đi sự tự do của quái vật lớn kia trong tích tắc... Vậy đây chính là khí độc đã đánh bại tất cả nhà mạo hiểm cho đến nay...!
 ……みんな、ここは私に任せて逃げて！=...Mọi người, để việc này cho em và chạy đi!
 ……みんなに手出しはさせない……！\n私が命に替えてもみんなを守る……！=...Em sẽ không để ai động vào các cậu...! Em sẽ bảo vệ mọi người ngay cả khi phải trả giá bằng mạng sống của mình...!
-大好きな【アルケス錬金堂】のみんなを！！=CÁC BẠN... THÀNH VIÊN YÊU QUÝ CỦA ALKES ALCHEMY HALL!!
+大好きな【アルケス錬金堂】のみんなを！！=CÁC BẠN... THÀNH VIÊN YÊU QUÝ CỦA ALCES ATELIER!!
 ……ノゾミにだけかっこつけさせないわ！\nあなたは私が守る……だってあなたは私の……！=...Hôm nay tôi sẽ không để cậu một mình khoe khoang đâu, Nozomi! Tôi cũng sẽ bảo vệ cậu... Bởi vì cậu... cậu là của tôi...!
 私の大切な一番弟子だから！！=BỞI VÌ CẬU LÀ ĐỆ TỬ ĐẦU TIÊN QUÝ GIÁ CỦA TÔI!!
 ルイちゃんっ！=Lou-chan!

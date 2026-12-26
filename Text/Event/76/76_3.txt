@@ -31,11 +31,11 @@ choice2
 では、決まりですね。=Vậy, chúng ta đã đi đến thỏa thuận.
 今日はイイコト尽くしの一日にしよう。=Hãy biến ngày hôm nay thành một ngày tràn ngập những điều tốt.
 ……イイコト尽くしの……一日？=Một ngày tràn ngập... những điều tốt?
-よかったですね、■ちゃん──じゃなくて、リリちゃんたち。\nランドソルのみんなのお役に立てて。\nその上、オトモダチにもなれて……■■■■■ことも、なくなって。=Tôi vui vì ■-chan... ý là Riri-chan và những người khác. Tôi mừng vì họ có thể giúp đỡ mọi người ở Landosol. Họ cũng đã kết bạn với nhiều người... và những người khác đã dừng việc ■■■■■■■ họ.
+よかったですね、■ちゃん──じゃなくて、リリちゃんたち。\nランドソルのみんなのお役に立てて。\nその上、オトモダチにもなれて……■■■■■ことも、なくなって。=Tôi vui vì ■-chan... ý là Lily-chan và những người khác. Tôi mừng vì họ có thể giúp đỡ mọi người ở Landosol. Họ cũng đã kết bạn với nhiều người... và những người khác đã dừng việc ■■■■■■■ họ.
 
 でもあれじゃ、ミソラちゃんが■■■■。=Nhưng giờ họ đang ■■■■ cô, Misora-chan..
 (find word もちろん)
-わたしが正しく■■■■■\n騎士さんとの約束も守れて。\nその結果、リリちゃんたちがちょっとシアワセになれるなら、=Nếu mọi người đúng là tiếp tục ■■■■ tôi...\nVậy tôi có thể giữ lời hứa với anh, Kishi-san.\nVà nếu điều đó cũng mang lại hạnh phúc cho Riri-chan và những người khác, thì...
+わたしが正しく■■■■■\n騎士さんとの約束も守れて。\nその結果、リリちゃんたちがちょっとシアワセになれるなら、=Nếu mọi người đúng là tiếp tục ■■■■ tôi...\nVậy tôi có thể giữ lời hứa với anh, Kishi-san.\nVà nếu điều đó cũng mang lại hạnh phúc cho Lily-chan và những người khác, thì...
 
 ミソラちゃん…………？=Misora-chan......?
 えっ、あ、はい★\nじゃ、いきましょうか。=À!? À, phải★\nĐi thôi.
@@ -60,7 +60,7 @@ choice2
 ……えっ、その……\nで、ですが皆様、潮干狩りは歴史あるお遊戯なのですよ。\nトーゴクでは、庶民から貴族まで親しむお遊戯とお聞きしました。=...Hả? Ơ...\nNh-Nhưng, mọi người ơi, đào nghêu là một trò giải trí có lịch sử lâu đời. Tôi nghe nói ở Togoku, đó là một hoạt động được mọi lứa tuổi, cả dân thường và quý tộc cùng thích.
 といいましても、村の方に習っただけで、\nわたくしも未経験者なのですが……=Dù sao thì, tôi chỉ học về nó từ người dân làng, nên tôi vẫn còn thiếu kinh nghiệm về bản thân hoạt động này...
 
-リリちゃんらしいと思う。やってみよう。=Nghe rất đúng phong cách Riri, thử xem.
+リリちゃんらしいと思う。やってみよう。=Nghe rất đúng phong cách Lily, thử xem.
 兄様、ありがとうございます……\nでは、皆様。\n小さな空気の穴を探して、そこを掘ってみてください。=Nii-sama, cảm ơn anh rất nhiều...\nVậy, mọi người:\nHãy tìm những lỗ nhỏ trong cát và bắt đầu đào.
 あはっ♪\nまた採れましたよー=A ha♪\nLại bắt được một con rồi~
 すご。\nアタシ全然なんだが～=Ồ trời.\nCòn tớ thì chả bắt được con nào cả~
@@ -75,9 +75,9 @@ choice2
 あ、いえ。すみません。\nわたくしの、勘違いだと思います……=À, không, xin lỗi.\nTôi nghĩ mình vừa nghe nhầm...
 もし■■■様が、これ以上の罪を重ねないと誓うのであれば、\n過去を責めたりせず、受け入れたいと……=Nếu cô ■■■■■■ thề sẽ không phạm thêm tội lỗi nào nữa, thì tôi muốn chấp nhận cô ấy với tư cách là người hiện tại, bất kể quá khứ của cô ấy...
 
-extra riri dialogue from somewhere
+extra Lily dialogue from somewhere
 
-リリちゃん？　どうしたの？=Riri-chan? Có chuyện gì vậy?
+リリちゃん？　どうしたの？=Lily-chan? Có chuyện gì vậy?
 い、いえ、何でもありません。\nわたくしたちも、カリザ様に負けないようがんばりましょう……！=K-Không, chẳng có gì.\nChúng ta cùng cố gắng nhé, để không thua ông Kariza...!
 その後も、イイコト尽くしの一日を楽しんだミソラたち。=Sau đó, Misora và những người khác tiếp tục tận hưởng ngày tràn đầy những điều tốt đẹp.
 最後に、{playername}とミソラは、\n二人で沈みゆく夕日を眺めていた。=Cuối cùng, {playername} và Misora cùng nhau ngắm mặt trời lặn.

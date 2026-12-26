@@ -1,5 +1,5 @@
 ファームに迫る危機！？=Một cuộc khủng hoảng đang đến trang trại?!
-ふぁんふぁんファームを訪れたリリ、クルミ、アヤネの３人。動物たちと戯れていると、そこに魔物が出現。ファームのみんなを守るためにぷうきちを振るうアヤネは、魔物を遥か遠くまで吹っ飛ばしてしまう。=Lili, Kumi và Ayane thăm trang trại Fahn. Khi họ chơi với động vật, quái vật xuất hiện ở đó. Ayane vung nắm đấm để bảo vệ mọi người trong trang trại, đánh bay chúng đi xa.
+ふぁんふぁんファームを訪れたリリ、クルミ、アヤネの３人。動物たちと戯れていると、そこに魔物が出現。ファームのみんなを守るためにぷうきちを振るうアヤネは、魔物を遥か遠くまで吹っ飛ばしてしまう。=Lily, Kumi và Ayane thăm trang trại Fahn. Khi họ chơi với động vật, quái vật xuất hiện ở đó. Ayane vung nắm đấm để bảo vệ mọi người trong trang trại, đánh bay chúng đi xa.
 動物たちが暮らすふぁんふぁんファームに、\n今日もまた出会いを求めて訪れる人の姿があった。=Hôm nay, tôi thấy một người khác thăm trang trại fuan fuan nơi động vật sống để tìm kiếm một cuộc gặp gỡ.
 わーいっ！　久しぶりのふぁんふぁんファームっ！\nまた来れてよかったー！=Yay! Đã lâu rồi tôi mới đến trang trại fan! Tôi rất vui vì được đến lại!
 『おいおい、はしゃぎすぎんなよ？\n魔物を捕まえに来たんだからな？』=Này, này, đừng quá hào hứng, được chứ? Chúng ta đến đây để bắt quái vật.
@@ -11,8 +11,8 @@
 きゃああぁっ！？　出たぁ～っ！=Kyaaaa! Đó kìa!
 大丈夫だよ、クルミっ！\n前に遊んだ、ファームの動物たちだよっ♪=Đừng lo, walnuts! Chúng là động vật từ trang trại mà chúng ta đã chơi trước đó♪
 はうぅ……\nまた囲まれてしまいましたぁ……=Hauu... Chúng ta lại bị bao vây rồi...
-わぁ、すごいですぅ……\n動物たちがみんなリリさんの周りに……=Ồ, thật tuyệt... Tất cả động vật đang bao quanh Lili...
-しかもすりすりしてるよー？\nリリさん、みんなに好かれてるんだねっ！=Và nó cũng đang chà xát vào cậu! Lili, mọi người đều thích cậu!
+わぁ、すごいですぅ……\n動物たちがみんなリリさんの周りに……=Ồ, thật tuyệt... Tất cả động vật đang bao quanh Lily...
+しかもすりすりしてるよー？\nリリさん、みんなに好かれてるんだねっ！=Và nó cũng đang chà xát vào cậu! Lily, mọi người đều thích cậu!
 は、はい……何故かはわかりませんが、\n皆様こうして集まってきてしまうのです……=D-Dạ... Tôi không biết tại sao, nhưng mọi người đều tụ tập ở đây...
 いいなぁ……私ももふもふに包まれたいな……\nあったかそうですぅ……！=Thật tuyệt... Tôi cũng muốn được bao bọc bởi những thứ mềm mại... Nó ấm áp quá...!
 たしかに暖かいですが、包まれすぎると毛にまみれて\n思わずくしゃみが……くしゅんっ！=Ấm thật đấy, nhưng nếu quấn quá nhiều thì lông sẽ bám đầy người và khiến em hắt hơi... Achoo!

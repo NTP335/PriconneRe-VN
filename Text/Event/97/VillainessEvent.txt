@@ -31,7 +31,7 @@ Opening
 仕方ありません、包み隠さず全部話しましょう。\nで、何からいきます？　年収ですか？\nあぁ、スリーサイズですか。それなら、上から84、5──=Chẳng còn cách nào khác, tôi đoán mình đành phải tiết lộ hết bí mật thôi. Vậy bắt đầu từ đâu nhỉ? Thu nhập hàng năm của tôi nhé? Hay là số đo ba vòng? Nếu vậy thì, từ trên xuống dưới sẽ là 84, 5...
 全部話し過ぎです！\nグレイスさん、へんなことばかり言わないでください。=CHỊ NÓI QUÁ NHIỀU RỒI ĐẤY! Grace-san, làm ơn đừng có nói mấy thứ kỳ quặc nữa.
 春休みの間に、二人に一体何が起きたのか──=Chính xác thì chuyện gì đã xảy ra với hai người họ trong kỳ nghỉ xuân?
-遡ること数日。\nジオ・ニヴルヘルでは、ランドソルとの異文化交流会が開催され、\n春休みだった【リトルリリカル】の３人も子どもの枠で招待されていた。=Lùi lại vài ngày trước, một sự kiện giao lưu văn hóa với Landosol đã được tổ chức tại Geo Niflhell, và ba thành viên của Little Lyrical, những người đang trong kỳ nghỉ xuân, đã được mời với tư cách là trẻ em.
+遡ること数日。\nジオ・ニヴルヘルでは、ランドソルとの異文化交流会が開催され、\n春休みだった【リトルリリカル】の３人も子どもの枠で招待されていた。=Lùi lại vài ngày trước, một sự kiện giao lưu văn hóa với Landosol đã được tổ chức tại Gio Nivlhel, và ba thành viên của Little Lyrical, những người đang trong kỳ nghỉ xuân, đã được mời với tư cách là trẻ em.
 我々、ダークエルフは呪術を得意としているんだ。\nその中でも、死者を介して行われる呪術『ネクロマンシー』は特別でね。\nゾンビは知っているかな？　脳が腐った低級なゾンビであれば──=Tộc Dark Elf chúng tôi khá am hiểu về ma thuật. Trong số đó, "Chiêu hồn thuật" (Necromancy) - loại pháp thuật dùng để giao tiếp với người chết - là rất đặc biệt. Các cháu đã nghe nói về xác sống (zombie) chưa? Nếu là những xác sống cấp thấp với bộ não đã thối rữa thì...
 ゾ、ゾンビ……=X-Xác sống...
 やだぁ……\nダークエルフさんのお話、こわいよ～=Ôi không... Những gì chú Dark Elf nói đáng sợ quá...
@@ -147,7 +147,7 @@ Chapter 1
 騎士氏もへんふしだったんですね。納得です。\nん？　あれは……=Ra là ngài Hiệp sĩ cũng là một kẻ biến thái khả nghi. Thảo nào. Hửm? Kia là...
 グレイス姉しゃま～\n呪いを解く方法がわかりまちたよ～=Chị Grace ơi~ Em nghĩ là em biết cách hóa giải lời nguyền rồi nè~
 あれ、この声は……ルルィじゃん！\nひさしぶりだね！=Ơ, giọng nói này... là Lului mà! Lâu rồi không gặp em nhé!
-あっ、ミソギしゃん！\nジオ・ニヴルヘルの沼地で、タコツボで捕まえられて以来でしゅね！\nうじゅっ──！？=A, chị Misogi-shan! Đã bao lâu rồi kể từ khi em bị tóm trong cái bẫy hũ bạch tuộc ở đầm lầy Geo Niflhell nhỉ! Ujyuuu~!?
+あっ、ミソギしゃん！\nジオ・ニヴルヘルの沼地で、タコツボで捕まえられて以来でしゅね！\nうじゅっ──！？=A, chị Misogi-shan! Đã bao lâu rồi kể từ khi em bị tóm trong cái bẫy hũ bạch tuộc ở đầm lầy Gio Nivlhel nhỉ! Ujyuuu~!?
 あっ、落とし穴を作ってたの忘れてた……！\nにいちゃん用にかなり深くほったんだけど、大丈夫？=Á, chị quên mất là mình đã đào một cái hố bẫy ở đó...! Chị đã đào nó khá sâu để dành cho anh trai, em không sao chứ?
 は、はい。大丈夫でしゅよ。\nでも、すごい深いでしゅね……流石はミソギしゃんでしゅ。=V-Vâng. Em không sao đâu ạ. Nhưng mà cái hố này sâu thật đấy... Quả nhiên là kỹ năng của chị Misogi-shan!
 ミソギ。ダメじゃない、危ないでしょ？\nルルィちゃんも感心してないで、怒っていいと思うよ？=Misogi. Cậu không được làm thế, nguy hiểm lắm biết không? Còn Lului-chan nữa, em đừng có mà ngưỡng mộ cậu ấy, em nên nổi giận đi chứ!
@@ -167,7 +167,7 @@ Chapter 1
 鎖の長さは、正気度を表す。\nあなたが恐怖を覚える度、鎖は短くなっていくわ。=Độ dài của sợi xích tượng trưng cho lý trí của ngươi. Cứ mỗi khi ngươi cảm thấy sợ hãi, sợi xích sẽ lại ngắn đi một chút.
 正気度に応じて『一時的狂気』は発症する。\n限界を迎えた時、あなたたちは『永久的狂気』に陥り破滅する。=Tùy thuộc vào mức độ lý trí còn lại, các ngươi sẽ phải trải qua những đợt "Điên loạn tạm thời". Và khi đạt đến giới hạn, các ngươi sẽ rơi vào trạng thái "Điên loạn vĩnh viễn" và đối mặt với sự hủy diệt.
 『あの令嬢』を倒さなければ、呪いは解けない……\n『へんふし破滅エンド』を回避するには、抗うしかない……=Lời nguyền sẽ không bao giờ được hóa giải trừ khi ngươi đánh bại "ả ác nữ" đó... Để tránh khỏi "Kết thúc hủy diệt của kẻ biến thái", ngươi không còn cách nào khác ngoài việc phải chống lại...
-『あの令嬢』って、ジオ・ニヴルヘルの時の……？\nというか『へんふし破滅エンド』って何なんですか……！？=Ý người là "ả ác nữ" ở Geo Niflhell đó sao...? Mà khoan đã, cái "Kết thúc hủy diệt của kẻ biến thái" đó rốt cuộc là cái quái gì vậy hả...!?
+『あの令嬢』って、ジオ・ニヴルヘルの時の……？\nというか『へんふし破滅エンド』って何なんですか……！？=Ý người là "ả ác nữ" ở Gio Nivlhel đó sao...? Mà khoan đã, cái "Kết thúc hủy diệt của kẻ biến thái" đó rốt cuộc là cái quái gì vậy hả...!?
 百聞は一見に如かず。\n『へんたいふしんしゃさん破滅エンド』の未来を見せてあげる……！=Trăm nghe không bằng một thấy. Ta sẽ cho ngươi tận mắt chứng kiến tương lai đang chờ đợi ngươi nếu cái kết đó xảy ra...!
 景色が変わった……！？=Cảnh vật xung quanh... đã thay đổi rồi sao...!?
 これはあなたの未来。\n破滅に向かっている、その最終段階といったところ。=Đây chính là tương lai của ngươi. Giai đoạn cuối cùng trên con đường dẫn tới sự hủy diệt.
@@ -223,9 +223,9 @@ Chapter 1
 「ミソギも！」\n「ミミも！」\n「あたちも！」="Misogi nữa!" "Mimi nữa!" "Cả em nữa!"
 もちろん、私も信じます。\nおかげでやるべきことがハッキリしましたね。=Dĩ nhiên là chị cũng tin em rồi. Nhờ những gì em vừa nói, giờ chúng ta đã biết rõ mình cần phải làm gì.
 話をまとめると。『鎖が限界を迎える前』に、\n『あの令嬢の居場所』を突き止めて、『倒す必要がある』……\nいわば、『へんたいふしんしゃさん破滅エンドを回避せよ』。=Tóm lại là: Trước khi sợi xích đạt tới "giới hạn", chúng ta cần phải tìm ra nơi ở của ả ác nữ đó và đánh bại ả... Nói cách khác, nhiệm vụ của chúng ta là "Phải tránh khỏi Kết thúc hủy diệt của kẻ biến thái".
-ジオ・ニヴルヘルに向かう必要もありますし、時は一刻を争いますね。\n……しかし、そろそろ門限です。\n今日はキョウカお嬢様のおうちに戻りましょう。=Chúng ta cần phải khẩn trương đến Geo Niflhell, thời gian không còn nhiều nữa đâu. ...Tuy nhiên, sắp đến giờ giới nghiêm rồi. Hôm nay chúng ta hãy quay về nhà tiểu thư Kyouka thôi nào.
+ジオ・ニヴルヘルに向かう必要もありますし、時は一刻を争いますね。\n……しかし、そろそろ門限です。\n今日はキョウカお嬢様のおうちに戻りましょう。=Chúng ta cần phải khẩn trương đến Gio Nivlhel, thời gian không còn nhiều nữa đâu. ...Tuy nhiên, sắp đến giờ giới nghiêm rồi. Hôm nay chúng ta hãy quay về nhà tiểu thư Kyouka thôi nào.
 本当だ。もうこんな時間……\n帰らないと、お母さんが心配しちゃう。=Đúng thật. Đã muộn thế này rồi sao... Nếu em không về nhà ngay, mẹ sẽ lo lắng lắm.
-ジオ・ニヴルヘルに行くにも、お母さんの許可がないとだし……\nちゃんと話さないとだよね……=Và để đi đến Geo Niflhell... Chúng ta cũng cần phải được mẹ cho phép nữa. Em thực sự cần phải thưa chuyện với mẹ một cách đàng hoàng về việc này...
+ジオ・ニヴルヘルに行くにも、お母さんの許可がないとだし……\nちゃんと話さないとだよね……=Và để đi đến Gio Nivlhel... Chúng ta cũng cần phải được mẹ cho phép nữa. Em thực sự cần phải thưa chuyện với mẹ một cách đàng hoàng về việc này...
 あっ、そうですよ……！\nルルィちゃん、呪いを解く方法があるって言ってませんでしたか？=A, đúng rồi...! Không phải lúc nãy Lului-chan có nói là có cách để hóa giải lời nguyền sao?
 あ、ちゅい忘れてまちた！\n呪いを解く方法は、『王子しゃまのキしゅ』でしゅよ！\nサツキ姉しゃまの時に、実証済みでしゅ！=A, em suýt chút nữa thì quên mất ạ! Cách duy nhất để hóa giải lời nguyền chính là... một "Nụ hôn của Hoàng tử" ạ! Điều này đã được chứng thực từ hồi chị Satsuki gặp nạn rồi ạ!
 ま、確かめてみましょうか。それで解決できれば回避成功。\n早速、ズキュゥゥゥンといきましょう。\nどうぞキョウカお嬢様、騎士氏にアッツいやつを。=Chà, tôi nghĩ cũng đáng để thử đấy chứ. Nếu cách đó giải quyết được vấn đề thì... ZUKYUUUUN! Mọi chuyện sẽ kết thúc thôi. Làm luôn cho nóng nào. Xin mời tiểu thư Kyouka, hãy dành cho ngài Hiệp sĩ của chúng ta một nụ hôn thật nồng cháy đi nào.
@@ -245,7 +245,7 @@ New Titlecards
 ミソギ・ミミ・ルルィ=Misogi Mimi Lului
 
 Chapter 2
-ジオ・ニヴルヘルへ出発する許可を得るため、\nキョウカの家にたどり着いた{playername}たち。\n彼女の母親は家の前で、心配そうに娘の帰りを待っていた。=Nhóm {playername} đã đến nhà của Kyouka để xin phép khởi hành đi Geo Niflhell. Mẹ của cô bé đang lo lắng đứng đợi con gái trở về trước cửa nhà.
+ジオ・ニヴルヘルへ出発する許可を得るため、\nキョウカの家にたどり着いた{playername}たち。\n彼女の母親は家の前で、心配そうに娘の帰りを待っていた。=Nhóm {playername} đã đến nhà của Kyouka để xin phép khởi hành đi Gio Nivlhel. Mẹ của cô bé đang lo lắng đứng đợi con gái trở về trước cửa nhà.
 ただいま……お母さん。=Con đã về rồi ạ... thưa mẹ.
 おかえり、学校は大丈夫だった？\n……って、あら？=Mừng con đã về, việc học ở trường vẫn ổn chứ con? ...Ơ kìa, ai thế này?
 「こんばんは！」\n「ただいま戻りました。」="Chào buổi tối ạ!" "Chúng con đã về rồi đây ạ."
@@ -275,18 +275,18 @@ Chapter 2
 ふふ……キョウカも楽しそうにしてる。\nお友達がたくさんいるからかしら。これも、みんなのおかげね……=Hì hì... Kyouka trông có vẻ đang rất vui. Chắc là nhờ có nhiều bạn bè ở bên cạnh. Tất cả là nhờ mọi người cả đấy...
 ふふ、たくさん食べてね。\n好き嫌いはしちゃダメよ。=Hì hì, các con ăn nhiều vào nhé. Đừng có kén ăn đấy.
 あ、そういえば……ミミちゃんたちはよく知っているけど、\nタコの子（？）のお名前は聞いていなかったわね……あの、お名前は？=À, nhắc mới nhớ... Bác đã biết rõ bọn trẻ Mimi-chan rồi, nhưng vẫn chưa được biết tên của bé bạch tuộc (?) này... Ừm, tên cháu là gì vậy?
-名乗り遅れまちた。手前、生国はジオ・ニヴルヘル、巨鯨城から南。\n『深い庭』の出で御座いましゅ。名はルルィ。稼業、小姓見習い。\n本日は、鎖の問題を解決しゅるために、お邪魔させていただいてましゅ。=Cháu xin lỗi vì đã giới thiệu muộn ạ. Quê quán của cháu ở phía Nam Thành Cá Voi Khổng Lồ, thuộc Geo Niflhell ạ. Cháu đến từ "Khu Vườn Sâu Thẳm". Tên cháu là Lului. Nghề nghiệp hiện tại là tiểu đồng tập sự ạ. Hôm nay cháu mạn phép đến đây để giúp giải quyết vấn đề về sợi xích ạ.
-まぁ、立派な挨拶で……よろしくね、ルルィちゃん。\nジオ・ニヴルヘルの『深い庭』という場所のご出身なのね。=Chà, lời chào hỏi thật là lễ phép... Rất vui được gặp cháu, Lului-chan. Vậy là cháu đến từ một nơi gọi là "Khu Vườn Sâu Thẳm" ở Geo Niflhell sao?
+名乗り遅れまちた。手前、生国はジオ・ニヴルヘル、巨鯨城から南。\n『深い庭』の出で御座いましゅ。名はルルィ。稼業、小姓見習い。\n本日は、鎖の問題を解決しゅるために、お邪魔させていただいてましゅ。=Cháu xin lỗi vì đã giới thiệu muộn ạ. Quê quán của cháu ở phía Nam Thành Cá Voi Khổng Lồ, thuộc Gio Nivlhel ạ. Cháu đến từ "Khu Vườn Sâu Thẳm". Tên cháu là Lului. Nghề nghiệp hiện tại là tiểu đồng tập sự ạ. Hôm nay cháu mạn phép đến đây để giúp giải quyết vấn đề về sợi xích ạ.
+まぁ、立派な挨拶で……よろしくね、ルルィちゃん。\nジオ・ニヴルヘルの『深い庭』という場所のご出身なのね。=Chà, lời chào hỏi thật là lễ phép... Rất vui được gặp cháu, Lului-chan. Vậy là cháu đến từ một nơi gọi là "Khu Vườn Sâu Thẳm" ở Gio Nivlhel sao?
 それで、ええっと……鎖の話だったわね。\nやっぱり、時間が経てば解けるというようなものではないの？=Vậy thì, ừm... Quay lại chuyện sợi xích nhé. Có vẻ như nó không phải thứ chỉ cần để mặc theo thời gian là sẽ tự hóa giải được đúng không con?
 うん……お母さん、あのね。\nこのままじゃ私──\n『へんたいふしんしゃさん破滅エンド』になっちゃうの。=Vâng... Mẹ ơi, chuyện là... Nếu cứ tiếp tục như thế này thì con sẽ— rơi vào "Kết thúc hủy diệt của kẻ biến thái" mất.
-──耳を疑ったけど、話はわかったわ……\nでも、また事件のあったジオ・ニヴルヘルに向かう必要があるなんて……=...Mẹ thực sự không tin nổi vào tai mình nữa, nhưng mẹ đã hiểu câu chuyện rồi... Thế nhưng, việc các con phải quay lại Geo Niflhell nơi xảy ra vụ việc đó thì...
+──耳を疑ったけど、話はわかったわ……\nでも、また事件のあったジオ・ニヴルヘルに向かう必要があるなんて……=...Mẹ thực sự không tin nổi vào tai mình nữa, nhưng mẹ đã hiểu câu chuyện rồi... Thế nhưng, việc các con phải quay lại Gio Nivlhel nơi xảy ra vụ việc đó thì...
 お義母さん、ご安心ください。\n私は、今は遊び人のチャランポランですが、元守護騎士です。\nキョウカお嬢様は、必ずお守りします。=Thưa mẹ, xin mẹ hãy yên tâm ạ. Hiện tại cháu tuy chỉ là một kẻ lêu lổng lông bông, nhưng trước đây cháu từng là một Hiệp sĩ bảo hộ. Cháu nhất định sẽ bảo vệ tiểu thư Kyouka đến cùng.
-あ、あたちも協力ちましゅ。\nジオ・ニヴルヘルの案内は、あたちががんばりましゅ！=C-cháu cũng sẽ giúp một tay ạ. Cháu sẽ cố gắng hết sức để dẫn đường cho mọi người ở Geo Niflhell ạ!
+あ、あたちも協力ちましゅ。\nジオ・ニヴルヘルの案内は、あたちががんばりましゅ！=C-cháu cũng sẽ giúp một tay ạ. Cháu sẽ cố gắng hết sức để dẫn đường cho mọi người ở Gio Nivlhel ạ!
 ……みんな、ありがとう。\nキョウカをこんなにも想ってくれて、うれしいわ。=...Cảm ơn tất cả các con. Bác rất vui khi thấy các con quan tâm đến Kyouka nhiều như vậy.
 グレイスちゃんとふざけている時はいつもの元気なキョウカになるけど。\nそれでも、鎖の事件以来キョウカはどこか塞ぎこんでいたから……=Mỗi khi đùa giỡn với Grace-chan thì Kyouka lại trở nên hoạt bát như mọi khi. Nhưng thực ra, kể từ sau vụ sợi xích, con bé cứ luôn khép kín và u sầu...
 声をかけても、「大丈夫だよ」って。\n私に心配をかけないようにって、頑張るキョウカが心配だった。=Dù bác có hỏi han, con bé cũng chỉ bảo là "Con không sao đâu". Kyouka cứ luôn cố gắng tỏ ra mạnh mẽ để bác không phải lo lắng, nhưng chính điều đó lại khiến bác lo hơn.
 でもお友達には、ちゃんとお話しできていたのね。\nそれが、わかって少し安心しました。=Nhưng có vẻ như với bạn bè thì con đã có thể tâm sự một cách thoải mái rồi nhỉ. Biết được điều đó bác cũng thấy nhẹ lòng hơn phần nào.
-けれど……\nジオ・ニヴルヘルには、私も同行するわ。やっぱり心配だし。=Tuy nhiên... bác cũng sẽ đi cùng các cháu đến Geo Niflhell. Dù sao thì bác vẫn không thể yên tâm được...
+けれど……\nジオ・ニヴルヘルには、私も同行するわ。やっぱり心配だし。=Tuy nhiên... bác cũng sẽ đi cùng các cháu đến Gio Nivlhel. Dù sao thì bác vẫn không thể yên tâm được...
 …………待って、お母さん。\nあとミミとミソギにも、ランドソルに残ってほしいの。=.........Đợi đã mẹ ơi. Con muốn mẹ, cả Mimi và Misogi nữa, hãy ở lại Landosol.
 えっ？\nミミたちは、ついて行けないの？=Hả? Tụi mình không được đi cùng cậu sao?
 うん……だって、あっちで何があるかわからない……\nみんなも、呪いにかかって\nへんたいふしんしゃさんになっちゃうかもしれないんだよ。=Ừm... Tại vì, mình không biết chuyện gì sẽ xảy ra ở đó nữa... Mọi người cũng có thể bị dính lời nguyền và trở thành kẻ biến thái khả nghi giống mình thì sao.
@@ -309,7 +309,7 @@ Chapter 2
 そうだったの……辛かったのね。お母さんこそ、ごめんね。\n学校には、お母さんが伝えておくから大丈夫。\n何があっても、キョウカはキョウカ。大事な娘よ。=Hóa ra là vậy... Con đã phải chịu đựng vất vả rồi. Mẹ mới là người phải xin lỗi con. Về việc ở trường mẹ sẽ trao đổi với họ nên con không phải lo đâu. Dù có chuyện gì đi nữa, Kyouka vẫn là Kyouka, là cô con gái báu vật của mẹ.
 お母さん……\n……グレイスさんも、隠し事をお願いしてごめんなさい。=Mẹ ơi... ...Cả chị Grace nữa, em xin lỗi vì đã bắt chị phải giấu chuyện này giùm em.
 よしよし、大丈夫ですよ。\nこちらこそ、いつもへんなことばかり言ってすみません。=Ngoan nào, không sao đâu mà. Chị cũng phải xin lỗi vì lúc nào cũng toàn nói mấy điều kỳ quặc.
-そうして、ジオ・ニヴルヘルへ旅立つ許可を得たキョウカとグレイス。\nすっかり夜も遅くなり、{playername}たちは\nキョウカの家で一泊することになった。=Và thế là Kyouka và Grace đã nhận được sự cho phép để khởi hành đi Geo Niflhell. Trời cũng đã về khuya nên nhóm {playername} quyết định ngủ lại nhà Kyouka một đêm.
+そうして、ジオ・ニヴルヘルへ旅立つ許可を得たキョウカとグレイス。\nすっかり夜も遅くなり、{playername}たちは\nキョウカの家で一泊することになった。=Và thế là Kyouka và Grace đã nhận được sự cho phép để khởi hành đi Gio Nivlhel. Trời cũng đã về khuya nên nhóm {playername} quyết định ngủ lại nhà Kyouka một đêm.
 今日は色んなことがあったけど……でも、よかった。\nお母さんともちゃんと話せたし、何だか今日はぐっすり眠れそう。=Hôm nay đã có quá nhiều chuyện xảy ra... nhưng mà, thật tốt quá. Em đã có thể nói chuyện đàng hoàng với mẹ, cảm giác hôm nay em sẽ ngủ rất ngon đây.
 ん……？　待ってくだしゃい。\nさっきより、鎖の長さが伸びていましぇんか？=Hửm...? Đợi chút đã ạ. Hình như sợi xích dài ra hơn lúc nãy thì phải ạ?
 あれ、本当だ……たしかに、長くなってる。\nでも、どうして……？=Ơ, đúng thật kìa... Quả nhiên là nó dài ra rồi. Nhưng mà tại sao chứ...?
@@ -341,8 +341,8 @@ Player Prompts
 すみません。春のせいです。=Cháu xin lỗi. Tất cả là tại tiết trời mùa xuân đấy ạ.
 
 Chapter 3
-ジオ・ニヴルヘルに到着した{playername}たち。\n『件の令嬢』の手がかりを得るため、村で聞き込みをするのだが──=Nhóm {playername} đã đặt chân đến Geo Niflhell. Họ bắt đầu hỏi thăm dân làng để tìm kiếm manh mối về "Nàng tiểu thư nọ"...
-ジオ・ニヴルヘル、やっぱり不気味です……\nあ、すみません。鎖がまた短くなってしまいました……=Geo Niflhell đúng là vẫn đáng sợ như vậy... A, em xin lỗi. Sợi xích lại bị ngắn lại mất rồi...
+ジオ・ニヴルヘルに到着した{playername}たち。\n『件の令嬢』の手がかりを得るため、村で聞き込みをするのだが──=Nhóm {playername} đã đặt chân đến Gio Nivlhel. Họ bắt đầu hỏi thăm dân làng để tìm kiếm manh mối về "Nàng tiểu thư nọ"...
+ジオ・ニヴルヘル、やっぱり不気味です……\nあ、すみません。鎖がまた短くなってしまいました……=Gio Nivlhel đúng là vẫn đáng sợ như vậy... A, em xin lỗi. Sợi xích lại bị ngắn lại mất rồi...
 大丈夫ですよ、キョウカお嬢様。\n暗くてじめじめとした村ですけど、気のいい人ばかりですから。\n腐った奴らは、だいたいフレンドです。=Không sao đâu, tiểu thư Kyouka. Tuy ngôi làng này tối tăm và ẩm thấp, nhưng toàn những người tốt bụng thôi. Mấy gã thối rữa ở đây đa phần đều là bạn của tôi cả.
 おっ、噂をすれば。第一村人発見。\nあのー、すみません。ちょっといいですか？=Ồ, vừa nhắc xong. Đã thấy dân làng đầu tiên rồi. Này, xin lỗi... cho tôi hỏi một chút được không?
 ……はぁい゛。=...Vâng ạaaaa.
@@ -383,7 +383,7 @@ Chapter 3
 ……いいだろう。だが私は決して落ち目の貴族ではない。\nあと、異界の騎士よ。貴様も誤解には異議を唱えるべきだぞ。=...Được thôi. Nhưng ta tuyệt đối không phải là quý tộc hết thời đâu nhé. Còn nữa, tên Hiệp sĩ kia, ngươi cũng nên lên tiếng phản đối cái sự hiểu lầm đó đi chứ.
 で、でもゾンビの人たちも来るんですよね……\n鎖の長さは大丈夫でしょうか……？=N-Nhưng mà cả những người zombie cũng sẽ đến phải không ạ... Liệu độ dài sợi xích có ổn không đây...?
 あっ、しょっか。\n『へんふ値』の対策も考えないとでしゅよね……=A, đúng rồi nhỉ. Chúng ta cũng phải nghĩ cách đối phó với "Chỉ số Biến thái" nữa ạ...
-それも含めて作戦会議ですね。\n力を合わせて、ジオ・ニヴルヘルの住民を攻略しましょう。=Cả chuyện đó nữa, chúng ta hãy cùng họp bàn chiến thuật nhé. Hãy cùng chung sức để chinh phục lòng tin của cư dân Geo Niflhell nào.
+それも含めて作戦会議ですね。\n力を合わせて、ジオ・ニヴルヘルの住民を攻略しましょう。=Cả chuyện đó nữa, chúng ta hãy cùng họp bàn chiến thuật nhé. Hãy cùng chung sức để chinh phục lòng tin của cư dân Gio Nivlhel nào.
 なんだ、このチラシ？\n『オルロック伯爵の出血大サービスパーティー・ランドソル祭り』？\nって、うわああぁ！？=Cái tờ rơi gì thế này? "Bữa tiệc siêu khuyến mãi của Bá tước Orlok - Lễ hội Landosol"? Ơ, áaaa!?
 ハハハハハ、今のはランドソル文化の落とし穴というものだ。\n此度のスリルあるサービス、いかがだったかな？=Ha ha ha ha ha, cái vừa rồi gọi là "hố bẫy" trong văn hóa Landosol đấy. Các ngươi thấy dịch vụ đầy kịch tính lần này thế nào?
 は、伯爵さま……！？\nびっくりして、止まった心臓が脈打った気がしましたよ……！\nこんな感覚なかなかないです。感動しました！=B-Bá tước đại nhân...?! Ngài làm tôi giật mình tới mức cảm giác như trái tim đã ngừng đập này vừa đập lại một nhịp vậy...! Cảm giác này hiếm khi có được lắm. Tôi cảm động quá!
@@ -412,8 +412,8 @@ Chapter 3
 久しぶりにみなさんの顔を見られて何よりです。\n元気な顔を見ているだけで、もうお腹がいっぱいです。（ぐぅ～）=Được thấy gương mặt của mọi người sau một thời gian dài thế này thì không còn gì bằng. Chỉ cần nhìn thấy mọi người khỏe mạnh là tôi đã thấy no bụng lắm rồi. (Rột rột~)
 シーン……=Im lặng phăng phắc...
 ……グレイスさん、逆です。お腹が鳴ってます。\nというか、しっかりしてください。へんな空気になってますよ。=...Chị Grace ơi, ngược lại rồi kìa. Bụng chị đang kêu đấy. Mà chị tỉnh táo lại giùm em đi, không khí đang trở nên kỳ quặc lắm rồi đó.
-失礼。でもみなさんと再会できて、改めて思いました。\nやっぱり、ジオ・ニヴルヘルは素敵だなと。=Thất lễ quá. Nhưng được gặp lại mọi người, tôi lại một lần nữa cảm thấy Geo Niflhell quả thật là một nơi tuyệt vời.
-というわけで、個人的ジオ・ニヴルヘルのイイトコランキング発表♪\n……あ。こっから長いです。一度グラスはおろしてください。=Vì vậy, sau đây tôi xin công bố Bảng xếp hạng những điều tuyệt vời ở Geo Niflhell theo quan điểm cá nhân♪ ...À, đoạn này hơi dài đấy. Mọi người cứ đặt ly xuống trước đi ạ.
+失礼。でもみなさんと再会できて、改めて思いました。\nやっぱり、ジオ・ニヴルヘルは素敵だなと。=Thất lễ quá. Nhưng được gặp lại mọi người, tôi lại một lần nữa cảm thấy Gio Nivlhel quả thật là một nơi tuyệt vời.
+というわけで、個人的ジオ・ニヴルヘルのイイトコランキング発表♪\n……あ。こっから長いです。一度グラスはおろしてください。=Vì vậy, sau đây tôi xin công bố Bảng xếp hạng những điều tuyệt vời ở Gio Nivlhel theo quan điểm cá nhân♪ ...À, đoạn này hơi dài đấy. Mọi người cứ đặt ly xuống trước đi ạ.
 えっ、乾杯の挨拶はどこにいったんですか！？\nおかしいですよ！=Ơ, thế còn lời chào nâng ly đâu rồi ạ?! Kỳ quá đi mất!
 まず一位。首無し騎士がフレンドリーなところ。\nへんふしとして帰ってきた私に、分け隔てなく声をかけてくれました。\n「何してるの？」「住所は？」「詰所まで来てくれる？」=Đầu tiên là vị trí số 1: Sự thân thiện của các Hiệp sĩ không đầu. Họ đã không hề phân biệt đối xử mà bắt chuyện với tôi khi tôi trở về với tư cách một kẻ biến thái: "Đang làm gì đấy?", "Địa chỉ ở đâu?", "Có thể mời anh về đồn một lát không?"
 しっかり怪しまれてますよ！\nふしんしゃさんを見逃さない兵士さんが、優秀なだけじゃないですか。=Người ta đang hoàn toàn nghi ngờ chị đấy thôi! Đó chẳng qua là vì các anh lính không bỏ sót kẻ khả nghi nào nên họ mới làm việc hiệu quả thôi mà.
@@ -451,7 +451,7 @@ Chapter 3
 パーティーも無事に終わりましたね。\n交流して、ゾンビさんもそこまで怖くなくなりました。=Bữa tiệc đã kết thúc tốt đẹp rồi nhỉ. Qua việc giao lưu, em thấy các bác zombie cũng không còn đáng sợ đến thế nữa.
 はい。無事、鎖も伸びまちたね。\nあたちと騎士しゃんに混じって、タコ踊りをちた伯爵しゃまも、\nみなしゃんから親しみを得られたようでしゅ。=Vâng ạ. Sợi xích cũng đã dài ra rồi. Cả ngài Bá tước, người đã cùng em và anh Hiệp sĩ nhảy điệu múa bạch tuộc, có vẻ cũng đã chiếm được cảm tình của mọi người rồi ạ.
 はい。今日はみなさんありがとうございました。\nランドソル嫌いの伯爵が協力してくれたのは、正直意外でしたよ。\nしかも、タコ踊りまでするなんて。=Vâng. Cảm ơn mọi người vì ngày hôm nay. Nói thật là tôi khá bất ngờ khi vị Bá tước ghét Landosol lại chịu hợp tác như vậy. Đã thế còn nhảy cả điệu múa bạch tuộc nữa chứ.
-ランドソルは今も嫌いだ。\nだが敵を知らなければ、ジオ・ニヴルヘルを守ることもできぬからな。\n……タコ踊りのことはもう口にするな。=Ta vẫn ghét Landosol như vậy thôi. Nhưng nếu không hiểu rõ kẻ thù thì không thể bảo vệ được Geo Niflhell này. ...Còn điệu múa bạch tuộc thì đừng bao giờ nhắc lại trước mặt ta nữa.
+ランドソルは今も嫌いだ。\nだが敵を知らなければ、ジオ・ニヴルヘルを守ることもできぬからな。\n……タコ踊りのことはもう口にするな。=Ta vẫn ghét Landosol như vậy thôi. Nhưng nếu không hiểu rõ kẻ thù thì không thể bảo vệ được Gio Nivlhel này. ...Còn điệu múa bạch tuộc thì đừng bao giờ nhắc lại trước mặt ta nữa.
 それが、その……パーティーは成功しましたけど。\n次に繋がる情報はありませんでした……=Chuyện đó thì, ừm... Dù bữa tiệc thành công thật nhưng chúng ta vẫn chưa có thông tin nào để tiến bước tiếp theo cả...
 ……ふ、情けない。\n全く仕方のない奴らだ。=...Hừ, thật thảm hại. Đúng là lũ chẳng được tích sự gì.
 異文化交流会を仕切っていたダークエルフの男がいただろう。\n近頃、奴は怪しい動きをしておってな。=Có tên đàn ông Dark Elf từng quản lý buổi giao lưu văn hóa ấy, nhớ chứ? Dạo gần đây hắn có những hành tung rất khả nghi.
@@ -470,11 +470,11 @@ Player Prompts
 それで、手がかりの方は……？=Vậy còn về manh mối thì sao ạ...?
 
 Chapter 4
-ジオ・ニヴルヘルの辺境にある『深い庭』のエリアに\n足を踏み入れた{playername}たちだが……=Nhóm {playername} đã đặt chân vào khu vực "Khu Vườn Sâu Thẳm" nằm ở vùng biên viễn của Geo Niflhell...
+ジオ・ニヴルヘルの辺境にある『深い庭』のエリアに\n足を踏み入れた{playername}たちだが……=Nhóm {playername} đã đặt chân vào khu vực "Khu Vườn Sâu Thẳm" nằm ở vùng biên viễn của Gio Nivlhel...
 ひぃ……！？　い、今、何か動きませんでしたか……！？\n大きなキノコもこっちを見ているような気がするし……\n全部不気味です……あ、また鎖の長さが……=Hì...!? V-Vừa rồi... có cái gì đó vừa cử động phải không ạ...!? Cả mấy cây nấm khổng lồ kia nữa, cảm giác như chúng đang nhìn chằm chằm vào mình vậy... Tất cả đều đáng sợ quá... A, sợi xích lại bị ngắn đi rồi...
 キョウカお嬢様、大丈夫ですよ。\nこちらには、『深い庭』出身のルルィがついています。ご安心ください。=Tiểu thư Kyouka, không sao đâu ạ. Chúng ta đã có Lului, một người xuất thân từ "Khu Vườn Sâu Thẳm" dẫn đường rồi. Xin cô cứ yên tâm.
 はい。ここから先の案内はお任せくだしゃい。\n足元に気を付けて、あたちについてきてくだしゃいね。=Vâng ạ. Việc dẫn đường từ đây cứ để em lo. Mọi người hãy chú ý dưới chân và đi theo em nhé.
-ちなみに、ここは『深い庭』の『胞子の森』でしゅ。\n休戦中にあるジオ・ニヴルヘルとの緩衝地帯でもあるんでしゅよ。=Nhân tiện thì đây chính là "Khu Rừng Bào Tử" thuộc "Khu Vườn Sâu Thẳm" ạ. Đây cũng là vùng đệm với Geo Niflhell, nơi mà chúng ta đang có thỏa thuận đình chiến đấy ạ.
+ちなみに、ここは『深い庭』の『胞子の森』でしゅ。\n休戦中にあるジオ・ニヴルヘルとの緩衝地帯でもあるんでしゅよ。=Nhân tiện thì đây chính là "Khu Rừng Bào Tử" thuộc "Khu Vườn Sâu Thẳm" ạ. Đây cũng là vùng đệm với Gio Nivlhel, nơi mà chúng ta đang có thỏa thuận đình chiến đấy ạ.
 しょれでは右手をごらんくだしゃい。大きなイソギンチャクでしゅ。\n近づきしゅぎると触手で掴まれましゅから、気をつけてくだしゃい。=Giờ thì xin mời mọi người nhìn sang bên phải. Đó là một con hải quỳ khổng lồ ạ. Nếu lại gần quá là sẽ bị xúc tu của nó tóm lấy đấy, nên mọi người hãy cẩn thận nhé.
 え……触手……？　というか、あれキノコじゃないんだ……\n胞子の森って、名前なのに……？=Ơ... xúc tu sao...? Mà khoan, cái đó không phải là nấm à... Dù tên gọi là Khu Rừng Bào Tử... thế mà...?
 あのイソギンチャクは、敵国の侵入者を捕らえる働きもあるんでしゅ。\n捕食される侵入者たちの頭がたくさん並んだ時の様子が、\nキノコのように見えることから『胞子の森』と呼ばれていましゅよ。=Mấy con hải quỳ đó còn có nhiệm vụ bắt giữ những kẻ xâm lược từ các nước thù địch đấy ạ. Khi đầu của những kẻ bị ăn thịt xếp thành hàng dài, trông chúng rất giống những cây nấm, nên nơi này mới được gọi là "Khu Rừng Bào Tử" ạ.
@@ -511,7 +511,7 @@ Chapter 4
 はぁはぁ……ま、まずぅ。\nグレイスたちが手にした鎖はぁ、主従契約を強制的に結ぶ呪いの鎖ぃ。\nネクロマンシーと『深い庭』の呪いが合わさって生成されたものですぅ。=Hộc hộc... T-Trước hết là. Sợi xích mà nhóm Grace đang cầm là một loại xích nguyền rủa có khả năng cưỡng chế ký kết hợp đồng chủ tớ. Nó được tạo ra bằng cách kết hợp Thuật chiêu hồn với lời nguyền của "Khu Vườn Sâu Thẳm" đấy ạ.
 その鎖でぇ、ヴァイオレット姫を支配する予定でしたぁ。\n異文化交流会で騒ぎを起こしぃ、その混乱に乗じて行う計画でしたぁ。\nそれも、グレイスたちのせいでぇ、失敗に終わりましたがぁ……=Kế hoạch ban đầu là dùng sợi xích đó để kiểm soát Công chúa Violet. Chúng tôi định gây náo loạn tại buổi giao lưu văn hóa rồi lợi dụng lúc hỗn loạn để thực hiện. Nhưng kế hoạch đó cũng thất bại thảm hại vì hành động của đám người Grace...
 では……本来の狙いは、わたくし……？\nわたくしを支配して、何をするつもりだったのですか？=Vậy ra... mục tiêu ban đầu của các ngươi là ta sao? Các ngươi định làm gì sau khi đã kiểm soát được ta?
-お姫様の立場を利用してぇ、ジオ・ニヴルヘルにぃ、いや世界中にぃ。\n麗しいお嬢様の素晴らしさを広く伝えるんですよぉ。\nだって、私はぁ。お嬢様の熱烈なファンですからぁ。=Bằng cách lợi dụng địa vị Công chúa của cô, tôi định sẽ khiến cô đi quảng bá sự tuyệt vời của nàng tiểu thư xinh đẹp của chúng tôi đến khắp Geo Niflhell, không... là đến toàn thế giới luôn! Bởi vì tôi... chính là fan cuồng của nàng tiểu thư ấy mà!
+お姫様の立場を利用してぇ、ジオ・ニヴルヘルにぃ、いや世界中にぃ。\n麗しいお嬢様の素晴らしさを広く伝えるんですよぉ。\nだって、私はぁ。お嬢様の熱烈なファンですからぁ。=Bằng cách lợi dụng địa vị Công chúa của cô, tôi định sẽ khiến cô đi quảng bá sự tuyệt vời của nàng tiểu thư xinh đẹp của chúng tôi đến khắp Gio Nivlhel, không... là đến toàn thế giới luôn! Bởi vì tôi... chính là fan cuồng của nàng tiểu thư ấy mà!
 お嬢様はぁ、位の高い、ご令嬢様なんですよぉ。\nこの世界で微睡みから覚めつつある『旧支配者』の眷属様なんですよぉ。\n信仰心が集まれば集まるほど強くなるんですぅ……=Tiểu thư của tôi là một quý nữ vô cùng cao quý. Cô ấy là hậu duệ của "Các Cổ Thần", những thực thể đang dần thức tỉnh khỏi giấc ngủ ngàn thu trong thế giới này. Càng nhận được nhiều niềm tin, cô ấy sẽ càng trở nên mạnh mẽ hơn...
 あとヴァイオレット姫には、『太古の巫女』の力があるとかないとかぁ？\nそれが邪魔だとか利用できるかもとか、へんなことも言ってましたぁ。=Ngoài ra thì Công chúa Violet... cô có sở hữu sức mạnh của "Vu nữ thời cổ đại" hay gì đó đúng không? Tiểu thư có nói rằng đó có thể là một trở ngại... hoặc là thứ gì đó có thể lợi dụng được.
 『旧支配者』、『太古の巫女』……？\n……とにかく、あの令嬢とグルだったんですね。\nさあ、奴の居場所を教えてください。="Các Cổ Thần", "Vu nữ thời cổ đại"...? ...Tóm lại là ngươi là đồng bọn của nàng tiểu thư kia. Mau khai ra tung tích của ả đi.
@@ -608,7 +608,7 @@ Chapter 5
 ええ、そうよ。まさかこんなところで再会するとはね。\nそして、久しぶりね。冒険者さん。=Phải, chính là tôi. Không ngờ chúng ta lại tái ngộ ở một nơi như thế này. Và... cũng lâu rồi không gặp nhỉ, nhà mạo hiểm.
 騎士氏も、まさかお知り合いなんですか？\n魔物さえ攻略していたとは……スケコマシが過ぎますよ。=Ngài Hiệp sĩ, hóa ra ngài cũng quen biết cả nhân vật này sao? Ngay cả ma vật mà ngài cũng "tán đổ" được... đúng là tay sát gái hạng nặng mà.
 勘違いしないで、彼とは王都の馬車レースで殺し合った仲よ。\nまぁ違う意味では攻略されてるけど。\n今回は獣人族の探偵はいないのね……って、そんな事はどうでもいいの。=Đừng hiểu lầm, tôi và anh ta từng là kẻ thù sống chết trong cuộc đua xe ngựa ở vương đô đấy. À thì, đúng là tôi đã bị anh ta "chinh phục" theo một nghĩa khác. Lần này không thấy cô thám tử tộc thú nhân đâu nhỉ... thôi, chuyện đó không quan trọng.
-彼に敗れた私は、ジオ・ニヴルヘルで眠りについていたの。\nけれど、あのダークエルフが私の体を依り代にして、\nあの化け物を受肉させたのよ……=Sau khi thất bại dưới tay anh ta, tôi đã chìm vào giấc ngủ tại Geo Niflhell. Thế nhưng, tên Dark Elf đó đã dùng cơ thể tôi làm vật chứa để hồi sinh con quái vật kia...
+彼に敗れた私は、ジオ・ニヴルヘルで眠りについていたの。\nけれど、あのダークエルフが私の体を依り代にして、\nあの化け物を受肉させたのよ……=Sau khi thất bại dưới tay anh ta, tôi đã chìm vào giấc ngủ tại Gio Nivlhel. Thế nhưng, tên Dark Elf đó đã dùng cơ thể tôi làm vật chứa để hồi sinh con quái vật kia...
 あの化け物は私の魂を生贄に狂気の鎖を生成した。\nそれから……私はずっと鎖の中に囚われている。\nそして、あなたたちの魂もその中に閉じ込められたというわけ。=Con quái vật đó đã dùng linh hồn tôi làm vật hiến tế để tạo ra sợi xích điên loạn. Kể từ đó... tôi luôn bị giam cầm trong sợi xích này. Và linh hồn của các người giờ đây cũng bị nhốt vào trong đó luôn rồi.
 ないわ。正気度……いえ、そこのタコ娘が言っていた\nへんふ値が限界を迎え、魂が狂気の鎖に閉じ込められた。\nあなたたちは、永久的狂気に陥ってしまったのよ。=Không còn đường lui đâu. Chỉ số lý trí... không, đúng như cô bé bạch tuộc kia nói, "Chỉ số Biến thái" đã đạt tới giới hạn, và linh hồn các người đã bị xích lại trong sự điên rồ. Các người đã rơi vào trạng thái điên loạn vĩnh viễn rồi.
 抜け殻となった体は、今頃ゾンビのように彷徨っているところでしょう。\nもうできることはないわ。\n大人しく諦めなさい。=Cơ thể giờ chỉ còn là cái xác không hồn, chắc đang lang thang như những thây ma ngoài kia thôi. Chẳng còn làm gì được nữa đâu. Ngoan ngoãn mà bỏ cuộc đi.
@@ -660,7 +660,7 @@ Chapter 5
 グレイスは正直に打ち明けた……思い出した記憶について。\n幻で見たヴァイオレットの姿と太古の巫女のこと。\nそして、太古の巫女が持つとされる異界の神々に抗う力のことを。=Grace đã thành thật thổ lộ... về những ký ức mà cô đã nhớ lại. Về hình bóng của Violet cô thấy trong ảo giác và về Vu nữ thời cổ đại. Cả về sức mạnh được cho là của Vu nữ cổ đại để chống lại các vị thần dị giới nữa.
 ……古代の巫女ですか……\nなるほど、理解しましたわ。=...Vu nữ thời cổ đại sao... Ra vậy, ta hiểu rồi.
 受け入れるの早すぎませんか？=Chẳng phải tiểu thư chấp nhận chuyện này quá nhanh sao?
-い、いえ。\nというのも、騎士様と出会ってから、奇妙な夢を見るようになりまして。\nそのことについて、リリとも話をしたことがあったのです。=K-Không đâu. Chuyện là kể từ khi gặp ngài Hiệp sĩ, ta bắt đầu thường xuyên mơ thấy những giấc mơ kỳ lạ. Ta cũng từng bàn luận về chuyện đó với Riri rồi.
+い、いえ。\nというのも、騎士様と出会ってから、奇妙な夢を見るようになりまして。\nそのことについて、リリとも話をしたことがあったのです。=K-Không đâu. Chuyện là kể từ khi gặp ngài Hiệp sĩ, ta bắt đầu thường xuyên mơ thấy những giấc mơ kỳ lạ. Ta cũng từng bàn luận về chuyện đó với Lily rồi.
 自分は遥かに古い時代の人間で、人々のために祈りを捧げていた……\nグレイスもそう仰るなら\nわたくしは本当に、太古の巫女だったのだろうと思うのです。=Trong mơ ta là một người từ thời đại xa xưa, đang dâng lời cầu nguyện cho muôn dân... Nếu cả Grace cũng nói như vậy thì ta tin rằng mình thật sự từng là Vu nữ thời cổ đại.
 そうですか……\nそれと、もう一つ伝えたいことがあります。=Vậy sao ạ... Ngoài ra, chị còn một chuyện nữa muốn nói với mọi người.
 ……ごめんなさい。どこかよそよそしかったと思う。\n守護騎士をクビになってスミレやおじい様と、\nどう接していけばいいのかわからなかった。=...Chị xin lỗi. Chị nghĩ là thời gian qua chị đã có chút xa cách. Sau khi bị cách chức Hiệp sĩ bảo hộ, chị đã không biết phải đối mặt với tiểu thư và ông nội như thế nào cho phải.
@@ -909,7 +909,7 @@ Epilogue
 ……とはいえ、まだしばらく忙しい日々は続きそうですが。\nお互いに、守護騎士や学校への復帰のこともありますし。=...Dù vậy, có vẻ những ngày bận rộn vẫn sẽ còn tiếp diễn đấy. Vì cả hai đều phải chuẩn bị cho việc quay lại làm Hiệp sĩ bảo hộ và đi học lại mà.
 そっか。鎖の共同生活も終わりなんですね……\nでも「鎖がなくても繋がっている」んですから寂しくなんかないですよ。=Ra vậy. Cuộc sống chung dưới sợi xích cũng kết thúc rồi nhỉ... Nhưng vì "dù không còn xích chúng ta vẫn luôn kết nối" nên em sẽ không thấy cô đơn đâu.
 ふふ、そうですね。また「助け合い」ましょう。\n……さあ、春の新生活が待っていますよ。=Hì hì, đúng vậy nhỉ. Chúng ta hãy lại tiếp tục "giúp đỡ lẫn nhau" nhé. ...Nào, cuộc sống mới của mùa xuân đang chờ đón chúng ta đấy.
-こうしてランドソルとジオ・ニヴルヘルを陰謀から守ったグレイスたち。\n春のへんふし騒動を通して、『助け合い』を学び『確かな絆』を得た\n二人は守護騎士と学校復帰に向けて、恐れることなく歩み出すのだった。=Cứ như thế, nhóm của Grace đã bảo vệ Landosol và Geo Niflhell khỏi âm mưu thâm độc. Thông qua vụ hỗn loạn biến thái khả nghi của mùa xuân, cả hai đã học được giá trị của việc "giúp đỡ lẫn nhau" và có được một "mối liên kết bền chặt". Họ cùng nhau dũng cảm bước tiếp trên con đường quay lại cuộc sống của một Hiệp sĩ bảo hộ và một học sinh.
+こうしてランドソルとジオ・ニヴルヘルを陰謀から守ったグレイスたち。\n春のへんふし騒動を通して、『助け合い』を学び『確かな絆』を得た\n二人は守護騎士と学校復帰に向けて、恐れることなく歩み出すのだった。=Cứ như thế, nhóm của Grace đã bảo vệ Landosol và Gio Nivlhel khỏi âm mưu thâm độc. Thông qua vụ hỗn loạn biến thái khả nghi của mùa xuân, cả hai đã học được giá trị của việc "giúp đỡ lẫn nhau" và có được một "mối liên kết bền chặt". Họ cùng nhau dũng cảm bước tiếp trên con đường quay lại cuộc sống của một Hiệp sĩ bảo hộ và một học sinh.
 
 Player Prompts
 これは誤解です、異議ありです！=Đây là hiểu lầm, tôi phản đối!
@@ -919,7 +919,7 @@ Player Prompts
 うん、きっとそうだよ。=Ừm, chắc chắn là vậy rồi.
 
 New Titlecard
-ジオ・ニヴルヘルの住民=Cư dân Geo Niflhel
+ジオ・ニヴルヘルの住民=Cư dân Gio Nivlhel
 
 Scenario Boss Fight
 幻夢郷の狂信者=Cuồng tín đồ của Mộng Huyễn Hương

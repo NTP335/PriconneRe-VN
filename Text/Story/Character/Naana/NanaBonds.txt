@@ -1,13 +1,13 @@
-Kadono Nana Bonds
+Kadono Naana Bonds
 
 Chapter Names
-ナーナとコーチちゃん！=Nana và Coach-chan!
-ナーナと怪獣大決戦！=Trận chiến! Nana vs Quái vật Khổng lồ!
-ナーナとクルルと遊園地！=Nana, Kururu và Công viên Giải trí!
-斜め下の逆上がり=Phép lộn nhào Nana-gonal
+ナーナとコーチちゃん！=Naana và Coach-chan!
+ナーナと怪獣大決戦！=Trận chiến! Naana vs Quái vật Khổng lồ!
+ナーナとクルルと遊園地！=Naana, Kururu và Công viên Giải trí!
+斜め下の逆上がり=Phép lộn nhào Naana-gonal
 
 Chapter 1
-ジオ・ゲヘナの鬼岩城塞に来ていた{playername}が\nおやつを楽しんでいると、走るナーナの姿が見えた。={playername}, đang tham quan Thành trì Bàn Chân Quỷ ở Gio Gehenna, đang ăn snack thì thấy Nana chạy vội về phía mình.
+ジオ・ゲヘナの鬼岩城塞に来ていた{playername}が\nおやつを楽しんでいると、走るナーナの姿が見えた。={playername}, đang tham quan Thành trì Bàn Chân Quỷ ở Gio Gehenna, đang ăn snack thì thấy Naana chạy vội về phía mình.
 ぴぃ、ぴぃ……\nふぅ、ふぅ……\nもーだめ～……=Pii, pii... fuu, fuu... không nổi nữa...
 ふらふら～\nばたん、きゅー……=Lảo đảo, lảo đảo... *bịch*... kyuuu...
 あぅぅ……、き、騎士ちゃん……？\nもうむり……昨日の晩から何も食べてなくて……\nお腹と背中がくっついちゃうよぉ……=Auuu... K-Kishi-chan...? Em không thể... Em chưa ăn gì từ tối qua... Dạ dày và lưng gần như dính vào nhau...
@@ -15,44 +15,44 @@ Chapter 1
 もぐもぐもぐ……んんっ、甘～いっ！\nはぁ……昨日ぶりに食べたドーナツってこんなにおいしいんだね……\nというか死んじゃうかと思ったよ……うぷ……=*nhai nhai nhai*... Mmm, ngọt quá! Haa... Em không biết một chiếc donut lại ngon thế này sau chỉ một ngày... Thật lòng, em nghĩ mình sắp chết... ục...
 んーっとね、隠してたドーナツをこっそり食べようとしたら、\nバレてドーナツ全部ボッシューされちゃったんだぁ。\nそれで昨日は夜ごはん抜きにされちゃって……=Vậy, ừm, em đã cố ăn lén mấy chiếc donut em giấu đi, nhưng bị bắt và tịch thu hết. Nên em đã phải bỏ bữa tối hôm qua...
 今日の朝は寝坊しちゃって、気付いたら食堂しまっちゃってたの！\nもうずっと何も食べられないまま\n昨日の罰のランニングに出されちゃったから、すっごく助かったよぉ！=Em ngủ quên sáng nay, và khi biết thì phòng ăn đã đóng cửa! Nên em phải chạy phạt ngay với dạ dày trống rỗng từ hôm qua... Cái này đã cứu mạng em!
-あら～？\nナーナさんったら、騎士殿さんとサボりですか～？=Ôi trời, Nana-san~... đang lên kế hoạch trốn việc với Lord Kishi-san~?
+あら～？\nナーナさんったら、騎士殿さんとサボりですか～？=Ôi trời, Naana-san~... đang lên kế hoạch trốn việc với Lord Kishi-san~?
 いけませんよ～、兵士さんたちにまた叱られちゃいますから～\n最近は近くで超巨大魔物の出現も報告されてて、\nみなさんも気が立ってるようですし～=Không được~ Binh sĩ sẽ la mày nữa đấy~ Và với tin đồn quái vật khổng lồ xuất hiện gần đây, dạo này ai cũng căng thẳng~
 あわわ……！\nミーアちゃん、見なかったことにしてぇ～っ！=Awawa...! Mia-chan, làm ơn giả vờ như cậu không thấy gì đi!
-そうしたいのは山々ですけど～\nとはいえ何もしないと今度は私の立場がまずいんですよね～\nナーナさん、みなさんの訓練に付いてこれてないと聞きますし～=Em muốn lắm... Nhưng nếu bỏ qua, em mới là người bị la~ Và em nghe nói cậu không theo kịp buổi tập của mọi người, Nana-san~
-ぎくぅっ\nナ、ナーナ……付いていこうとはしてるよっ？\nただ、みんながすごすぎるだけで……=Ugh...! N-Nana... đang cố theo kịp mọi người, cậu biết mà? Chỉ là họ quá xuất sắc...
+そうしたいのは山々ですけど～\nとはいえ何もしないと今度は私の立場がまずいんですよね～\nナーナさん、みなさんの訓練に付いてこれてないと聞きますし～=Em muốn lắm... Nhưng nếu bỏ qua, em mới là người bị la~ Và em nghe nói cậu không theo kịp buổi tập của mọi người, Naana-san~
+ぎくぅっ\nナ、ナーナ……付いていこうとはしてるよっ？\nただ、みんながすごすぎるだけで……=Ugh...! N-Naana... đang cố theo kịp mọi người, cậu biết mà? Chỉ là họ quá xuất sắc...
 媛さま直属だけあって、みなさん本当に優秀ですよね～\n狩猟はもちろん、毎年恒例の鬼岩城塞ランニング大会でも、\n好成績を残す方が多いですし～=Đúng vậy, như mong đợi từ những người được Công chúa chọn, họ đều thật xuất sắc~ Không chỉ săn bắn, mà còn đạt thứ hạng cao mỗi năm trong Lễ hội Chạy Thành trì nữa~
-だからこそ、同じ兵士であるナーナさんにも\n追いつけ追い越せと頑張ってもらいたいんですが～……\nふむぅ～=Chính vì vậy, em muốn cậu, Nana-san, một đồng đội trong số họ, đạt được kết quả tương tự... Hmm...
+だからこそ、同じ兵士であるナーナさんにも\n追いつけ追い越せと頑張ってもらいたいんですが～……\nふむぅ～=Chính vì vậy, em muốn cậu, Naana-san, một đồng đội trong số họ, đạt được kết quả tương tự... Hmm...
 あっ、いいことを思いつきました～！\n騎士殿さんにご指導をお願いしましょう♪=À, em có ý tưởng rồi! Chúng ta sẽ nhờ Lord Kishi-san hướng dẫn cậu một chút♪
-えっ？\n騎士ちゃんがナーナを鍛えてくれる……ってこと？=HẢ? Kishi-chan sẽ tập luyện cho Nana... ý cậu là vậy ư?
-はいっ♪　カノンさんのマスターができたあなたなら、\nきっとナーナさんもお任せできると思うんですよね～♪\nいかがでしょうか～、騎士殿さん～=Vâng♪ Vì cậu đủ tài năng để làm Master của Kanon-san, em chắc Nana-san cũng sẽ được hướng dẫn tốt♪ Ý Lord Kishi-san sao~?
-わあ～、ありがとうございます～\nそれではお言葉に甘えて、ナーナさんのご指導をお願いします～=Ồ, cảm ơn cậu nhiều~ Vậy em nhận lời đề nghị dịu dàng của cậu đây. Hãy hướng dẫn cho Nana-san tội nghiệp của chúng ta một chút~
-ナーナさん、頑張ってくださいね～\n騎士殿さんの下でどうにかならないと……\nどうにかなっちゃうかもしれませんので。=Chúc may mắn, Nana-san. Nếu mọi thứ không thành công ngay cả dưới sự hướng dẫn của Lord Kishi-san... thì có lẽ điều gì đó sẽ ập đến cậu.
+えっ？\n騎士ちゃんがナーナを鍛えてくれる……ってこと？=HẢ? Kishi-chan sẽ tập luyện cho Naana... ý cậu là vậy ư?
+はいっ♪　カノンさんのマスターができたあなたなら、\nきっとナーナさんもお任せできると思うんですよね～♪\nいかがでしょうか～、騎士殿さん～=Vâng♪ Vì cậu đủ tài năng để làm Master của Kanon-san, em chắc Naana-san cũng sẽ được hướng dẫn tốt♪ Ý Lord Kishi-san sao~?
+わあ～、ありがとうございます～\nそれではお言葉に甘えて、ナーナさんのご指導をお願いします～=Ồ, cảm ơn cậu nhiều~ Vậy em nhận lời đề nghị dịu dàng của cậu đây. Hãy hướng dẫn cho Naana-san tội nghiệp của chúng ta một chút~
+ナーナさん、頑張ってくださいね～\n騎士殿さんの下でどうにかならないと……\nどうにかなっちゃうかもしれませんので。=Chúc may mắn, Naana-san. Nếu mọi thứ không thành công ngay cả dưới sự hướng dẫn của Lord Kishi-san... thì có lẽ điều gì đó sẽ ập đến cậu.
 ど、どうにか……？\nどうにかってなにぃ……！？=Đ-Điều gì đó...? C-Ý cậu là 'điều gì đó' là sao...?!
 さて～？\nそれはその時になってみないと分かりませんが……\nいつものお仕置きよりはひどいかもしれませんね～=Ai biết~? Cậu sẽ biết khi thời điểm đến... Mặc dù có lẽ còn tệ hơn hình phạt thông thường của cậu~
-わ、わかったよぅ！\nナーナがんばるからぁ！=E-Em hiểu rồi! Nana sẽ cố gắng hết sức!
+わ、わかったよぅ！\nナーナがんばるからぁ！=E-Em hiểu rồi! Naana sẽ cố gắng hết sức!
 ではでは、合意が取れたということで～\n騎士殿さん、どうぞびしばしよろしくお願いしますね～♪\n私はこのことを関係各所に話しておきます～、ではでは～=Vậy thì... Vì chúng ta đã thống nhất, em rất mong chờ được xem công việc của Lord Kishi-san~♪ Em sẽ truyền đạt đến tất cả các bên liên quan~ Vậy nhé~
 うぅ……\nでも、鍛えてくれるのが騎士ちゃんでよかったかも？\n騎士ちゃんとなら一緒にがんばれる気がするし！=Ugh... Dù sao, em vẫn mừng là cậu sẽ tập luyện cho em, Kishi-chan. Em cảm thấy mình sẽ có thể cố gắng hết sức với cậu!
 じゃあじゃあ、よろしくお願いします騎士ちゃん！\nううん、騎士コーチっ！=Vậy thì, vậy thì! Em phụ thuộc vào cậu, Kishi-chan... Không, Kishi-Coach!
 ……でも、鍛えるってまずは何から始めればいいのかなぁ。\nう～ん……=Nhưng... tập luyện? Chúng ta nên bắt đầu từ đâu... Hmm...
-ええ～っ！？\nランニング大会で入賞が目標って……ムリだよぉ！\nナーナ参加賞以外もらったことなんてないもん！=EEEHHHH?! Mục tiêu của em là thắng GIẢI CHẠY đó ư...? Không thể! Nana chưa từng thắng thứ gì ngoài giải an ủi...
+ええ～っ！？\nランニング大会で入賞が目標って……ムリだよぉ！\nナーナ参加賞以外もらったことなんてないもん！=EEEHHHH?! Mục tiêu của em là thắng GIẢI CHẠY đó ư...? Không thể! Naana chưa từng thắng thứ gì ngoài giải an ủi...
 えっ、なんでも……？\nなんでもって、ホントになんでもっ？=Hả? Bất cứ thứ gì...? Bất cứ thứ gì cũng được? Thật, bất cứ gì?
 え～っ、どうしよ～？\n甘い物食べ放題がいいかなぁ？\nそれとも楽しいところに連れてってもらおうかなぁ？=Eeehh... em nên yêu cầu gì? Nên yêu cầu một bữa buffet đồ ngọt ăn thả ga? Hay yêu cầu cậu đưa em đến một nơi vui vẻ?
 うんっ、がんばる！\n騎士コーチ、早速トレーニング始めよっ♪=Vâng, em sẽ cố gắng! Kishi-Coach, hãy bắt đầu buổi tập cho em♪
 ぴぃ～、ふぅ～……\n腹筋100回、ようやく終わったぁ～……=Piiii, phew... Cuối cùng em cũng xong... với một trăm lần ngồi dậy...
 まだやるのぉっ！？\nうん、しょっ！　うん……しょっ！=VẪN CÒN NHIỀU HƠN NỮA?! Nâng lên, hô! Nâng... hô!
 ぴぃ～っ！\n騎士コーチ、すっごいスパルタだよぉ～！=PIIIIII! Kishi-Coach, buổi tập của cậu thật bất ngờ khắc nghiệt!
-ナーナ、もう限界……\nこわれたぁ……こわれちゃったよぅ……\nぱたり……=Nana... đã chạm đến giới hạn... Mọi thứ đều hỏng... Hoàn toàn hỏng... *bịch*...
+ナーナ、もう限界……\nこわれたぁ……こわれちゃったよぅ……\nぱたり……=Naana... đã chạm đến giới hạn... Mọi thứ đều hỏng... Hoàn toàn hỏng... *bịch*...
 ええっと、体をまっすぐにして、しっかり太ももを上げて……？\nあれ、あれあれっ？\nどうすればいいんだっけ～っ！？=Để xem, em nên thẳng người và nâng đùi đúng cách...? Hả, hả? Em phải làm gì~?!
-わ、わかったような、わからないような……？\nう～ん、一度にたくさん話されても、\nナーナおばかだから頭パンクしちゃうよぅ！=E-Em hiểu đại khái... nhưng cũng không hiểu lắm...? Uuugh, nếu cậu giải thích quá nhiều một lúc, Nana ngu nên đầu em sẽ nổ!
+わ、わかったような、わからないような……？\nう～ん、一度にたくさん話されても、\nナーナおばかだから頭パンクしちゃうよぅ！=E-Em hiểu đại khái... nhưng cũng không hiểu lắm...? Uuugh, nếu cậu giải thích quá nhiều một lúc, Naana ngu nên đầu em sẽ nổ!
 あ、でも体を動かしながらだったら覚えやすいよねっ！\nえ～っと、いつもは………………どうやって走ってたっけ？=Ôi! Nhưng di chuyển trong khi học sẽ dễ hơn, phải không? Ư ư, thường thì mình... mình chạy kiểu gì nhỉ...?
 右手と右足を一緒に出してた……ような？\nあ、あれ、なんか違うかもぉ？=Mình nghĩ mình hay di chuyển tay phải và chân phải cùng lúc...? À -- chờ, nghe có vẻ sai rồi...?
 言われてみれば、さっきから……あたまがあつく……\nあたま……つかいすぎたから、かなぁ……？=Nhắc mới nhớ... đầu mình hơi nóng... Có lẽ... mình dùng não quá nhiều...?
 あたまいっぱいで……もうだめ～……\nぷしゅ～……=Đầu cứng ngắc hết cả... xong đời rồi... Pshuuu...
 うぅ～……ぐったり～……=Ugh... Mình kiệt sức quá...
 う、うん……\n…………=V-Vâng...
-……ううん。\nコーチ……ナーナ、もうちょっとだけがんばりたい。=...Không! Huấn luyện viên... Nana muốn cố gắng thêm chút nữa.
-ここでやめちゃったら、弱っちぃまま変わらないと思うから。\nだからナーナ、まだがんばれるよ……！=Nếu dừng lại ở đây, mình nghĩ mình sẽ không thể trưởng thành từ sự yếu đuối. Vì vậy, Nana... vẫn muốn cố gắng hết sức...!
-{playername}とナーナのトレーニングの日々がしばらく続き、\nそして来たる鬼岩城塞ランニング大会当日──=Buổi luyện tập của {playername} và Nana tiếp diễn được một lúc, rồi ngày lễ chạy Đồn lũy đến...
+……ううん。\nコーチ……ナーナ、もうちょっとだけがんばりたい。=...Không! Huấn luyện viên... Naana muốn cố gắng thêm chút nữa.
+ここでやめちゃったら、弱っちぃまま変わらないと思うから。\nだからナーナ、まだがんばれるよ……！=Nếu dừng lại ở đây, mình nghĩ mình sẽ không thể trưởng thành từ sự yếu đuối. Vì vậy, Naana... vẫn muốn cố gắng hết sức...!
+{playername}とナーナのトレーニングの日々がしばらく続き、\nそして来たる鬼岩城塞ランニング大会当日──=Buổi luyện tập của {playername} và Naana tiếp diễn được một lúc, rồi ngày lễ chạy Đồn lũy đến...
 ランニング大会、受付はこちらですよ～♪\n超巨大魔物の出現が報告されていますから、\n魔物には十分注意して走行してくださいね～！=Việc đăng ký tham gia lễ chạy đã kết thúc rồi~♪ Có báo cáo về sự xuất hiện của quái vật khổng lồ, nên mọi người hãy cẩn thận nhé~!
 ふぅー……\nや、やっぱり大会ってなると緊張しちゃうなぁ……っ！=Pheeeew... Đúng là thi đấu làm mình căng thẳng kinh khủng...!
 うんっ！\n騎士ちゃんと一緒にたくさん練習してきたんだもん。\nがんばるぞー！　えい、えい、おー♪=Đúng rồi! Mình đã luyện tập với cậu rất nhiều, Kishi-chan. Mình sẽ cố hết sức! A, a... Ôiii♪
@@ -65,8 +65,8 @@ Chapter 1
 それでは、位置について……\nよーい、ドンです！=Được rồi, vào vị trí... Sẵn sàng, và... BẮT ĐẦU!
 ドドドドドドド！！！！=*BÙM BÙM BÙM*!!!
 参加人数も多いから、すごい地響きぃ……！\nこれだけでも、練習と全然違う～っ……=Có quá nhiều người tham gia, mặt đất rung lên dữ dội...! Chỉ riêng điều này đã hoàn toàn khác với luyện tập~...
-でも、ナーナにはコーチと考えた作戦があるもんねっ！\nえーいっ！=Nhưng! Nana có một kế hoạch cô ấy nghĩ ra cùng với Huấn luyện viên! A, a!
-うおっ、追い抜かれた……！？\nって、あの長い耳はもしかして落ちこぼれのナーナか？\n序盤から飛ばしていったな……=Ối, mình bị vượt rồi...!? Khoan, đôi tai dài đó... phải là cô học sinh lỡ hẹn, Nana phải không?! Cô ấy đã vượt lên đầu chúng ta từ đầu...
+でも、ナーナにはコーチと考えた作戦があるもんねっ！\nえーいっ！=Nhưng! Naana có một kế hoạch cô ấy nghĩ ra cùng với Huấn luyện viên! A, a!
+うおっ、追い抜かれた……！？\nって、あの長い耳はもしかして落ちこぼれのナーナか？\n序盤から飛ばしていったな……=Ối, mình bị vượt rồi...!? Khoan, đôi tai dài đó... phải là cô học sinh lỡ hẹn, Naana phải không?! Cô ấy đã vượt lên đầu chúng ta từ đầu...
 そーいやランニング大会に向けて随分と走り込んでたらしーな。\nへへっ、俺たちも負けてられねーんじゃねーのー？=Nghe nói cô ấy đã luyện tập chăm chỉ cho cuộc đua này. Hehe, chúng ta cũng không thể thua được.
 よし、それなら俺たちもペースを上げるぞ！\n付いて来い！=Được rồi, vậy tăng tốc độ nào! Theo tôi!
 ふっ、ふっ、ふっ……=Hế, hế, hế...
@@ -77,19 +77,19 @@ Chapter 1
 うぅ～っ、苦しい～……\nでもガマンガマン……\nこの坂道を登っていけば、ゴールまであとちょっとなんだから……=Ugh, đau quá... Nhưng mình phải chịu đựng... Nếu tiếp tục leo ngọn đồi này, mình sẽ gần đích hơn một chút...
 もう無理ぃ～……\n体力使い果たした～……=Mình không chịu nổi nữa... Mình đã cạn kiệt sức bền...
 わわっ、倒れちゃってる人もいる……！？\nここがマラソン大会の難所って、ホントだったんだぁ。=Awawa, có vài người đã gục ở đây...!? Quả nhiên đây mới là thử thách thực sự của marathon.
-……ナーナもあんなふうに倒れちゃったら、\nこんなに苦しいことしなくていいのかな……\nもう前の人たちはゴールしてるし、ちょっと休憩するぐらいなら……=...Nếu Nana gục như vậy, có lẽ cô ấy sẽ không phải chịu đựng nhiều như vậy... Những người phía trước mình chắc đã đến đích rồi, nên mình có thể nghỉ ngơi chút...
+……ナーナもあんなふうに倒れちゃったら、\nこんなに苦しいことしなくていいのかな……\nもう前の人たちはゴールしてるし、ちょっと休憩するぐらいなら……=...Nếu Naana gục như vậy, có lẽ cô ấy sẽ không phải chịu đựng nhiều như vậy... Những người phía trước mình chắc đã đến đích rồi, nên mình có thể nghỉ ngơi chút...
 ……っ、ダメダメっ！\n立ち止まってなんかいられないよ！\n「がんばって」って、コーチが送り出してくれたんだからっ！=...Uhpii! Không, không! Mình không thể đứng yên! Huấn luyện viên cũng vẫy tay chào và nói "Cố lên"!
-一緒に目標立てて、ずっとトレーニングに付き合ってくれて……\nナーナのために叱ったり褒めたりしてくれたんだもん！\nこんなところで諦められないよ～っ！=Chúng ta đã đặt mục tiêu cùng nhau, và cậu ấy đã luyện tập với mình suốt thời gian qua... Cậu ấy quở mắng và khen ngợi Nana tất cả vì lợi ích của cô ấy! MÌNH KHÔNG THỂ BỎ CUỘC Ở ĐÂYYYYY~!
-あれって……ナーナちゃん？\nおいおい、けっこー急な坂路のハズなんだけどな……\n速度が落ちるどころか、加速してね？=Đó là... Nana-chan phải không? Này, này, đây là một con dốc dốc đột ngột... Và thay vì chậm lại, cô ấy còn tăng tốc độ hơn nữa?!
-俺たちでさえキツい道を、あのナーナがな……\nリタイア間違いなしだと思ってたが──フッ。\n少し見ない間に、成長してたんだな。=Cô Nana đó... Tôi nghĩ cô ấy chắc chắn sẽ bỏ cuộc rồi, nhưng... Hế. Cô ấy đã trưởng thành rất nhiều kể từ lần cuối tôi thấy cô ấy.
-……うぅ～っ！\nがんばれ、がんばれナーナ！　がんばれわたし！\nあと少し……あとちょっとでゴールだから……！=...Uuu~! Cố lên! Tiếp tục đi, Nana! Cố lên, mình! Chỉ một chút nữa... chỉ một chút nữa thôi là mình sẽ đạt được mục tiêu......!
-ナーナさーん！\nゴールはあと少しですよー！=NANA-SAAAN! Cô sắp đến đích rồi!
-ナーナさん、待ってましたよ～！\n最後のひと踏ん張りです～！=Nana-saaan! Chúng tớ đã chờ cô! Đã đến lúc cố gắng lần cuối!
+一緒に目標立てて、ずっとトレーニングに付き合ってくれて……\nナーナのために叱ったり褒めたりしてくれたんだもん！\nこんなところで諦められないよ～っ！=Chúng ta đã đặt mục tiêu cùng nhau, và cậu ấy đã luyện tập với mình suốt thời gian qua... Cậu ấy quở mắng và khen ngợi Naana tất cả vì lợi ích của cô ấy! MÌNH KHÔNG THỂ BỎ CUỘC Ở ĐÂYYYYY~!
+あれって……ナーナちゃん？\nおいおい、けっこー急な坂路のハズなんだけどな……\n速度が落ちるどころか、加速してね？=Đó là... Naana-chan phải không? Này, này, đây là một con dốc dốc đột ngột... Và thay vì chậm lại, cô ấy còn tăng tốc độ hơn nữa?!
+俺たちでさえキツい道を、あのナーナがな……\nリタイア間違いなしだと思ってたが──フッ。\n少し見ない間に、成長してたんだな。=Cô Naana đó... Tôi nghĩ cô ấy chắc chắn sẽ bỏ cuộc rồi, nhưng... Hế. Cô ấy đã trưởng thành rất nhiều kể từ lần cuối tôi thấy cô ấy.
+……うぅ～っ！\nがんばれ、がんばれナーナ！　がんばれわたし！\nあと少し……あとちょっとでゴールだから……！=...Uuu~! Cố lên! Tiếp tục đi, Naana! Cố lên, mình! Chỉ một chút nữa... chỉ một chút nữa thôi là mình sẽ đạt được mục tiêu......!
+ナーナさーん！\nゴールはあと少しですよー！=NAANA-SAAAN! Cô sắp đến đích rồi!
+ナーナさん、待ってましたよ～！\n最後のひと踏ん張りです～！=Naana-saaan! Chúng tớ đã chờ cô! Đã đến lúc cố gắng lần cuối!
 みんな……っ！\nっ、うああああっ！！！！\nやっと……やっと……！=Mọi người...! UWAAAAAHHHHH!!!! Cuối cùng... Cuối cùng, mình...!
 ゴールだぁ～～～～っ！=ĐẾN ĐÍCH RỒIIIIIIIIIII!!!!!
-ナーナさん、完走おめでとうございます！=Chúc mừng Nana-san đã hoàn thành cuộc đua!
-えへへ～……\nナーナだって、やればできるんだね……っ♪=Ehehe~... Vậy mà Nana cũng làm được nếu cố gắng...♪
-お疲れさまでした、ナーナさん～\nこちらは走り抜いたあなたに贈る、敢闘賞です♪\nおめでとうございます～！=Cảm ơn vì đã cố gắng, Nana-san~ Đây là "Giải thưởng Tinh thần chiến đấu" cho việc chạy suốt đường♪ Chúc mừng~!
+ナーナさん、完走おめでとうございます！=Chúc mừng Naana-san đã hoàn thành cuộc đua!
+えへへ～……\nナーナだって、やればできるんだね……っ♪=Ehehe~... Vậy mà Naana cũng làm được nếu cố gắng...♪
+お疲れさまでした、ナーナさん～\nこちらは走り抜いたあなたに贈る、敢闘賞です♪\nおめでとうございます～！=Cảm ơn vì đã cố gắng, Naana-san~ Đây là "Giải thưởng Tinh thần chiến đấu" cho việc chạy suốt đường♪ Chúc mừng~!
 わぁ……すごい、きらきらしてる……っ！\nふふっ、えへへ～♪=Aaaah! Tuyệt vời... Nó lấp lánh quá...! Hehe... Ehehe~♪
 わたし、参加賞以外に賞をもらったのって初めて！\nがんばればこんなにできちゃうんだね！=Mình... đây là lần đầu tiên mình thắng giải ngoài giải tham gia! Mình không biết mình có thể đạt được kết quả như thế này nếu cố gắng!
 コーチちゃん、たくさんトレーニング付き合ってくれてありがとね！\nって、もうコーチじゃないかもだけど……\nでもでも、ぜーんぶ騎士ちゃんがコーチしてくれたおかげだよっ！=Huấn luyện viên-chan, cảm ơn vì tất cả những buổi luyện tập cậu đã cùng mình! Khoan, có lẽ cậu không còn là huấn luyện viên của mình nữa... nhưng, nhưng! Tất cả đều nhờ cậu huấn luyện mình, Kishi-chan!
@@ -99,7 +99,7 @@ Chapter 1
 マラソンは一旦中止だ！\n戦える連中は俺に付いてこい！=Cuộc chạy marathon tạm thời bị hủy! Ai biết đánh đấm thì theo tôi!
 うおおおおお！！！！\nジャイアント・キリングだーッ！！！！=ÔÒÔÒÔÒÔÒÔÒ!!!!! ĐẾN LÚC GIẾT KHỔNG LỒ RỒIIIIIIIIII!!!!
 え、ええええええっ！？\nまものっ！？　聞いてないよぉ～っ！？=Hả? HẢẢẢẢẢẢẢẢ?! MỘT QUÁI VẬT?! TỚ ĐÂU CÓ ĐĂNG KÝ CHUYỆN NÀYYYYYYYYY!!!
-無事にランニング大会を走り抜いたナーナ。\nしかし休む間もなく、ゴール地点に現れたのは超巨大魔物の姿であった。=Nana đã hoàn thành cuộc chạy marathon. Tuy nhiên, trước khi cô ấy kịp nghỉ ngơi, một quái vật khổng lồ đã xuất hiện ở vạch đích.
+無事にランニング大会を走り抜いたナーナ。\nしかし休む間もなく、ゴール地点に現れたのは超巨大魔物の姿であった。=Naana đã hoàn thành cuộc chạy marathon. Tuy nhiên, trước khi cô ấy kịp nghỉ ngơi, một quái vật khổng lồ đã xuất hiện ở vạch đích.
 
 Player Prompts
 だ、大丈夫！？=C-Cậu ổn chứ?!
@@ -118,8 +118,8 @@ Player Prompts
 今日はここまでにしておこうか？=Hôm nay thì tạm dừng ở đây được chưa?
 ……分かった。あと少し頑張ろう！=...Được. Cố lên!
 練習の成果を出し切ればきっと大丈夫！=Kết quả tập luyện của cậu sẽ thể hiện ra, mọi thứ sẽ ổn thôi!
-頑張れ、ナーナちゃん！=TIẾP TỤC LÀM, NANAAAA!!!
-よく頑張ったね、ナーナちゃん！=Làm tốt lắm, Nana-chan!
+頑張れ、ナーナちゃん！=TIẾP TỤC LÀM, NAANAAAA!!!
+よく頑張ったね、ナーナちゃん！=Làm tốt lắm, Naana-chan!
 ナーナちゃんが頑張った成果だよ！=Đó là kết quả của tất cả nỗ lực của cậu!
 目指せ、鬼岩城塞ランニング大会入賞！=Hướng tới Lễ hội Chạy bộ Citadel!
 フォームチェックから丁寧に！=Bắt đầu bằng cách kiểm tra kỹ tư thế!
@@ -135,7 +135,7 @@ New Titlecards
 脱落する参加者=Người tham gia bỏ cuộc
 
 Chapter 2
-トレーニングを重ね、ランニング大会を完走できたナーナ。\nしかし、ゴール地点に超巨大魔物が現れたことで、\n参加者たちは大わらわになってしまう。=Sau nhiều lần tập luyện, Nana cuối cùng đã cải thiện và hoàn thành marathon. Tuy nhiên, một quái vật khổng lồ xuất hiện ở vạch đích, khiến các người tham gia hoảng loạn.
+トレーニングを重ね、ランニング大会を完走できたナーナ。\nしかし、ゴール地点に超巨大魔物が現れたことで、\n参加者たちは大わらわになってしまう。=Sau nhiều lần tập luyện, Naana cuối cùng đã cải thiện và hoàn thành marathon. Tuy nhiên, một quái vật khổng lồ xuất hiện ở vạch đích, khiến các người tham gia hoảng loạn.
 あわわわわ……\nあんなにおっきいのなんてムリだよぅ！　敵いっこないよぅ！=Awa wa wa... Làm sao ai đánh nổi thứ to như vậy! Đó là không thể thắng!
 ハッ、デカいのは図体だけだろ！\n一匹だけなら囲んで叩きゃ楽に狩れるぜ！\nほら、おいでなすったみたいだ！　歓迎してやるよ！=Hừ! To không có nghĩa là khó giết đâu! Nếu nó đơn độc, chúng ta chỉ cần vây lại là dễ thịt! ...Nhìn kìa, nó tới rồi! Chào đón nó thật nồng nhiệt nào!
 ……は、はァッ？\n超巨大魔物の、群れェッ！？=Gì cơ... HUUUHHH? Một đàn quái vật siêu khổng lồ?!
@@ -144,20 +144,20 @@ Chapter 2
 騎士ちゃーん、早く逃げようよー！\n逃げないとぺしゃんこだよー！=Knight-chan ơiiiiii, nhanh lên! Đi khỏi đây thôi! Nếu không, chúng ta sẽ bị đè bẹp!
 早く早く！　走って走ってー！=Nhanh, nhanh! Chạy, chạyyyyyyyy!
 ぴぃ、ふぅ……つ、疲れたぁ～……\nマラソン大会のあとに脱兎だっしゅなんて、ムリすぎるよぉ……=Piiii, phew... T-Tớ mệt quá... Chạy trốn sau khi vừa chạy marathon là quá sức...
-ナーナさん、{playername}さん！\nよかった、あなたたちもちゃんと生きて逃げ切れたんですね。=Nana-san, {playername}-san! May quá. Tớ vui vì thấy mọi người đều còn sống.
+ナーナさん、{playername}さん！\nよかった、あなたたちもちゃんと生きて逃げ切れたんですね。=Naana-san, {playername}-san! May quá. Tớ vui vì thấy mọi người đều còn sống.
 怪我もないようで、よかったです～\nでも、鬼岩城塞だからって安心できませんね～\nあの大きな魔物の群れは見るからに強力そうですし……=Tớ mừng là dường như không ai bị thương~ Nhưng chỉ vì chúng ta ở trong Citadel bây giờ không có nghĩa là được yên tâm~ Đàn quái vật lớn đó trông rất mạnh...
 えっ？\nで、でも、みんながいるなら倒せるんじゃ……=Hả? N-Nhưng... nếu mọi người đều ở đây, chúng ta chắc có thể đánh bại chúng...
 ……そう信じたいですね～\n媛さまとアネモネさんが公務で鬼岩城塞にいない今、\n「もし私たちで倒せなかったら」なんて、想像もしたくありませんよ～=...Tớ cũng muốn tin như vậy~ Nhưng giờ Công chúa và Anemone-san đang đi công vụ từ đây, tớ thậm chí không muốn tưởng tượng xem sẽ xảy ra chuyện gì nếu chúng ta không làm được~
 うぅ……この私にかつての力があれば一捻りだったのですが……=Ực... Nếu tớ còn quyền năng ngày xưa, tớ đã tự xử lý chuyện này rồi...
 すみません、ちょっと怖がらせてしまいましたね～\nそれぐらいの危機感を持って挑まないと、という話です～\n媛さま不在の間に任されたここを、失うわけにはまいりませんから～=Xin lỗi, có lẽ tớ đã làm cậu hơi sợ một chút~ Nhưng cảm giác nguy hiểm đó chính là cách chúng ta nên đối mặt với thử thách này~ Chúng ta không thể mất nơi này mà Công chúa đã giao phó cho tớ khi bà ấy vắng mặt~
 無策で戦って勝てる相手でもないので、\nまずは作戦会議から始めませんと～=Thắng lợi mà không có kế hoạch trông có vẻ không thực tế, vậy chúng ta phải bắt đầu bằng một cuộc họp chiến lược~
-騎士殿さんがいてくれると、大変助かります～\nでも、ナーナさんはよろしいんですか～？\nすごい勢いで走っていっちゃいましたけど～……=Chỉ có cậu ở đây thôi chắc chắn đã giúp đỡ rất nhiều rồi, Kishi-san kính~ Nhưng Nana-san sẽ ổn chứ~? Cô ấy vừa chạy đi như điên lắm~...
+騎士殿さんがいてくれると、大変助かります～\nでも、ナーナさんはよろしいんですか～？\nすごい勢いで走っていっちゃいましたけど～……=Chỉ có cậu ở đây thôi chắc chắn đã giúp đỡ rất nhiều rồi, Kishi-san kính~ Nhưng Naana-san sẽ ổn chứ~? Cô ấy vừa chạy đi như điên lắm~...
 んしょっ、んしょっ……\n食べ物はこれぐらいでいいかな？\nあんまり多すぎても、逃げるのが難しくなるし……=Ừm, ừm... Liệu thức ăn có đủ không? Nếu nhiều quá sẽ khó trốn thoát mất...
 あ、騎士ちゃん……=Ồ, Kishi-chan...
 ……ね、騎士ちゃんも……逃げよ？\nあんなのと戦ったらぺしゃんこになって死んじゃう……\n死んじゃうよぉ……=...Này, Kishi-chan... chạy trốn cùng em, được chứ? Nếu cậu đánh với một trong những thứ đó, cậu sẽ bị dẹp phẳng... cậu sẽ thật sự chết mất...
-……っ……や、……やだ……\nナーナ、痛いのも苦しいのもいやだもん。\nナーナ一人いてもいなくても、変わらないもんっ……！=...K-Không... Không thể nào... Nana không thích đau đớn hay bị khổ. Nana... dù cô ấy có ở đó hay không cũng không quan trọng...!
+……っ……や、……やだ……\nナーナ、痛いのも苦しいのもいやだもん。\nナーナ一人いてもいなくても、変わらないもんっ……！=...K-Không... Không thể nào... Naana không thích đau đớn hay bị khổ. Naana... dù cô ấy có ở đó hay không cũng không quan trọng...!
 うぅ、いたたたた……\nごめんね、前見てなくてぇ……\n……って、ほーちゃんっ？=Ugh, ái chà... Xin lỗi, em không nhìn phía trước... ...Khoan, Ho-chan?
-ぴよぉ～……だ、大丈夫ですっ。\nナーナさん、ちょうどよかったです。\nちゃんとお話ししておこうと思っていたので。=Piyooo... E-Em ổn mà. Nana-san, cô đến đúng lúc quá. Em đang định nói chuyện với cô cho rõ ràng.
+ぴよぉ～……だ、大丈夫ですっ。\nナーナさん、ちょうどよかったです。\nちゃんとお話ししておこうと思っていたので。=Piyooo... E-Em ổn mà. Naana-san, cô đến đúng lúc quá. Em đang định nói chuyện với cô cho rõ ràng.
 さっき、作戦会議が終わりました。\n簡単に要約すると、群れのボスを叩いて撃退する方針になったんです。=Cuộc họp chiến lược vừa kết thúc. Tóm lại ngắn gọn, chúng ta quyết định tấn công boss của bầy để có thể đánh tan tất cả chúng.
 でも、普通の攻撃じゃ全然効いてないようなので……\n魔物の口に爆弾を放り込んで起爆する作戦になりました。\nなので……=Tuy nhiên, các đòn tấn công thông thường dường như không có tác dụng gì cả... Vì vậy kế hoạch là ném một quả bom vào miệng con quái vật alpha và kích nổ. Điều đó có nghĩa là...
 私、行ってきます。=Em... sẽ đi đây.
@@ -181,9 +181,9 @@ Chapter 2
 救助班、回収お願いします～！\n気を付けてください、目は潰れてるはずですけど\n爆弾を飲み込ませるまでには至りませんでしたから～！=Đội cứu hộ, hãy đưa cô ấy về ngay! Hãy cẩn thận. Mắt của nó chắc đã bị dập, nhưng điều đó không đủ để nó nuốt quả bom!
 爆弾のある倉庫！\nほーちゃんはわたしたちを守るために戦ってくれた！\nなら、次はわたしがやる……！=Đến kho chứa bom! Ho-chan... cô ấy đã chiến đấu để bảo vệ chúng ta! Vậy thì, em sẽ là người tiếp nối ngọn đuốc của cô ấy...!
 ほーちゃんみたいに、大切な人にもう傷付いてほしくない！=Giống như Ho-chan... em không muốn bất kỳ ai khác bị thương!
-……いいんですか、ナーナさん？\n見ての通り、とても危険な役割です～\nホウオウさんは不死鳥ですが、ナーナさんはそうじゃないですから～=...Cậu chắc chứ, Nana-san? Như cậu thấy đấy, đó là một vai trò rất nguy hiểm~ Ho-ou-san là một phoenix, nhưng cậu thì chẳng phải thứ gì giống như vậy~
+……いいんですか、ナーナさん？\n見ての通り、とても危険な役割です～\nホウオウさんは不死鳥ですが、ナーナさんはそうじゃないですから～=...Cậu chắc chứ, Naana-san? Như cậu thấy đấy, đó là một vai trò rất nguy hiểm~ Ho-ou-san là một phoenix, nhưng cậu thì chẳng phải thứ gì giống như vậy~
 わかってるよ。\nでも、みんなが傷付くのを何もしないで見てるのはツラい……\nツラすぎるよぉっ……！！=Em biết. Nhưng... thật đau lòng khi nhìn mọi người xung quanh bị thương mà không thể làm gì... Thật quá đau...!!
-……分かりました、ナーナさんに爆弾をお任せしましょう～\nあなたの危機察知能力と脚力は、\nきっとホウオウさんの翼にも劣らないでしょうから～=...Hiểu rồi. Em giao nhiệm vụ bom cho cậu, Nana-san. Khả năng cảm nhận nguy hiểm và sức mạnh đôi chân của cậu chắc chắn sánh ngang đôi cánh của Ho-ou-san~
+……分かりました、ナーナさんに爆弾をお任せしましょう～\nあなたの危機察知能力と脚力は、\nきっとホウオウさんの翼にも劣らないでしょうから～=...Hiểu rồi. Em giao nhiệm vụ bom cho cậu, Naana-san. Khả năng cảm nhận nguy hiểm và sức mạnh đôi chân của cậu chắc chắn sánh ngang đôi cánh của Ho-ou-san~
 ありがと。\n……騎士ちゃん。わたし、行ってくるねっ！=Cảm ơn. ...Kishi-chan, em đi đây!
 すごい威圧感……\nまだ距離はあるはずなのに、大きいってだけでこんなに怖く感じる……\nあれが攻撃してきたらなんて、想像もしたくないよぉ……=Nó thật sự đáng sợ... Vẫn còn một khoảng cách giữa chúng ta, nhưng chỉ nhìn thấy nó lớn đến thế nào thôi đã thấy sợ rồi... Nếu thứ đó tấn công em... em thậm chí không muốn tưởng tượng chuyện gì sẽ xảy ra...
 爆弾の準備、おっけー。足も、だいじょーぶ。\n…………よし、行こう！=Quả bom... đã sẵn sàng. Đôi chân em cũng ổn. ...Được rồi, bắt đầu thôi!
@@ -192,19 +192,19 @@ Chapter 2
 よけるだけでせーいっぱい！\n進みたい方向に攻撃してくるせいで全然前に進めないよぉ～！\n爆弾のニオイ、警戒されてるっ……！？=Chỉ tránh né chúng thôi cũng đã thử thách rồi! Chúng liên tục tấn công theo hướng em muốn đi, nên em không thể tiến lên chút nào! Chúng có thể đang cảnh giác do mùi thuốc súng...!?
 今だ！　一斉に放てー！！=NGAY BÂY GIỜ! BẮN TẤT CẢ CÙNG LÚC!!
 魔物が怯んでる……！\nこの矢の雨って、もしかして……！=Các con quái vật đang run rẩy...! Cơn mưa tên này... Liệu có phải...?!
-落ちこぼれナーナにばかり仕事をさせるな！\n俺に続け！　突撃ィーッ！！=Đừng để kẻ thua cuộc Nana đó chiếm hết công lao! Theo em! TIẾN LÊNNNNNN!!!
+落ちこぼれナーナにばかり仕事をさせるな！\n俺に続け！　突撃ィーッ！！=Đừng để kẻ thua cuộc Naana đó chiếm hết công lao! Theo em! TIẾN LÊNNNNNN!!!
 みんなの援護だぁ……！\nよぉし、今のうちに全速力でっ──やああぁぁっ！！=Mọi người đang hỗ trợ em...! Được rồi, đây là cơ hội của em! YAAAAAAHHHHHHH
 怖い！　怖い！　怖い！\n怖いけど、でも！　みんなが助けてくれてる！\nそれならきっと──わたしでも、大切な人たちを守るために、戦える！=Sợ! Em sợ! Tất cả đều rất sợ! Dä VẬY! Mọi người đang giúp em! Nếu vậy, ngay cả một người như em cũng có thể dốc hết sức để CHIẾN ĐẤU!!!
-よし、ナーナが群れ長の体をよじ登りはじめた！\n他の魔物どもに邪魔をさせるな！=Được rồi, Nana đã bắt đầu leo lên người boss bầy! Đừng để các con quái vật khác cản đường cô ấy!
+よし、ナーナが群れ長の体をよじ登りはじめた！\n他の魔物どもに邪魔をさせるな！=Được rồi, Naana đã bắt đầu leo lên người boss bầy! Đừng để các con quái vật khác cản đường cô ấy!
 うおおおおおっっ！！！！=UUUUOOOOHHHHHHHHHH!!!!
 うんしょっ、うんしょっ……\nうぅ、もうしがみついてる手の感覚がないよぉ……\n登攀訓練、もっとちゃんとやっておくんだったぁ……=Nhấc lên, xốc lên... Nhấc lên, xốc lên... Ugh, em không còn cảm giác gì ở đôi tay nắm giữ nữa rồi... Em nên tập luyện leo trèo nhiều hơn mới phải...
-高いし怖いし疲れたけど、魔物の頭はもうすぐそこ……っ！\nあともうちょっとだけがんばれ、ナーナ……！\n振り払いにだけ気を付ければ大丈夫……=Cao, đáng sợ và mệt... nhưng em gần như đã chạm đến đầu con quái vật...! Cố gắng thêm chút nữa, Nana...! Chỉ cần cẩn thận không bị lắc rời, mọi thứ sẽ ổn...
+高いし怖いし疲れたけど、魔物の頭はもうすぐそこ……っ！\nあともうちょっとだけがんばれ、ナーナ……！\n振り払いにだけ気を付ければ大丈夫……=Cao, đáng sợ và mệt... nhưng em gần như đã chạm đến đầu con quái vật...! Cố gắng thêm chút nữa, Naana...! Chỉ cần cẩn thận không bị lắc rời, mọi thứ sẽ ổn...
 ぴいいぃぃぃぃっ！？\nやだやだ、ここまで来たんだもん！\nぜったいぜったい、負けられないもん！=PIIIIIIIIIIII?! Không, không, em đã đi xa đến thế này! Tuyệt đối... em TUYỆT ĐỐI không thể thua ở đây!!!
 あ、ダメだ。\nもう、手に、力入んない……\n──っ、あ、足で、しがみつくしかっ……=À, không được rồi. Tay không thể dùng thêm sức được nữa... -- À... chân... nếu có thể dùng chân giữ được...
 バキっ！=*rắc*!
 あっ！？\n掴まったウロコが、割れちゃうっ──！！=À!? Tấm vảy tôi đang cầm sắp vỡ--...!!
 ──きゃああああ～～っ！！=KYAAAAAAAAAAAAAHHHhhhh...!!!
-……やっぱりダメだったかぁ。\nそうだよね。ナーナ、よわっちぃもん。\nよわっちぃやつが誰かを守れるわけ……=...Tôi biết là không được rồi. Cũng phải thôi. Nana... là một kẻ yếu đuối. Làm sao một kẻ yếu đuối có thể bảo vệ ai được...
+……やっぱりダメだったかぁ。\nそうだよね。ナーナ、よわっちぃもん。\nよわっちぃやつが誰かを守れるわけ……=...Tôi biết là không được rồi. Cũng phải thôi. Naana... là một kẻ yếu đuối. Làm sao một kẻ yếu đuối có thể bảo vệ ai được...
 えっ……？\nこれって、騎士ちゃん……？=Hả...? Đây là... Kishi-chan...?
 そっか、騎士ちゃん──\nまだわたしのこと、応援してくれてるんだ。\nだったら……わたしだって諦められないよ！=Ra vậy, Kishi-chan... Vậy cậu vẫn... ủng hộ mình, hả? Vậy thì... MÌNH CŨNG KHÔNG THỂ BỎ CUỘC!!
 これがわたしの最後のあがき……\n届、けぇぇーーーーっっ！！！！=Đây là nỗ lực cuối cùng của mình... CHẠM ĐẾN NÓIIIIIIIIIII!!!!
@@ -212,39 +212,39 @@ Chapter 2
 わぁ……えへへ……\nなんか、今の騎士ちゃん……王子さまみたいだねぇ……=Ồ... Ehehe... Sao đó, cậu trông giống hoàng tử quá...
 ……すぅ……ぴぃ～……=...Zzz... Zzz...
 超巨大魔物の群れ長を倒したことにより群れは解散した。\nその夜、この勝利を祝って\n鬼岩城塞の広場で宴会が催されることとなった。=Khi thủ lĩnh quái vật khổng lồ bị đánh bại, đàn quái vật tan rã. Đêm đó, một bữa tiệc được tổ chức ở quảng trường Pháo đài Chân Quỷ để ăn mừng chiến thắng.
-遠くからだけど、ナーナちゃんの勇姿は見てたよ！\n前々から回避の上手い子だとは思ってたんだよね～！=Em đứng xa nhìn, nhưng vẫn thấy bóng dũng cảm của cậu, Nana-chan! Em luôn nghĩ cậu giỏi né tránh mà~!
+遠くからだけど、ナーナちゃんの勇姿は見てたよ！\n前々から回避の上手い子だとは思ってたんだよね～！=Em đứng xa nhìn, nhưng vẫn thấy bóng dũng cảm của cậu, Naana-chan! Em luôn nghĩ cậu giỏi né tránh mà~!
 もう落ちこぼれとは呼べないな。\nほれ、今回一番の功労者なんだ、食え食え！=Chắc là từ giờ không thể gọi cậu là kẻ thua cuộc hay thất bại nữa rồi. Đi nào! Lần này cậu là MVP, ăn thôi!
 えへへ～、みんなに褒めてもらえるなんて夢みた～い♪=Ehehe~ Mọi người khen em như vậy... cảm giác như đang mơ~♪
-いいえ、夢なんかじゃありませんよ。\nナーナさんの頑張りあってこそ……=Không, đây không phải mơ. Tất cả là nhờ sự cố gắng của cậu, Nana-san...
+いいえ、夢なんかじゃありませんよ。\nナーナさんの頑張りあってこそ……=Không, đây không phải mơ. Tất cả là nhờ sự cố gắng của cậu, Naana-san...
 そしてこの聖鳥、ホウオウの加護あってこその成果です！\n今回は特別に褒めて遣わしましょー！=Và tất nhiên, cũng nhờ phước lành của ta, phượng hoàng thánh, Ho-ou! Vì vậy hôm nay, ta sẽ ban cho cậu lời khen đặc biệt!
 ほーちゃん……！\n～～～～っ、生きててよかったぁー！！=Ho-chan...! Hu hu...! Em rất mừng vì cậu còn sống!
 不死鳥だと言ったでむぎゅうっ……\nもう……いきなり抱き付くなんて不敬ですよ。\n……でも、今日だけは特別に許してあげますっ♪=Ta đã bảo là ta là phượng hoàng--... UUGGHHH, ôm chặt quá... Bất kính thật. ...Nhưng, chỉ hôm nay thôi, ta sẽ ngoại lệ và tha thứ cho cậu♪
 えへへ、ありがとう～♪\nぎゅぎゅぎゅ～っ！=Ehehe, cảm ơn~♪ *ôm chặt, ÔM CHẶT*~!
-むぎゅぎゅぎゅっ……\n……あ、あの、ナーナしゃん……そろそろ……息が苦しくて……=Ô-Ô-Ô-Ôm... Ừ-ừm, Nana-shan... Đã đến lúc nên buông ra chưa... Em không thở được....
+むぎゅぎゅぎゅっ……\n……あ、あの、ナーナしゃん……そろそろ……息が苦しくて……=Ô-Ô-Ô-Ôm... Ừ-ừm, Naana-shan... Đã đến lúc nên buông ra chưa... Em không thở được....
 わぁっ、ご、ごめんね！？\nほーちゃんちっちゃくなってるから、つい……えへへ。=UWAH! Em-em xin lỗi! Ho-chan, cậu nhỏ xíu, em không thể kiềm chế được... Ehehe.
-騎士ちゃん！\n助けてくれて……応援してくれて、ありがとうね！\nおかげでナーナ、すっごくがんばれたよ！=Kishi-chan! Cảm ơn vì đã cứu em... và cổ vũ em! Nhờ cậu, Nana đã có thể cố gắng hết sức!
+騎士ちゃん！\n助けてくれて……応援してくれて、ありがとうね！\nおかげでナーナ、すっごくがんばれたよ！=Kishi-chan! Cảm ơn vì đã cứu em... và cổ vũ em! Nhờ cậu, Naana đã có thể cố gắng hết sức!
 騎士ちゃんからのごほーびっ？　ええーっ、何がいいかなぁ？\n甘い物とか、楽しいところに連れてってもらうとか、う～ん……あ。\n……えーっとね、それじゃあ──=Phần thưởng từ cậu, Kishi-chan? Eheheheee? Hừm, nên thưởng gì đây? Thứ ngọt ngào, hay là được dẫn đến một chỗ vui vẻ, hừm... À. ...Ưm, vậy thì──
 ……デートがいーな♪=...Một cuộc hẹn hò với cậu sẽ rất tuyệt♪
-ご褒美はデートがいいと言うナーナの顔は、\nかがり火の炎に照らされてか、少しだけ赤く見えた。=Nana nói cô ấy muốn một cuộc hẹn làm phần thưởng, và khuôn mặt cô ấy trông hơi ửng đỏ, có lẽ vì được ánh lửa đống lửa trại chiếu rọi.
+ご褒美はデートがいいと言うナーナの顔は、\nかがり火の炎に照らされてか、少しだけ赤く見えた。=Naana nói cô ấy muốn một cuộc hẹn làm phần thưởng, và khuôn mặt cô ấy trông hơi ửng đỏ, có lẽ vì được ánh lửa đống lửa trại chiếu rọi.
 
 Player Prompts
-僕たちも逃げないと、ナーナちゃん！=Nana, chúng ta cũng phải chạy thôi!
+僕たちも逃げないと、ナーナちゃん！=Naana, chúng ta cũng phải chạy thôi!
 逃げる判断が早いっ！？=Cô ấy chạy đi nhanh quá phải không?!
 でも、なんとかここまで逃げられたね！=Dù sao, chúng ta cũng trốn được khá xa!
 その会議、僕も参加したいです。=Để em cũng tham gia cuộc họp đó
 こんなところにいたんだ。=Vậy là cậu đang ở đây
 ……知らない間にいなくなってる！？=...Cô ấy biến mất trong chớp mắt?!
 大丈夫だから、一緒に戦おう！=Đừng lo, chúng ta có thể chiến đấu cùng nhau!
-ナーナちゃん、どうしたい？=Nana-chan, cậu muốn làm gì?
+ナーナちゃん、どうしたい？=Naana-chan, cậu muốn làm gì?
 爆発した！？=Nó nổ rồi?!
-待ってナーナちゃん、どこ行くの！？=Khoan đã, Nana, cậu đi đâu?!
-ナーナちゃん……=Nana...
-ナーナを強化する！=*Tăng cường Nana*!
-走ってナーナをキャッチする！=*Tôi chạy và bắt lấy Nana*
-ナーナちゃん、大丈夫？=Nana, cậu ổn chứ?
+待ってナーナちゃん、どこ行くの！？=Khoan đã, Naana, cậu đi đâu?!
+ナーナちゃん……=Naana...
+ナーナを強化する！=*Tăng cường Naana*!
+走ってナーナをキャッチする！=*Tôi chạy và bắt lấy Naana*
+ナーナちゃん、大丈夫？=Naana, cậu ổn chứ?
 ぎ、ぎりぎり間に合った……！=Em-em vừa kịp...!
 ……お疲れさま。ゆっくり休んで。=...Làm tốt lắm. Nghỉ ngơi đi.
-ナーナちゃん、楽しめてる？=Nana, vui không?
+ナーナちゃん、楽しめてる？=Naana, vui không?
 頑張ったご褒美、何でもしてあげるよ！=Cậu đã cố gắng nhiều, nên hỏi em bất cứ điều gì!
 
 New Titlecards
@@ -260,25 +260,25 @@ New Titlecards
 Chapter 3
 クルルちゃ～ん！\n会いたかったよぉ～～～～っっ！=KURURU-CHAAAAAAAAÀN! Mình nhớ cậu nhiều lắm!!
 ナっちゃ～～んっ！\nクルルもですよぉ～～～～っっ！！=NACCHAAAAAAAAÀN! Kururu cũng nhớ cậu nhiều lắm!!
-ご褒美としてグランドリームパークに連れてきてもらったナーナは、\nクルルと二度目の熱い再会を果たす。\nそして、時はグランドリームパークに来る前まで遡る──=Như một phần thưởng, Nana được đưa đến Grand Dream Park, nơi cô ấy có một cuộc tái ngộ đầy nhiệt huyết lần thứ hai với Kururu. Và giờ, thời gian quay ngược lại trước khi cô ấy đến...
+ご褒美としてグランドリームパークに連れてきてもらったナーナは、\nクルルと二度目の熱い再会を果たす。\nそして、時はグランドリームパークに来る前まで遡る──=Như một phần thưởng, Naana được đưa đến Grand Dream Park, nơi cô ấy có một cuộc tái ngộ đầy nhiệt huyết lần thứ hai với Kururu. Và giờ, thời gian quay ngược lại trước khi cô ấy đến...
 あー、楽しかった♪\n宴会でみんなにいっぱい褒めてもらえちゃった♪=À, vui quá♪ Ở bữa tiệc, mọi người khen mình nhiều lắm♪
 それに、騎士ちゃんからのごほーびも♪\nデート？　ていうの、前からしてみたかったんだよね～♪\nよくわかんないけど、楽しーみたいだし♪=Hơn nữa, còn có phần thưởng từ Kishi-chan♪ Là một buổi hẹn hò, đúng không? Mình luôn muốn thử một lần~♪ Nghe có vẻ vui mà♪
 あれ？\nでもそーいえば、デートって何すればいいんだろ？\nおでかけとかするらしーけど……=Hả? Nhưng mà nghĩ kỹ... buổi hẹn hò thì phải làm gì nhỉ? Nghe như là mình phải đi chơi với nhau ấy...
-初めてのデートなんだし、ナーナも騎士ちゃんも楽しくなりたいなぁ。\nなんかこう……思い出に残りそうなトクベツ感あるやつ！=Vì đây là buổi hẹn hò đầu tiên, Nana và Kishi-chan đều phải vui vẻ. Một điều... một điều đặc biệt sẽ khó quên!
-……でも、ジオ・ゲヘナのデートってキホン狩りだし。\nナーナ狩りなんて難しくてムリだよぉ～=Nhưng... ý tưởng về buổi hẹn hò ở Gio Gehenna dường như là đi săn cùng nhau. Nana không giỏi săn nên khó nhỉ~
+初めてのデートなんだし、ナーナも騎士ちゃんも楽しくなりたいなぁ。\nなんかこう……思い出に残りそうなトクベツ感あるやつ！=Vì đây là buổi hẹn hò đầu tiên, Naana và Kishi-chan đều phải vui vẻ. Một điều... một điều đặc biệt sẽ khó quên!
+……でも、ジオ・ゲヘナのデートってキホン狩りだし。\nナーナ狩りなんて難しくてムリだよぉ～=Nhưng... ý tưởng về buổi hẹn hò ở Gio Gehenna dường như là đi săn cùng nhau. Naana không giỏi săn nên khó nhỉ~
 っていうか、男の子ってそもそも何がうれしいのかなぁ？\nうぅ～ん、頭がこんがらがってきたぁ～……=Thực ra, ngay từ đầu, điều gì có thể làm một người đàn ông như cậu ấy vui? Hừm, đầu óc mình rối tung rối rồi...
 こういう時は、誰かに相談する時！\nええっと～、カノンちゃんは……ちょっとチガウかも。ほーちゃんも。\nモネちゃんとネラちゃんは今はいないし～……=Lúc như vậy, nói chuyện với ai đó sẽ giải quyết được! Ơ... Kanon-chan... có lẽ không được. Cũng vậy với Ho-chan. Mone-chan và Nella-chan không có ở đây lúc này...
-あら～？\nナーナさん、何か考え事ですか～？=Ồ? Có chuyện gì trong đầu vậy, Nana-san?
+あら～？\nナーナさん、何か考え事ですか～？=Ồ? Có chuyện gì trong đầu vậy, Naana-san?
 あっ、ミーアちゃん♪　ナイスタイミング♪\nあのね、騎士ちゃんとデートするんだけど、\nどこがいいかな～って考えてたの！=À, Mia-chan♪ Đúng lúc quá♪ Cậu thấy đó... mình sắp đi hẹn hò với Kishi-chan, nên đang băn khoăn nên đi đâu với cậu ấy!
 あらあらまあまあ～、騎士殿さんと～……\nそれは悩んでしまうでしょうね～\nジオ・ゲヘナにはあまり見かけないタイプの殿方ですから～=Ồ, trời ơi~ Với Lord Kishi-san~... Không trách cậu lo lắng~ Vì cậu ấy không phải kiểu quý ông như ở Gio Gehenna mà~
 騎士ちゃんって何が好きなのかなぁ。\nミーアちゃんは男の子が好きなものって知ってる？=Mình tò mò Kishi-chan thích điều gì. Cậu biết con trai thích gì không, Mia-chan?
 ええ、存じてますよ～♪\n騎士殿さんも殿方であるならば……少々お耳を拝借～♪=Vâng, tất nhiên rồi~♪ Nếu Lord Kishi-san là một quý ông như mọi người khác... thì hãy lắng nghe tôi~♪
 へ？　なになに、ないしょ話っ？=Hả? Cái gì, cái gì, là bí mật gì à?!
 ごにょごにょごにょごにょごにょ～=*thì thầm, thì thầm, thì thầm*
-えっ？　ええ～～っっ！？\nそ、そんなの恥ずかしいよぅ！\nナーナ、騎士ちゃんにはしたない子って思われたくないー！=Hả? ƠHHHHHHHH?! Đ-Điều đó quá xấu hổ! Nana không muốn Kishi-chan nghĩ mình là cô gái vô sỉ!
-ふふふ～、ちょっと刺激が強過ぎたでしょうか～？\nナーナさんはピュアですね～=Heheheh~ Có lẽ nghe hơi kích thích một chút? Cô đúng là ngây thơ quá, Nana-san~
+えっ？　ええ～～っっ！？\nそ、そんなの恥ずかしいよぅ！\nナーナ、騎士ちゃんにはしたない子って思われたくないー！=Hả? ƠHHHHHHHH?! Đ-Điều đó quá xấu hổ! Naana không muốn Kishi-chan nghĩ mình là cô gái vô sỉ!
+ふふふ～、ちょっと刺激が強過ぎたでしょうか～？\nナーナさんはピュアですね～=Heheheh~ Có lẽ nghe hơi kích thích một chút? Cô đúng là ngây thơ quá, Naana-san~
 もーっ、ミーアちゃん真面目に教えてよーっ！=Xời ơi, Mia-chan, nghiêm túc đi!
-ふふふ～、すみません、ついつい～\nナーナさんがかわいらしかったものですから～=Hehehe~ Xin lỗi, tôi không kiềm được~ Cô dễ thương quá khi vật lộn như vậy, Nana-san~
+ふふふ～、すみません、ついつい～\nナーナさんがかわいらしかったものですから～=Hehehe~ Xin lỗi, tôi không kiềm được~ Cô dễ thương quá khi vật lộn như vậy, Naana-san~
 ああ～、そういえば以前行ってきたという、\nグランドリームパークはいかがでしょう～？\nいつもとは違った場所で紡ぐ思い出って、素敵だと思いますよ～=À, nhớ lại, còn chỗ gọi là Grand Dream Park cậu đã từng đi rồi đó? Mình nghĩ tạo kỷ niệm ở một nơi khác thường thì tuyệt vời.
 グランドリームパーク！\nミーアちゃん、ナイスアイデアだよーっ！=Grand Dream Park! Ý tưởng hay, Mia-chan!
 あそこだったら絶対楽しーし、いい思い出になりそう♪\nそれに、クルルちゃんにも会えるし！=Chắc chắn vui ở đó, và sẽ trở thành kỷ niệm tốt♪ Hơn nữa mình còn được gặp lại Kururu-chan nữa!
@@ -306,27 +306,27 @@ Chapter 3
 あばばばばば……\nま、まさか実際に乗ってみるとこんなに速く感じるなんて……\n回転数の安全基準はちゃんと満たしてるはずなのですけど～……=AWAWAWAWAWA... M-Mình không biết nó nhanh thế này khi thực sự ngồi lên... Mình chắc tiêu chuẩn an toàn về tốc độ quay được đáp ứng, nhưng...
 ええっ、もしかしてクルルちゃんもこれ初めて乗ったのぉ！？\nど、どうすれば～……っ。=Ối trời?! Không phải đây cũng là lần đầu cậu chơi trò này đấy chứ, Kururu-chan! M-Mình phải làm sao?!
 時間経過で回転数も減少しますですから、\n待っていればぁ～……=Số vòng quay sẽ giảm dần theo thời gian, nên chúng ta cứ kiên nhẫn và chờ đợi thôi...
-ナーナもだんだん目が回ってぇ～……=Nana chóng mặt quá trời....
+ナーナもだんだん目が回ってぇ～……=Naana chóng mặt quá trời....
 ん～っ♪\nクリームソーダおいし～♪=Mm~♪ Soda kem ngon quá~♪
 うんっ！\nコーヒーカップはちょっと驚いちゃったけど、\n甘い物でもう全回復だよぉ♪=Yeah! Chuyến đi trên cốc cà phê hơi bất ngờ, nhưng đồ ngọt lúc nào cũng khiến em khỏe lại ngay♪♪
 コーヒーカップの件はほんと～に申し訳ないですぅ～……=Về mấy cốc cà phê... Em xin lỗi, xin lỗi nhiều lắm...
 ありゃりゃ、クルルちゃんまたショボショボウサギさんになっちゃった。\nそれじゃ、あと一品甘いの頼ませてくれたらもう全部許しちゃう！\n……ホントはぜんぜん怒ってないけど♪=Ồ trời ơi, không... Kururu-chan lại trở thành thỏ buồn rầu rồi. Vậy thì, nếu để em gọi thêm một món ngọt nữa, em sẽ tha cho cậu! ...Dù ban đầu em cũng không giận cậu mà♪
 はいーっ！\n一品と言わず全品支払わせてもらいますですーっ！！=Được! Em sẽ trả tiền cho bao nhiêu cũng được, không chỉ một món!
-あははっ、そんなに食べたらナーナ太っちゃうよぉ。\nそしたら兵士のみんなやモネちゃんに怒られちゃうっ。\nえーっと、何にしようかなぁ？=Ahaha, nếu Nana ăn nhiều vậy chắc chắn sẽ béo phị. Lúc đó các lính khác và Mone-chan sẽ giận em. Ưmm, em nên lấy món gì đây?
+あははっ、そんなに食べたらナーナ太っちゃうよぉ。\nそしたら兵士のみんなやモネちゃんに怒られちゃうっ。\nえーっと、何にしようかなぁ？=Ahaha, nếu Naana ăn nhiều vậy chắc chắn sẽ béo phị. Lúc đó các lính khác và Mone-chan sẽ giận em. Ưmm, em nên lấy món gì đây?
 季節のフルーツパンケーキもおいしそうだし、\n名物のチュロスも気になる……あっ、このパフェすっごくかわいい～！\nう～ん……どれにするか決めきれないよぉ～っ！=Bánh pancake trái cây mùa vừa nhìn đã thấy ngon, em cũng tò mò về churros nổi tiếng của họ... Ồ, parfait này dễ thương quá! Nghhh... Em không biết chọn món nào!
 あっ、騎士ちゃんはチュロスにするの？\nいいねいいね♪=Ồ, vậy cậu chọn churros rồi, Kishi-chan? Tuyệt thật, thật là tuyệt♪
 ではでは、わたしはパフェにしますですから、\nお二人もシェアしましょう！=Vậy thì, vậy thì... Em sẽ lấy parfait, để chúng ta cùng chia sẻ mấy món mình lấy nhé!
-えーっ、二人ともいいのぉっ？\nそれじゃあナーナのパンケーキも二人に分けてあげる！\nえへへ、シェアハピだね♪=EEEEHHH? Hai cậu đều đồng ý ư?! Vậy Nana sẽ chia một ít pancake của mình cho hai cậu! Ehehe, chia sẻ là yêu thương♪
+えーっ、二人ともいいのぉっ？\nそれじゃあナーナのパンケーキも二人に分けてあげる！\nえへへ、シェアハピだね♪=EEEEHHH? Hai cậu đều đồng ý ư?! Vậy Naana sẽ chia một ít pancake của mình cho hai cậu! Ehehe, chia sẻ là yêu thương♪
 パンケーキもチュロスもパフェも、全部おいしい～！\nジオ・テオゴニアってやっぱりサイコー♪=Pancake, churros, parfait... tất cả đều ngon~! Gio Teogonia thật là tuyệt nhất♪
 はい、こちらのマップをご覧くださいです♪\n待機列が長いみたいですから、\n近くの別のアトラクションを先にした方がいいかもしれませんです。=Được, hãy nhìn bản đồ này kỹ một chút♪ Có vẻ hàng chờ khá dài, nên có lẽ nên đi đến điểm vui chơi gần đây trước.
 最近だと、ジオ・ゲヘナやジオ・ニヴルヘルをモチーフにした\n新アトラクションがオープンしました♪\nあ、今なら３Dワールドとかアストルム・ワールドも行けますですよ！=Gần đây, có những điểm vui chơi mới dựa trên Gio Gehenna và Gio Nivlhel đã mở cửa♪ Ồ, ngay bây giờ, cả "3D world" và "It's an Astrum World" đều có vẻ sẵn sàng!
 ……？\nなんかクルルちゃん、マップよりも\n騎士ちゃんのお顔をずっと見てるような……？=...Hm? Kururu-chan, sao lại... có vẻ như cô ấy đang nhìn mặt Kishi-chan nhiều hơn là bản đồ...
-距離も近いし、ナーナお話しに入れないし……\nなんか、よくわかんないけどすごくもやもやする……\nなんでぇ……？=Họ gần gũi thế, mà Nana không thể xen vào... Em không thực sự hiểu, nhưng nó khiến em cảm thấy thật lo lắng... Tại sao...?
+距離も近いし、ナーナお話しに入れないし……\nなんか、よくわかんないけどすごくもやもやする……\nなんでぇ……？=Họ gần gũi thế, mà Naana không thể xen vào... Em không thực sự hiểu, nhưng nó khiến em cảm thấy thật lo lắng... Tại sao...?
 ……んっ、ごちそうさまでした！\nね、次行くアトラクション決まった？=...Mm, cảm ơn bữa ăn! Này, cậu đã quyết định điểm vui chơi tiếp theo chưa?
 ひゃ、ひゃいっ！\nええと、今決まったところですます！=E-EEEK! U-Umm, vâng, chúng em vừa mới quyết định, cùng nhau!
 おっけー♪\nしゅっぱーつ！=Được rồi♪ Đi thôi!
 『ダイブ・トゥ・ザ・３Dワールド』～～っ！！="Dive to the 3D World"!!
-すごいすごーい！\nナーナ空飛んじゃってるよーっ♪=Tuyệt vời, tuyệt vời! Nana đang bay khắp nơi♪
+すごいすごーい！\nナーナ空飛んじゃってるよーっ♪=Tuyệt vời, tuyệt vời! Naana đang bay khắp nơi♪
 『イッツ・ア・アストルム・ワールド』♪="It's an Astrum World"♪
 わぁ～っ、ペコちゃんにキャルちゃん、\nコッコロちゃんまで出てきてるー！\nへぇ～、騎士ちゃんたちの世界ってこんな場所なんだね♪=Aaah! Peco-chan, Kyaru-chan... và cả Kokkoro-chan cũng ở đây! Hả, vậy đây là thế giới của Kishi-chan như thế này♪
 あー、楽しかったー♪\n今日一日でたくさん旅行しちゃった気分だよ～！=Ahh, vui thật♪ Em cảm thấy như đã đi du lịch nhiều hôm nay!
@@ -345,7 +345,7 @@ Chapter 3
 ナっちゃん！？=Nacchan?!
 あっ……ありが、と……=À... Cảm ơn...
 なんで今あの時のこと思い出したのー！？\nまた心臓がドキドキして顔が熱くなっちゃうよぉ～っ！！=TẠI SAO EM LẠI NHỚ CẢNH ĐÓ NGAY BÂY GIỜ?! Tim em đập lại và mặt em nóng lên toàn thân!!
-騎士ちゃん、お顔近すぎ！\nナーナの心臓ハレツしちゃいそう！\nなのに見入っちゃって顔が背けられないっ……=Kishi-chan, mặt cậu quá gần! Nana cảm thấy tim mình sắp nổ! Nhưng em không thể rời mắt... Em hoàn toàn bị cuốn vào ánh mắt của cậu...
+騎士ちゃん、お顔近すぎ！\nナーナの心臓ハレツしちゃいそう！\nなのに見入っちゃって顔が背けられないっ……=Kishi-chan, mặt cậu quá gần! Naana cảm thấy tim mình sắp nổ! Nhưng em không thể rời mắt... Em hoàn toàn bị cuốn vào ánh mắt của cậu...
 ……あ。\nさっきクルルちゃんが騎士ちゃんのこと見つめてたのって、\nもしかして──=...Ồ. Trước đó, Kururu-chan cũng nhìn cậu ấy như vậy. Có thể là...
 ぴっ……\nだ、大丈夫だから～～っっ！！=PIII...! Em-em ổncccc!!
 ナっちゃん！\nそっちは──そっちはウォーターエリアなのですますー！！=Nacchan! Đó... đó... là khu nước ở công viên nướcaaa!!!
@@ -366,7 +366,7 @@ Chapter 3
 また行きたいなぁ。\nもちろん、その時は騎士ちゃんも一緒だよっ♪=Mình muốn đi lại. Tất nhiên, mình sẽ ở cùng cậu khi thời điểm đó đến, Kishi-chan♪
 うん、約束！\nえへへ……=Ừ, đó là lời hứa! Ehehe...
 次に行く時が楽しみだなぁ♪\nその時には……騎士ちゃんへのドキドキが何なのか、\nきっとわかるよね！=Mình không thể chờ đến khi quay lại♪ Và khi ngày đó đến... mình chắc chắn cuối cùng cũng sẽ hiểu cảm giác rung động này dành cho Kishi-chan thực sự là gì!
-憧れだったデートを通して、淡い想いを自覚しながらも\nその正体をまだ掴めずにいるナーナ。\n約束を胸に、二人はジオ・ゲヘナへの帰路につく。=Thông qua cuộc hẹn hò mong đợi từ lâu, Nana nhận ra những cảm xúc mơ hơi đang nảy nở trong trái tim mình dành cho {playername} -- nhưng cô vẫn chưa nắm bắt được chúng thực sự là gì. Giữ lấy lời hứa của họ, hai người bắt đầu hành trình trở về Gio Gehenna.
+憧れだったデートを通して、淡い想いを自覚しながらも\nその正体をまだ掴めずにいるナーナ。\n約束を胸に、二人はジオ・ゲヘナへの帰路につく。=Thông qua cuộc hẹn hò mong đợi từ lâu, Naana nhận ra những cảm xúc mơ hơi đang nảy nở trong trái tim mình dành cho {playername} -- nhưng cô vẫn chưa nắm bắt được chúng thực sự là gì. Giữ lấy lời hứa của họ, hai người bắt đầu hành trình trở về Gio Gehenna.
 
 Player Prompts
 ただいま。どうかしたの？=Em về rồi. Có chuyện gì à?
@@ -376,14 +376,14 @@ Player Prompts
 ダ、ダウンしかけてる……！？=Nó- Nó sắp kết thúc rồi...!?
 すっかり調子が戻ったね。=Có vẻ như cậu đã trở lại bình thường rồi
 僕はチュロスにしようかな。=Có lẽ mình sẽ lấy churros
-ナーナちゃんにも分けてあげるよ。=Mình sẽ chia một ít cho cậu, Nana
+ナーナちゃんにも分けてあげるよ。=Mình sẽ chia một ít cho cậu, Naana
 クルルちゃん、次に行く場所だけど……=Kururu, về điểm đến tiếp theo của chúng ta...
 どれも魅力的で悩んじゃうな……=Chúng đều hấp dẫn quá, chọn cái nào khó quá...
 準備ができたなら行こうか。=Nếu cậu đã sẵn sàng, chúng ta đi thôi
 そうだね。次はどこがいいかな？=Đúng vậy. Chúng ta nên đi đâu tiếp theo?
 どうしたの？　おいで。=Sao thế? Lại đây
 ちゃんと掴まってて。=Giữ chặt lấy!
-ナーナちゃん？=Nana?
+ナーナちゃん？=Naana?
 終わったから降りるよ。=Xong rồi, xuống thôi
 危ないよ！=CẨN THẬN!
 顔赤いよ？　大丈夫？=Mặt cậu đỏ quá. Cậu ổn chứ?
@@ -395,14 +395,14 @@ Player Prompts
 また遊びに行こうね！=Tất nhiên, chúng ta có thể trở về bất cứ lúc nào cậu muốn
 
 New Titlecard
-ナーナ・クルル=Nana Kururu
+ナーナ・クルル=Naana Kururu
 
 Chapter 4
-グランドリームパークでのデートから少しして。\nナーナは再び、{playername}へ特訓の指導を依頼していた。=Một thời gian sau buổi hẹn hò tại Grand Dream Park, Nana và {playername} một lần nữa đang thực hiện huấn luyện đặc biệt theo yêu cầu của cô ấy.
+グランドリームパークでのデートから少しして。\nナーナは再び、{playername}へ特訓の指導を依頼していた。=Một thời gian sau buổi hẹn hò tại Grand Dream Park, Naana và {playername} một lần nữa đang thực hiện huấn luyện đặc biệt theo yêu cầu của cô ấy.
 ぴぃ～っ！\nけ、けんすい100回なんてナーナ無理むり！\nムリだよぉ騎士ちゃぁん～！！=PIIIIII! M-Một trăm vung kiếm! Không thể nào, không thể nào! Không có cách nào tôi làm được, Knight-chaaaan!
-ぴぅっ！\nむ゛っ、ムリですコーチぃ゛～！\nナーナの腕とれちゃう！　どれぢゃう゛ぅ゛っ～！！=PIIIIU! N-Nó không thể, Coach~! Tay của Nana sắp rời khỏi rồi! Lúc đó thì sao~!!
+ぴぅっ！\nむ゛っ、ムリですコーチぃ゛～！\nナーナの腕とれちゃう！　どれぢゃう゛ぅ゛っ～！！=PIIIIU! N-Nó không thể, Coach~! Tay của Naana sắp rời khỏi rồi! Lúc đó thì sao~!!
 ……っ、で、でもぉっ……=...N-Nhưng...
-あ、あと、ちょっと、だけっ──\nナーナがまたコーチしてって、騎士ちゃんにお願いしたんだし～っ……=C-Chỉ... một chút nữa thôi~ Dù sao thì Nana cũng là người đã yêu cầu cậu huấn luyện cô ấy, Kishi-chan~...
+あ、あと、ちょっと、だけっ──\nナーナがまたコーチしてって、騎士ちゃんにお願いしたんだし～っ……=C-Chỉ... một chút nữa thôi~ Dù sao thì Naana cũng là người đã yêu cầu cậu huấn luyện cô ấy, Kishi-chan~...
 えっ？\nそっ、そ～れ～は～ね～っ……んしょっ！=Hả? Đ-Đó... là vì... cái đó!
 騎士ちゃんたちの冒険に、また、連れてってもらいたいなって……！\nだから、ちょっとくらい、強くならなきゃって……！=Mình muốn được cùng cậu và mọi người đi trên một cuộc phiêu lưu mới, Kishi-chan...! Vì vậy mình cần phải mạnh lên một chút...!
 えっへへ……\nありがとぉ♪\nもっと、もぉっとがんばる、よ──=Ehehe... Cảm ơn♪ Chỉ một chút nữa thôi... Mình sẽ cố gắng hết sức~
@@ -417,30 +417,30 @@ Chapter 4
 ぴゃっ！！？=Pya!!?
 いったたぁ～……\nおしりがぁ～……=Ái chà... Mông mình...
 ぴっ！？\nえ、えーっと……=Pii?! Ừ-Ừm...
-し、心配してくれてありがとっ。\nだいじょーぶだよ！\n斜、体やわらかいからっ。=C-Cảm ơn cậu lo lắng cho mình. Mình ổn mà! Nana là người rất linh hoạt đấy.
+し、心配してくれてありがとっ。\nだいじょーぶだよ！\n斜、体やわらかいからっ。=C-Cảm ơn cậu lo lắng cho mình. Mình ổn mà! Naana là người rất linh hoạt đấy.
 でも……えっへへ。\nはずかしいなぁ。\n逆上がり失敗するところ、見られちゃった。しらない男の子に……=Nhưng... Ehehehe. Thật xấu hổ. Cậu thấy mình làm đảo lộn hoàn toàn phép kéo người. Lại còn là một cậu con trai mình không quen...
 うんっ。\nできるかな～って思ったら、ぜんぜんできなくって。=Ừ. Mình nghĩ, "Biết đâu lần này làm được~"... nhưng không. Chẳng được tí nào.
 あっ、今、お友だちと待ち合わせしてるんだけどね。\n待ってるあいだヒマだったから、練習してみようかなぁ～って。=Ồ, thực ra mình đang chờ gặp một người bạn đây. Mình thấy hơi chán khi chờ, nên nghĩ thử luyện tập chút~.
 そーだっ♪\nねぇねぇ、良かったら、逆上がりのやりかた教えてもらっていい？\n自分だと、どこが悪いのかわかんなくって……=À, mình biết rồi♪ Này, này -- nếu cậu không phiền, có thể chỉ mình cách làm phép kéo người được không? Mình không tìm ra mình sai ở đâu một mình...
 わ～いっ、ありがとー！\nやっぱりあなた、すっごくいい人だねっ♪=Yaaay, cảm ơn! Cậu thật là người tốt, đúng không♪
-わたし、斜。角野斜だよっ！\nご指導よろしくお願いします、コーチちゃんっ♪=Mình là Nana! Kadono Nana! Mình rất mong được chỉ bảo, Coach-chan♪
+わたし、斜。角野斜だよっ！\nご指導よろしくお願いします、コーチちゃんっ♪=Mình là Naana! Kadono Naana! Mình rất mong được chỉ bảo, Coach-chan♪
 んしょっ！\nんしょ～っ！=Hô! Hôoooo!
 は、はいっ！\nこうですかコーチっ！=D-Dạ! Như thế này, Coach?!
 は、はーいっ！\nとぉーっ！=O-Okay! TỐỐỐỐỐ!
 ！？\nあわわっ──=...Ôi!? Awaaaawa~
 ぴぃっ……\nま、また転んじゃうところだったぁ……\nありがとコーチ！=Pii... M-Mình suýt ngã lần nữa... Cảm ơn, Coach!
-逆上がりって、ムズかしーなぁ……\nまぁでも斜には、バイトもおべんきょーもムズかしーけどっ！=Làm phép kéo người khó... Nói vậy thôi... Nana vốn học hành và làm thêm đã khó rồi!
-うんっ！\nえへへ、ちょーっとイロイロあってね……\nいま、斜はこっちで一人暮らしなんだよ。=Ừ! Ehehe, vài chuyện xảy ra nên... Nana giờ sống một mình ở đây rồi.
+逆上がりって、ムズかしーなぁ……\nまぁでも斜には、バイトもおべんきょーもムズかしーけどっ！=Làm phép kéo người khó... Nói vậy thôi... Naana vốn học hành và làm thêm đã khó rồi!
+うんっ！\nえへへ、ちょーっとイロイロあってね……\nいま、斜はこっちで一人暮らしなんだよ。=Ừ! Ehehe, vài chuyện xảy ra nên... Naana giờ sống một mình ở đây rồi.
 だから、ムズかしくても\nがんばって働かないと死んじゃうのっ。\nごはん食べられなくて！=Chính vì vậy, dù khó... Mình phải cố gắng không thôi sẽ chết. Không có đồ ăn là không có cuộc sống!
 こっちの学校にも、最近転校してきたんだけど……\nあんまりきちんと通えてないんだー\nだからまだ、お友だちも少なくって。制服も買い替えられてないし。=Mình mới chuyển trường gần đây, nhưng chưa đi học thường xuyên, nên chưa có nhiều bạn. Mình thậm chí chưa mua được đồng phục mới....
 でもでも、今日はとってもいい日だなーっ！\nお友だちが増えちゃった♪\nねっ、コーチちゃんっ！=Nhưng, nhưng! Hôm nay là một ngày tốt lành! Mình lại có thêm bạn♪ Đúng không, Coach-chan!?
 よーしっ。\nコーチちゃんが教えてくれてるんだし！\nバイト行く前に、一回くらいは成功させたいな！　逆上がり！=Được rồi. Vì Coach-chan đang dạy mình, mình muốn làm được ít nhất một lần trước khi đi làm! Một phép kéo người thật sự!
 ん～しょぉっ……！\nもっとピッタリ、胸が鉄棒にくっつかなきゃダメかな……？\n地面を蹴る力が弱いのかな……？=Mmmmmmmm...! Mình có cần áp ngực chặt hơn vào xà không...? Hay là lực đá của mình yếu quá...?
 うん……\nう～んっ……\nあっ、そうだ♪=Ừ... Hmm... À, mình biết rồi♪
-ねぇねぇコーチ、斜の背中、押してほしーな！\n一回うまくいったら、きっとコツが掴めるかも！=Này, này, Coach... Mình muốn cậu đẩy lưng Nana! Nếu mình làm được một lần, mình chắc chắn sẽ quen tay!
+ねぇねぇコーチ、斜の背中、押してほしーな！\n一回うまくいったら、きっとコツが掴めるかも！=Này, này, Coach... Mình muốn cậu đẩy lưng Naana! Nếu mình làm được một lần, mình chắc chắn sẽ quen tay!
 準備いーい？\nそれじゃ、いっきまーすっ！=Cậu sẵn sàng chưa? Được rồi, bắt đầu!
 わっ……！！？=Oa...!!?
-できた？\nできた？\nいま斜、逆上がりしてた？=Mình làm được rồi ư? Thật ư? Nana vừa mới làm phép kéo người thật rồi?!
+できた？\nできた？\nいま斜、逆上がりしてた？=Mình làm được rồi ư? Thật ư? Naana vừa mới làm phép kéo người thật rồi?!
 できてきたーーーっ♪\nやったーーーーっ！=MÌNH ĐÃ LÀM ĐƯỢC RỒI♪ Hoan hô!
 ありがとコーチちゃーーーんっ！\nぎゅーーーーっ♪=Cảm ơn, Coach-chaaan! *Ôm chặt*♪
 ……あっ！\nあははは……運動したら、お腹も「ぎゅー」ってなっちゃったぁ。=...Ái! Ahahaha... Vì tập luyện nên bụng mình thấy cứng.
@@ -463,7 +463,7 @@ Chapter 4
 あのね、あたしはあんたのカノジョとかじゃねーの。\nそーゆーのガチでセクハラだからってゆーかカノジョでもやるなっての\n次やったら殺すからマジのマジで。……たく……=Nghe này, mình không phải bạn gái hay bất cứ thứ gì của cậu. Việc như vậy là quấy rối tình dục thực sự -- thực ra, ngay cả nếu mình là bạn gái cậu, đừng làm vậy. Làm lại mình sẽ giết cậu. Thật đấy. ...Tsk.
 ……はぁ。\nけど……ふぁ～あ。=*thở dài* Nhưng... *ngáp*
 こんなへーわじゃ、眠くもなるっての。\nやべーのいないし。=Ở môi trường bình yên như thế này, tất nhiên là buồn ngủ rồi. Xung quanh còn chẳng có một tên quái nào cả.
-で、えーと。\nナーナ、だっけ？=Vậy, ừm... Nana, đúng không?
+で、えーと。\nナーナ、だっけ？=Vậy, ừm... Naana, đúng không?
 ま・そーね。\n危険とかは全然ないし。\nこー、クローチェくらいに基本明るい子っぽく見えるけど──=Ừ, đúng rồi. Cô ấy hoàn toàn không nguy hiểm. Cô ấy dường như là một cô gái vui vẻ, giống hệt Croce, nhưng...
 本人も、ちょっとゆってたとーり。\n親は行方不明だし。生まれ故郷には戻れんみたいだし。\n……てーか迷子みたいなもんっぽいし。=Như cô ấy đã tự nói... bố mẹ cô ấy mất tích. Và nghe nói cô ấy không thể quay về quê hương. ...Tôi muốn nói là, cô ấy về cơ bản giống như một đứa trẻ lạc đường.
 あんたも忙しいだろーけど、ちったぁ気にしたげなさいよ。\n情けはヒトのためならず、ってね。=Cậu chắc đang bận, nhưng ít nhất hãy để ý đến cô ấy một chút, được chứ? Người ta thường nói -- lòng tốt sẽ được đền đáp.
@@ -472,13 +472,13 @@ Chapter 4
 ……\nにしても──=...Vẫn còn...
 ……ちょっとほしーかも。あの変な動物のカバン……=...Tôi cũng muốn một cái. Cái túi động vật kỳ quặc đó...
 ──んぴゃぁっ！！\nき、騎士ちゃんっ！！？=NPYAAAAA!! K-Kishi-chan!!?
-おはよ……えへへ。\nそっかぁ、ナーナ気絶しちゃってたんだねぇ。=Chào buổi sáng... Ehehe. Ra vậy, Nana chắc đã ngất đi rồi.
-あっ、思い出したっ！\nナーナね、夢の中でも騎士ちゃんにコーチしてもらってたよ！\nたぶんっ！=À, tôi nhớ rồi! Trong giấc mơ của Nana, cậu biết không... cậu cũng đang dạy cô ấy ở đó, Coach-chan! Chắc là vậy!
-んんっ……？\nそういえば夢で、かわいーカバン持ってたよーな。\nあれ、どこで買ったんだろ？　……うーん、……ヴァー……？=Hmm...? Nghĩ lại thì, trong giấc mơ... tôi đang mang một cái túi cực kỳ dễ thương. Tôi mua cái đó ở đâu nhỉ? ...Hmm... Vaa...? (Ghi chú: Đồng hành hú cú của Nana trong RoB được gọi là Vaa-chan)
+おはよ……えへへ。\nそっかぁ、ナーナ気絶しちゃってたんだねぇ。=Chào buổi sáng... Ehehe. Ra vậy, Naana chắc đã ngất đi rồi.
+あっ、思い出したっ！\nナーナね、夢の中でも騎士ちゃんにコーチしてもらってたよ！\nたぶんっ！=À, tôi nhớ rồi! Trong giấc mơ của Naana, cậu biết không... cậu cũng đang dạy cô ấy ở đó, Coach-chan! Chắc là vậy!
+んんっ……？\nそういえば夢で、かわいーカバン持ってたよーな。\nあれ、どこで買ったんだろ？　……うーん、……ヴァー……？=Hmm...? Nghĩ lại thì, trong giấc mơ... tôi đang mang một cái túi cực kỳ dễ thương. Tôi mua cái đó ở đâu nhỉ? ...Hmm... Vaa...?
 まいっか♪\n騎士ちゃん──じゃなくってコーチちゃんっ！\nもう気絶しないよーにするから、次のトレーニングお願い！=Bất kỳ nào♪ Kishi-chan, ý tôi là... Coach-chan! Em sẽ không ngất lại nữa, nên hãy tiếp tục huấn luyện em!
 う゛っ゛……\nちょ、ちょぉっと加減してもらえたりとかはぁ～……=Ực... Em-em ước gì cậu có thể dễ dàng hơn với em một chút...
-わっ、ホント！？\nよーし、ナーナがんばっちゃうよ！\n全力だーーっしゅっ♪=Oa, thật sao?! Được rồi, Nana sẽ cố gắng hết sức! VỒNG TOÀN LỰC NÀOOO!
-脚力とコミュ力は一級品のアルミラージの少女・ナーナ。\nそれ以外の能力も、徐々にではあるが{playername}の仲間として\n相応しいものに成長しつつあるのだった。=Nana là một cô gái Al-miraj với sức mạnh chân và kỹ năng giao tiếp hàng đầu. Các khả năng khác của cô ấy cũng đang dần phát triển để xứng đáng là đồng hành của {playername}.
+わっ、ホント！？\nよーし、ナーナがんばっちゃうよ！\n全力だーーっしゅっ♪=Oa, thật sao?! Được rồi, Naana sẽ cố gắng hết sức! VỒNG TOÀN LỰC NÀOOO!
+脚力とコミュ力は一級品のアルミラージの少女・ナーナ。\nそれ以外の能力も、徐々にではあるが{playername}の仲間として\n相応しいものに成長しつつあるのだった。=Naana là một cô gái Al-miraj với sức mạnh chân và kỹ năng giao tiếp hàng đầu. Các khả năng khác của cô ấy cũng đang dần phát triển để xứng đáng là đồng hành của {playername}.
 
 Player Prompts
 今はコーチね。=Ngay bây giờ, tôi là "Huấn luyện viên"
@@ -499,11 +499,11 @@ Player Prompts
 二度寝されたから……=Tôi muốn nói là, cậu lại ngủ thiếp đi rồi...
 すみません……=Em xin lỗi...
 そっとしておこう……=Tôi sẽ để cô ấy yên...
-……ナーナちゃん？=...Nana-chan?
+……ナーナちゃん？=...Naana-chan?
 頬にさわってみる。=*Tôi chạm vào má cô ấy*
 ビシビシいくよ！=Giờ nghỉ kết thúc rồi! Chúng ta tiếp tục!
 終わったら、一緒におやつを食べよう。=Khi xong, chúng ta cùng ăn một chút gì nhé.
 
 New Titlecards
-斜=Nana
+斜=Naana
 枢=Kururu

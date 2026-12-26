@@ -84,7 +84,7 @@
 大勝利～！=Đại chiến thắng~!
 『イロハさんですわっ！\nみなさま盛大な拍手を～！』=『Chính là Iroha-san ạ!\nXin quý vị hãy dành một tràng pháo tay thật lớn cho cô ấy~!』
 『それにしても、ゴールドシップさんはどちらに……？\nアユミさんも結局お姿は見えないままですわね』=『Dù vậy thì, Gold Ship-san đã biến đi đâu mất rồi...?\nCòn Ayumi-san rốt cuộc đến cuối cùng vẫn biệt vô âm tín nhỉ』
-『何はともあれ、無事に第一レースを終えることができて\nほっとしておりますわ♪\nみなさま、続く第二レースはジオ・テオゴニアで開催ですわ！』=『Dù sao đi nữa, tôi cũng rất nhẹ nhõm vì chặng đua đầu tiên đã hoàn thành một cách êm đẹp♪\nKính thưa quý vị, chặng đua thứ hai tiếp theo sẽ được diễn ra tại Geo Theogonia!』
+『何はともあれ、無事に第一レースを終えることができて\nほっとしておりますわ♪\nみなさま、続く第二レースはジオ・テオゴニアで開催ですわ！』=『Dù sao đi nữa, tôi cũng rất nhẹ nhõm vì chặng đua đầu tiên đã hoàn thành một cách êm đẹp♪\nKính thưa quý vị, chặng đua thứ hai tiếp theo sẽ được diễn ra tại Gio Teogonia!』
 『引き続き、お楽しみくださいませ！\nおーっほっほっほ！』=『Xin mời mọi người tiếp tục đón xem và tận hưởng nhé!\nO-ho-ho-ho!』
 『行方不明者二名を見つけた方は、\n【メルクリウス財団】までお知らせくださいね！』=『Quý vị nào tìm thấy hai người đang mất tích xin vui lòng báo ngay cho 【Thương Hội Mercurius】 nhé!』
 
@@ -112,7 +112,7 @@
 モ～烈ダッシュだべ！！=Lao đi như một con bò điên luôn nha!!
 ジェットブーツ、最大出力っ♪=Giày Phản Lực, công suất tối đa nào♪
 ……だ、誰が相手\nやとしても……っ！=...D-Dù cho đối thủ\ncó là ai đi chăng nữa...!
-『第二レースの舞台は、こちらジオ・テオゴニアです。\nわたし、ライラエルがお伝えいたしますね。\nそれから──』=『Địa điểm diễn ra chặng đua thứ hai chính là Geo Theogonia này đây ạ.\nTôi, Lyrael sẽ đảm nhận vai trò phát thanh viên cho mọi người nhé.\nVà tiếp theo là──』
+『第二レースの舞台は、こちらジオ・テオゴニアです。\nわたし、ライラエルがお伝えいたしますね。\nそれから──』=『Địa điểm diễn ra chặng đua thứ hai chính là Gio Teogonia này đây ạ.\nTôi, Lyrael sẽ đảm nhận vai trò phát thanh viên cho mọi người nhé.\nVà tiếp theo là──』
 『天才研究者、ポポじいさんじゃ！\nワシもお伝えしちゃうぞい！』=『Nhà nghiên cứu thiên tài, Bác Popo đây!\nLão đây cũng sẽ tham gia bình luận cho quý vị luôn nha!』
 あふんっ！=Afunn!
 クウカの体に甘～～い液体が絡みついてぇぇ～……っ！！=Một dòng chất lỏng ngọt ngàooo đang quấn chặt lấy toàn thân Kuuka rồi đâyyy~...!!
@@ -130,13 +130,13 @@
 この速さ、さすがウマ娘だべ！=Tốc độ này, đúng là đẳng cấp của mã nương có khác nha!
 でも牛と兎と……\nおにぎりも負けてねーべ！=Nhưng mà Bò, Thỏ và...\ncả Onigiri cũng không chịu thua đâu nha!
 牛と兎と……\nおにぎりて！！　=Bò, Thỏ và...\nOnigiri gì cơ!!
-『次のドーナツ食べ競争、ナーナはものすごい勢いじゃ！\nそれはそれとして、まずは説明を聞いてほしいところじゃな！』=『Ở phần thi ăn bánh donut tiếp theo, Nana đang thể hiện một sức ăn vô cùng kinh hoàng!\nTuy nhiên chuyện đó gạt sang một bên, ta muốn mọi người lắng nghe phần giải thích luật trước đã chứ!』
+『次のドーナツ食べ競争、ナーナはものすごい勢いじゃ！\nそれはそれとして、まずは説明を聞いてほしいところじゃな！』=『Ở phần thi ăn bánh donut tiếp theo, Naana đang thể hiện một sức ăn vô cùng kinh hoàng!\nTuy nhiên chuyện đó gạt sang một bên, ta muốn mọi người lắng nghe phần giải thích luật trước đã chứ!』
 『ドーナツはたくさん用意しましたが、\nなくなってしまわないか心配ですね。それに、クローチェは……』=『Bánh donut thì chúng tôi đã chuẩn bị rất nhiều rồi,\nnhưng tôi chỉ e là sẽ bị ăn sạch bách mất thôi. Ngoài ra thì, Croce-san...』
 どうしましょうっ、この形態のわたし、食べるモードはまだなくってっ。\nエアリアルに換装しても、食べたものがパックで出てきちゃいますしっ。=Làm sao bây giờ, ở dạng này mình vẫn chưa được trang bị chế độ ăn uống nữa.\nDù có đổi sang dạng Aerial đi nữa thì những gì ăn vào cũng sẽ biến thành một gói hàng chui ra mất thôi.
 残念ですけどっ。今度は食べられるモードで参加します～っ！=Đành chịu thôi. Lần tới mình sẽ tham gia với dạng có thể ăn được nha~!
 『おっと、クローチェは離脱か。\nやはり食事機能の実装は急務じゃったか……』=『Ồ, Croce đã xin rút lui sao.\nQuả nhiên việc nâng cấp chức năng ăn uống là một nhiệm vụ cấp bách rồi...』
 『次はきっと大丈夫ですよ。\nそれはそれとして──\nドーナツは他の方の分がなくなってしまいましたね』=『Lần tới nhất định sẽ ổn thôi ạ.\nChuyện đó gạt sang một bên──\nPhần bánh donut dành cho các thí sinh khác dường như đã bị ăn sạch mất rồi』
-『うむ！　これはレース妨害じゃの。\nナーナは失格じゃっ』=『Ừm! Cái này tính là hành vi cản trở cuộc đua rồi.\nNana bị tước quyền thi đấu!』
+『うむ！　これはレース妨害じゃの。\nナーナは失格じゃっ』=『Ừm! Cái này tính là hành vi cản trở cuộc đua rồi.\nNaana bị tước quyền thi đấu!』
 え、ええええええっ！？\n聞いてないよぉ～っ！？=H-Hảaaaaaaa!?\nĐâu có ai nói trước đâu chứ~!?
 『さて。ラッキーライラックが先頭ですね。\nさすがの巻き返しです』=『Nào. Lucky Lilac đang dẫn đầu đoàn đua.\nQuả là một màn lội ngược dòng vô cùng ấn tượng』
 『このまま勝負が決まりそうじゃのっ──……んん？\nあれは……』=『Cứ đà này thì cục diện trận đấu xem như đã an bài rồi nhỉ──... Hả?\nCái gì kia...』
@@ -160,8 +160,8 @@
 いや、ありすぎやない？　うち以外失格て……=Không hề nha, như vậy là quá nhiều sự cố luôn đó chứ? Ngoại trừ tui ra thì ai cũng bị tước quyền thi đấu hết mà...
 あ、ああ、すみません。\nオニギリちゃんがいてはりましたね。=A, ối, xin lỗi nha.\nVẫn còn Onigiri-chan ở đây nữa nè.
 完走お疲れさまです。\nいやあ、えらい難儀なレースでしたわ。=Chúc mừng cậu đã hoàn thành chặng đua nhé.\nChà, đúng là một chặng đua gian nan trắc trở dữ dội thật.
-『というわけで、第二レース！\nジオ・テオゴニアからお送りしたぞい！』=『Và như vậy, chặng đua thứ hai!\nĐược phát sóng trực tiếp từ Geo Theogonia xin được khép lại tại đây!』
-『次はジオ・ゲヘナの第三レースです。\n楽しみにしていてくださいね』=『Chặng tiếp theo sẽ là chặng thứ ba diễn ra tại Geo Gehenna.\nXin mọi người hãy cùng đón chờ nhé』
+『というわけで、第二レース！\nジオ・テオゴニアからお送りしたぞい！』=『Và như vậy, chặng đua thứ hai!\nĐược phát sóng trực tiếp từ Gio Teogonia xin được khép lại tại đây!』
+『次はジオ・ゲヘナの第三レースです。\n楽しみにしていてくださいね』=『Chặng tiếp theo sẽ là chặng thứ ba diễn ra tại Gio Gehenna.\nXin mọi người hãy cùng đón chờ nhé』
 
 ---2 Recap---
 はい、お疲れさまでした、オニギリちゃん。=Ừm, cậu vất vả rồi nhé, Onigiri-chan.
@@ -183,7 +183,7 @@
 ---3---
 あ……これあれやわ。\n芸人さんが罰ゲームをおいしい思うやつ。\nあっぶな……いっこ笑い潰すとこやった……=À... cái này là kiểu đó rồi.\nCái kiểu mà các diễn viên hài thấy mấy trò phạt đền "ngon ăn" cực kỳ đó.\nNguy hiểm thật... suýt chút nữa là mình bỏ lỡ một pha tấu hài rồi...
 
-『第三レースの舞台はジオ・ゲヘナ！\n実況は私、従者のミーアと──』=『Địa điểm diễn ra chặng đua thứ ba chính là Geo Gehenna!\nNgười đảm nhận vị trí tường thuật là tôi, người hầu cận Mia và──』
+『第三レースの舞台はジオ・ゲヘナ！\n実況は私、従者のミーアと──』=『Địa điểm diễn ra chặng đua thứ ba chính là Gio Gehenna!\nNgười đảm nhận vị trí tường thuật là tôi, người hầu cận Mia và──』
 『わっち、ネフィ＝ネラの[rub:ふたり]二蛇[/rub]で御送り致しんす。\n皆々様、ゆるりとお過ごしを──とは、往かぬ模様也』=『Ta, Nephi Nela sẽ cùng với song xà đồng hành truyền tải tới quý vị.\nChúc toàn thể mọi người có những phút giây thư thái──châm ngôn ấy e rằng không áp dụng nổi cho nơi này rồi』
 たぁあああっ！=Taaaaaah!
 ゥおんどりゃあああっ！！=ĐỠ NÀYYYY!!
@@ -200,10 +200,10 @@
 『媛さま、楽しそうですね～』=『Công chúa-sama trông có vẻ vui vẻ quá nhỉ~』
 あ、あわわ……どどどど、どうしよう～っ！？　=A, awawa... Ph-Ph-Ph-Phải làm sao bây giờ đây~!?
 『というわけでチャレンジタイム！\nゲストの方はこちらです～』=『Và như vậy đã đến phần Thử Thách!\nVị khách mời của chúng ta chính là đây~』
-私の名はホウオウ。\n五色絢爛、浄化を司るとってもえら～い神鳥です！=Tên của ta là Ho-oh.\nNgũ sắc rực rỡ, vị Thần Điểu vôôô cùng vĩ đại cai quản sự thanh tẩy!
+私の名はホウオウ。\n五色絢爛、浄化を司るとってもえら～い神鳥です！=Tên của ta là Ho-ou.\nNgũ sắc rực rỡ, vị Thần Điểu vôôô cùng vĩ đại cai quản sự thanh tẩy!
 さあ、ほめなさいっ、たたえなさいっ。\n褒美として、ほーちゃんと呼ぶ権利を与えましょう！=Nào, hãy khen ngợi ta đi, hãy tán dương ta đi.\nNhư một phần thưởng, ta sẽ ban cho ngươi quyền được gọi ta là Ho-chan!
-『これからホウオウさんを褒めたたえて、\n喜ばせてあげていただきます！』=『Nhiệm vụ lần này là phải tán tụng Ho-oh-san,\nđể làm cho cô ấy cảm thấy vui vẻ nha!』
-浄化を司る……？\nホウオウさんは、そんな力を持っていらっしゃるのですか？\nすごいですね……！　まるで大自然の力そのもの……=Cai quản sự thanh tẩy...?\nHo-oh-san sở hữu sức mạnh kinh ngạc đến thế sao?\nTuyệt thật đấy...! Giống như là sức mạnh của chính thiên nhiên đại ngàn vậy...
+『これからホウオウさんを褒めたたえて、\n喜ばせてあげていただきます！』=『Nhiệm vụ lần này là phải tán tụng Ho-ou-san,\nđể làm cho cô ấy cảm thấy vui vẻ nha!』
+浄化を司る……？\nホウオウさんは、そんな力を持っていらっしゃるのですか？\nすごいですね……！　まるで大自然の力そのもの……=Cai quản sự thanh tẩy...?\nHo-ou-san sở hữu sức mạnh kinh ngạc đến thế sao?\nTuyệt thật đấy...! Giống như là sức mạnh của chính thiên nhiên đại ngàn vậy...
 はい！　ほーちゃんはすごいんですよ☆\n小鳥の姿もおいしそ……いえ、かわいいですし！=Đúng vậy! Ho-chan đỉnh lắm đó nha☆\nHình dáng chú chim nhỏ nhìn cũng rất ngon làn... à không, dễ thương nữa chứ!
 ふふん♪　そうです！=Hehe♪ Đúng là như vậy đó!
 まぁ、小鳥の姿……！\nふふ、きっと素敵な羽や歌声をお持ちなのでしょうね……♪=Chà, hình dáng chú chim nhỏ...!\nHaha, nhất định là cô sở hữu bộ lông cùng giọng hát vô cùng tuyệt vời đúng không nào...♪
@@ -216,7 +216,7 @@
 お邪魔するんじゃねえですわ～！=Đừng có mà ngáng đường tuiii~!
 どうやってすり潰してやりましょうか……=Nên nghiền nát mi ra bằng cách nào đây nhỉ...
 『なかなか苦戦しているようですね～？\nこれは順位が大きく変わりそうです！』=『Có vẻ như họ đang gặp khá nhiều khó khăn nhỉ~?\nKiểu này thì thứ hạng hứa hẹn sẽ có sự biến động lớn đây!』
-『おっと、ここで巨大な魔物が襲来～！\nジオ・ゲヘナならではですね。\nみなさんの判断は──』=『Á chà, đúng lúc này một con ma vật khổng lồ bất ngờ ập đến~!\nĐúng là đặc sản chỉ có ở Geo Gehenna mà.\nQuyết định của mọi người sẽ là──』
+『おっと、ここで巨大な魔物が襲来～！\nジオ・ゲヘナならではですね。\nみなさんの判断は──』=『Á chà, đúng lúc này một con ma vật khổng lồ bất ngờ ập đến~!\nĐúng là đặc sản chỉ có ở Gio Gehenna mà.\nQuyết định của mọi người sẽ là──』
 はぁああっ！=Haaaaah!
 『三者三様、見事な対処に候』=『Ba người ba vẻ, xử lý vô cùng đẹp mắt』
 これは一人で倒すのは難しいでしょうか……=Con này mà tự mình hạ gục thì chắc là khó khăn lắm đây nhỉ...
@@ -237,15 +237,15 @@
 やりました……！=Làm được rồi...!
 『デアリングタクトさん！　おめでとうございま～す！』=『Daring Tact-san! Xin chúc mừng cô nha~!』
 『堅実な走りからのラストの加速！\nお見事でした～』=『Một phong độ thi đấu vô cùng chắc chắn cùng cú bứt phá tốc độ ngoạn mục ở những giây cuối cùng!\nThật là tuyệt vời quá đi thôi~』
-『最も過酷な地、ジオ・ゲヘナを駆け抜けた脚力。\n誠、御美事で御座りんす。\n是非とも誇ってくだしゃんせ』=『Sở hữu lực chân đủ sức sải bước xuyên qua vùng đất khắc nghiệt nhất - Geo Gehenna.\nQuả thực vô cùng xuất sắc.\nNgươi hoàn toàn có quyền tự hào về điều đó』
+『最も過酷な地、ジオ・ゲヘナを駆け抜けた脚力。\n誠、御美事で御座りんす。\n是非とも誇ってくだしゃんせ』=『Sở hữu lực chân đủ sức sải bước xuyên qua vùng đất khắc nghiệt nhất - Gio Gehenna.\nQuả thực vô cùng xuất sắc.\nNgươi hoàn toàn có quyền tự hào về điều đó』
 『次はラストの第四レース！\nみなさま、この後もお楽しみください～』=『Chặng tiếp theo sẽ là chặng đua thứ 4 - chặng đua cuối cùng!\nKính mời quý vị tiếp tục theo dõi và tận hưởng nhé~』
 
 あの魔物さん、おいしそうでしたね～……=Con ma vật lúc nãy trông có vẻ ngon lành quá nhỉ~...
 ペコリーヌさんはいつもあんなに大きい魔物を狩っているんですか？=Bình thường Pecorine-san cũng hay đi săn những con ma vật to lớn như thế sao?
-えっへへ～♪　いつも、ってほどじゃないですけど☆\nでもジオ・ゲヘナの魔物は、ジオ・ゲヘナのスパイスで味付けすると\nとっても辛くておいしいんですよ～=Ehehe~♪ Cũng không hẳn là lúc nào cũng vậy đâu nha☆\nNhưng mà ma vật ở Geo Gehenna mà đem ướp với gia vị của Geo Gehenna thì\nsẽ cho ra vị cay nồng cực kỳ ngon miệng luôn đó~
+えっへへ～♪　いつも、ってほどじゃないですけど☆\nでもジオ・ゲヘナの魔物は、ジオ・ゲヘナのスパイスで味付けすると\nとっても辛くておいしいんですよ～=Ehehe~♪ Cũng không hẳn là lúc nào cũng vậy đâu nha☆\nNhưng mà ma vật ở Gio Gehenna mà đem ướp với gia vị của Gio Gehenna thì\nsẽ cho ra vị cay nồng cực kỳ ngon miệng luôn đó~
 なるほど。遭難した時など、おいしい食事が摂れるかどうかで\n気力が変わってくる、と聞いたことがあります。\nその時々で現地の素材を活用するのは、やはり大切ですから。=Ra là vậy. Em từng nghe nói trong những tình huống như khi bị lạc, việc có được một bữa ăn ngon hay không\nsẽ ảnh hưởng rất lớn đến tinh thần chiến đấu.\nThế nên việc linh hoạt tận dụng các nguyên liệu tại chỗ trong từng hoàn cảnh đúng là rất quan trọng.
-はいっ☆\n他にも、ジオ・ゲヘナではほーちゃんのスープもおすすめです！=Đúng vậy☆\nNgoài ra thì ở Geo Gehenna, món súp Ho-chan cũng là một lựa chọn rất đáng thử đó!
-ス、スープ！？　ホウオウさんの、ですか……！？\n偉大な神鳥は栄養価まで高いんですね……！=S-Súp sao!? Làm từ Ho-oh-san sao...!?\nVị Thần Điểu vĩ đại đến cả giá trị dinh dưỡng cũng cao đến thế sao...!
+はいっ☆\n他にも、ジオ・ゲヘナではほーちゃんのスープもおすすめです！=Đúng vậy☆\nNgoài ra thì ở Gio Gehenna, món súp Ho-chan cũng là một lựa chọn rất đáng thử đó!
+ス、スープ！？　ホウオウさんの、ですか……！？\n偉大な神鳥は栄養価まで高いんですね……！=S-Súp sao!? Làm từ Ho-ou-san sao...!?\nVị Thần Điểu vĩ đại đến cả giá trị dinh dưỡng cũng cao đến thế sao...!
 きっとお肉もおいしいですよ♪\nじゅる……=Chắc chắn là thịt cũng ngon lắm luôn đó♪\nChép chép...
 
 ---4---
@@ -324,7 +324,7 @@
 う～ん……なんや舌嚙みそうやな、愛冒険者。=Ưm... "Nhà mạo hiểm thương yêu" nghe muốn cắn phải lưỡi thiệt chớ.
 いやー最高に盛り上がりましたね、『四世界合同プリンセス杯』！\nどのレースも手に汗握るドキドキワクワクの展開でした☆=Chà, 『Cúp Princess Liên Thế Giới』 lần này đã diễn ra bùng nổ tuyệt vời quá đúng không nào!\nChặng đua nào cũng mang đến những tình huống kịch tính đến nghẹt thở và đầy hào hứng hết☆
 さてみなさん！　こちらの大投影幕にご注目ください！\n今回の共同主催者である各国のプリンセスのみなさんから、\nコメントをいただきました☆=Nào tất cả mọi người ơi! Xin hãy chú ý lên màn hình chiếu lớn ở đây nhé!\nChúng mình đã nhận được những lời nhắn gửi đến từ các công chúa của mỗi quốc gia,\nnhững người đồng tổ chức sự kiện lần này đấy ạ☆
-お菓子の国でのレースは、楽しんでいただけましたか？\nレース後にちょっと太った、という声も聞かれましたが……\n皆が笑顔で走るレースとなったこと、とてもうれしく思います。=Mọi người có tận hưởng chặng đua tại Vương Quốc Bánh Kẹo (Geo Theogonia) không ạ?\nDù cũng có nghe vài tiếng xì xầm là sau chặng đua hình như có tăng cân đôi chút...\nnhưng tôi thật sự rất hạnh phúc khi đây là một giải đua mà tất cả mọi người đều nở nụ cười trên môi khi sải bước.
+お菓子の国でのレースは、楽しんでいただけましたか？\nレース後にちょっと太った、という声も聞かれましたが……\n皆が笑顔で走るレースとなったこと、とてもうれしく思います。=Mọi người có tận hưởng chặng đua tại Vương Quốc Bánh Kẹo (Gio Teogonia) không ạ?\nDù cũng có nghe vài tiếng xì xầm là sau chặng đua hình như có tăng cân đôi chút...\nnhưng tôi thật sự rất hạnh phúc khi đây là một giải đua mà tất cả mọi người đều nở nụ cười trên môi khi sải bước.
 此度の『れぇす』に預参下さいました皆様に先ずは御礼申し上げまする。\nあにはからんや、『給水どりんく』が忽ち蒸発いたす一幕も\nありんしたが……万事恙無く終えられしは、誠に重畳也。=Trước hết ta xin gửi lời cảm ơn chân thành nhất tới toàn thể quý vị đã tới tham dự 『giải đua』 lần này.\nCứ tưởng đâu việc 『nước uống cấp ẩm』 bất ngờ bị bốc hơi sạch bách trong chớp mắt sẽ gây ra cớ sự...\nnhưng mọi chuyện đều được hoàn thành êm đẹp không gặp trắc trở gì, quả là vô cùng viên mãn.
 冥府の世界でレースが開催されるなど、夢のようでした。\n観戦していた我が国の民たちも体温が上がって肌艶がよくなったとか。\nふふ……熱血系ゾンビですわね。=Được tổ chức một giải đua tại vùng đất minh giới quả thực giống như một giấc mơ vậy.\nNghe đâu các con dân nước tôi đến theo dõi cuộc đua cũng được tăng thân nhiệt và da dẻ trở nên hồng hào hẳn lên.\nHahaha... Đúng là những zombie đầy nhiệt huyết nhỉ.
 おっ、ライラエルさまにネフィ＝ネラさまに、\nヴァイオレットさまじゃねーか。=Ối, chẳng phải là Lyrael-sama, Nephi Nela-sama,\nvà Violet-sama đó sao.

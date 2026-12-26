@@ -29,7 +29,7 @@ Chapter 1
 パッカーン！=RẠCH!
 うおおおおお！！\n岩が素手で真っ二つだーッ！=ÔI CHÚA! Nàng tách tảng đá ra bằng bàn tay trần!
 さすがはサツキ様。あれだけ奇麗に割れるなんて……\n今年の祭りも大成功間違いなしだな！=Như mong đợi từ phu nhân Satsuki. Nàng tách nó gọn gàng quá... Lễ hội năm nay chắc chắn sẽ thành công rực rỡ!
-はっけよい……のこったのこったのこったのこった！=Hakkeyoi... nokotta, nokotta, nokotta! ( TLNote: Khẩu hiệu của trọng tài sumo )
+はっけよい……のこったのこったのこったのこった！=Hakkeyoi... nokotta, nokotta, nokotta!
 おお、飛ばされたぞ！\n屋根よりも高い！=ÔI! NẸNG BẬT THÊU RỒI! Cao hơn cả mái nhà!
 今年の決まり手はつかみ投げかぁ！\n相変わらずサツキ様の豪快な相撲は魅せてくれるぜ！=Đòn chiến thắng năm nay lại là một cú ném ôm! Như thường lệ, những động tác sumo ngoạn mục của phu nhân Satsuki đã chinh phục toàn bộ khán giả!
 騎士公よ。\nメシ食ったか？　食わねぇとバテるぞ。\n俺と手前じゃ、体のつくりが違ぇんだ。=Knight nhỏ, ăn cơm chưa? Bỏ bữa sẽ hết hơi. Cơ thể chúng ta khác nhau mà.
@@ -177,7 +177,7 @@ Chapter 3
 ──……暗ぇな。\nジオ・ニヴルヘルの空は。=...Tối đen như thường lệ. Trời của Gio Nivlhel vẫn vậy.
 おかしなもんだ。\n生まれ故郷だってのにな。=Thật kỳ lạ. Sinh ra ở đây, mà vẫn cảm thấy xa lạ.
 俺のは急ぎの用ってワケでもねェ。\nひとまず休むか、騎士公。=Việc này không gấp. Chúng ta nghỉ ngơi đã, thằng Hiệp Sĩ nhãi.
-……どってことねェよ。\nリザ公の矢なんざ、かすり傷みてぇなモンだしな。=...Không có gì lớn lao. Mũi tên của Nữ Tước Lisa chỉ là vết thương ngoài da.
+……どってことねェよ。\nリザ公の矢なんざ、かすり傷みてぇなモンだしな。=...Không có gì lớn lao. Mũi tên của Nữ Tước Liza chỉ là vết thương ngoài da.
 サツキ様！\nお帰り早々すいやせんが、ご報告がございまして……=Tiểu thư Satsuki! Xin lỗi vì xông vào ngay sau khi ngài về, nhưng có báo cáo...!
 聞かせろ。=Nói chuyện.
 夜叉峠の麓にあるゾンビの村が、\n流れ着いたモンスターの群れに襲われているとの報せが。\n大至急救援が欲しいと。=Chúng ta nhận được tin tức rằng một ngôi làng zombie dưới chân Đèo Yasha đang bị một đàn quái vật trôi dạt tấn công. Họ đang kêu cứu khẩn cấp.
@@ -218,7 +218,7 @@ Chapter 3
 ……でも、サツキ様の様子、ちょっとおかしくないかしら？\nいつもの動きじゃないわ。\nときどき、ケガをかばうみたいな動きが……=...Nhưng không phải Lady Satsuki hành động hơi lạ sao? Cô ấy không như bình thường. Có cảm giác như cô ấy đang di chuyển để che giấu vài vết thương...
 ──チッ。\n骨だけに、骨がある──……寒ぃな。グレ公かってんだ。=...Tch. Mấy chiếc xương này có xương sống thật đấy... Heh. Đùa tệ thật. Tôi đang biến thành Duchess Gre rồi.
 グレ公といや。\nこないだ奴からもらった肩の傷が、開いちまったか。\n他にも──=Nói đến Duchess Gre... Có vẻ vết thương vai cô ấy cho tôi lúc trước đã tái phát. Và không chỉ vậy --
-ヤトガミに斬られた刀傷と、氷の竜の嬢ちゃんにもらった凍傷。\nついでに、リザ公に開けられた胸の穴──=Những vết thương do Yatogami gây ra và cơn giá băng mà con rồng băng kia khiến cơ thể tôi phải chịu đựng. Hơn nữa, lỗ thủng trên ngực tôi nhờ công Duchess Lisa...
+ヤトガミに斬られた刀傷と、氷の竜の嬢ちゃんにもらった凍傷。\nついでに、リザ公に開けられた胸の穴──=Những vết thương do Yatogami gây ra và cơn giá băng mà con rồng băng kia khiến cơ thể tôi phải chịu đựng. Hơn nữa, lỗ thủng trên ngực tôi nhờ công Duchess Liza...
 ──ハッ……=Hah...
 一昨日きやがれ、ってんだ……！！=Các người lẽ ra nên xuất hiện sớm hơn hai ngày, mẹ kiếp...!!
 ──浅ェか……！=Quá nông...!

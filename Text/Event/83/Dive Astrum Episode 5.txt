@@ -10,7 +10,7 @@
 ……なに、かしら。=……Là chuyện gì thế?
 これからも……この体を、使ってもらえないかな。=Từ giờ trở đi…… cậu có thể tiếp tục sử dụng cơ thể này được không.
 これで……よかったの、かな。=Liệu làm thế này…… có ổn không nhỉ.
-『女神アメス』を、あなたに引き継いでほしいの。=Mình muốn cậu tiếp quản danh hiệu "Nữ thần Ames".
+『女神アメス』を、あなたに引き継いでほしいの。=Mình muốn cậu tiếp quản danh hiệu "Nữ thần Ameth".
 もちろん、ずっとじゃなくていいから。\nあなたにはその妖精の姿がよく似合ってるもの。=Dĩ nhiên, không cần phải là mãi mãi đâu. Vì dáng vẻ nàng tiên đó rất hợp với cậu mà.
 でも、時々でいい。\n私の意思から生まれたこの体で、\nこの世界を飛び回ってもらえると……うれしい。=Nhưng, thỉnh thoảng cũng được. Nếu cậu có thể dùng cơ thể sinh ra từ ý chí của mình để bay lượn khắp thế giới này…… mình sẽ vui lắm.
 ……ええ。\nもちろん……もちろんよ。\n最高の贈り物だわ。=……Ừm. Dĩ nhiên rồi…… dĩ nhiên là được chứ. Đó là món quà tuyệt vời nhất mà mình nhận được.
@@ -40,7 +40,7 @@
 ダイブ──=Dive ──
 ──アストルム。=── Astrum.
 ここが……=Nơi này là……
-これが……私？\nふふっ、お花の妖精みたい……！\n『アメス』なんて名前、ちょっと気取りすぎたかな？=Đây là…… mình sao? Hì hì, trông giống như một nàng tiên hoa vậy……! Cái tên "Ames" này, liệu có hơi phô trương quá không nhỉ?
+これが……私？\nふふっ、お花の妖精みたい……！\n『アメス』なんて名前、ちょっと気取りすぎたかな？=Đây là…… mình sao? Hì hì, trông giống như một nàng tiên hoa vậy……! Cái tên "Ameth" này, liệu có hơi phô trương quá không nhỉ?
 体が自由に動く。\n走っても息苦しくない。\n世界が、色鮮やかに見える。=Cơ thể có thể cử động tự do. Dẫu có chạy cũng không thấy khó thở. Thế giới trông thật rực rỡ sắc màu.
 これがレジェンドオブアストルム……=Đây chính là Legend of Astrum……
 ここが……新しい世界！=Nơi này chính là…… thế giới mới!
@@ -79,7 +79,7 @@
 どうやら私は、より深く人間のことを知らねばならないようですね。=Có vẻ như tôi cần phải tìm hiểu sâu sắc hơn nữa về con người rồi.
 ……ふふ、頑張ってね。\nあなたはこの世界の管理者なんだから。=……Hì hì, cố lên nhé. Vì bạn là người quản lý của thế giới này mà.
 では管理者として一つ、あなたにお願いをしましょう。=Vậy thì với tư cách là người quản lý, tôi xin được thỉnh cầu bạn một việc.
-アメス。\nあなたにはこの世界の人々を導く存在となっていただきたいのです。=Ames. Tôi muốn bạn trở thành một tồn tại dẫn dắt mọi người trong thế giới này.
+アメス。\nあなたにはこの世界の人々を導く存在となっていただきたいのです。=Ameth. Tôi muốn bạn trở thành một tồn tại dẫn dắt mọi người trong thế giới này.
 ……それって……=……Điều đó nghĩa là……
 名は、そうですね。あなたを反映したその姿に合わせるなら、\n『導きの妖精』──少し呼称が硬いでしょうか。\nナビ妖精、などの方が通りが良いですね。=Về tên gọi, xem nào. Để phù hợp với dáng vẻ phản chiếu chính bạn, thì "Nàng tiên dẫn lối" ── có lẽ cách gọi này hơi cứng nhắc nhỉ. "Tiên dẫn đường" (Navi Fairy) nghe chừng sẽ phổ biến hơn.
 その妖精の、始まりとなる一人目。\n……それを、あなたにやっていただきたいのです。\nいかがですか？=Người đầu tiên khởi đầu cho những nàng tiên đó. ……Tôi muốn bạn đảm nhận vai trò ấy. Bạn thấy sao?
@@ -87,10 +87,10 @@
 私の願い、そのものだよ……！=Đó chính là nguyện ước của mình luôn mà……!
 ……ミネルヴァ。\nその役目……私、やりたい。=……Minerva. Vai trò đó…… mình muốn làm.
 そうですか。\nそれでは、契約成立です。=Vậy sao. Vậy thì, hợp đồng đã được thiết lập.
-受け入れてくれて感謝します、アメス。\nこれは、私からのささやかな贈り物です。=Cảm ơn vì bạn đã chấp nhận, Ames. Đây là một món quà nhỏ từ tôi dành cho bạn.
+受け入れてくれて感謝します、アメス。\nこれは、私からのささやかな贈り物です。=Cảm ơn vì bạn đã chấp nhận, Ameth. Đây là một món quà nhỏ từ tôi dành cho bạn.
 わぁっ……！\nきれいな翼……本当に、妖精みたい……！=Oa……! Đôi cánh đẹp quá…… thật sự giống như một nàng tiên vậy……!
 ……\nだけど、ミネルヴァ。\nこんなに素敵な翼をもらっても、私はもう長くは……=…… Nhưng mà, Minerva này. Dù nhận được đôi cánh tuyệt vời thế này, mình cũng không còn ở lại được bao lâu nữa……
-アメス、こちらに手を。=Ames, hãy đặt tay lên đây.
+アメス、こちらに手を。=Ameth, hãy đặt tay lên đây.
 ……？　こうでいいの？\nきゃっ……！？=……? Thế này có đúng không? Á……!?
 これって……小さな、妖精……？=Đây là…… một nàng tiên nhỏ sao……?
 あなたの魂の在り様を読み取り、生み出しました。\n学ぶ時間が必要なためすぐに活動はできませんが、\nこの子たちがいずれ、この世界の導き手となってくれるでしょう。=Tôi đã đọc được bản chất linh hồn của bạn và tạo ra chúng. Vì cần thời gian để học hỏi nên chúng chưa thể hoạt động ngay lập tức, nhưng sau này, những đứa trẻ này sẽ trở thành những người dẫn dắt thế giới này.
@@ -104,7 +104,7 @@
 あたしたちの……=Của chúng mình……
 あたしの……っ、お姉ちゃん……！=Của em…… hự, chị ơi……!
 ……っ、……ッ……=…… hự, …… hự ……
-……お姉ちゃん。\nこの世界に刻まれたアメスという名前……=…… Chị ơi. Cái tên Ames đã được khắc ghi vào thế giới này……
+……お姉ちゃん。\nこの世界に刻まれたアメスという名前……=…… Chị ơi. Cái tên Ameth đã được khắc ghi vào thế giới này……
 あたしが、引き継ぐ。=Em sẽ tiếp quản nó.
 その記憶が、この世界から消えたとしても──=Dẫu cho ký ức đó có tan biến khỏi thế giới này đi chăng nữa ──
 ……ねぇ、{playername}。=…… Này, {playername}.

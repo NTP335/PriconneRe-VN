@@ -1,7 +1,7 @@
 vsアラクネ、反撃開始！=VS Arachne, Cuộc Phản công Bắt đầu!
-プリンセス会議の最中、突如襲撃してきたレディ・アラクネとその配下たち。アラクネの傍には氷像に閉じ込められたシェフィの魂があった。大切な仲間を取り戻すため{playername}たちの反撃が始まる！=Trong Hội nghị Công chúa, Lady Arachne và tay sai của bà đột ngột tấn công. Bên cạnh Arachne là linh hồn của Shefi, bị mắc kẹt trong một bức tượng băng. Để giành lại người bạn quý giá, {playername} và những người khác bắt đầu cuộc phản công của họ!
+プリンセス会議の最中、突如襲撃してきたレディ・アラクネとその配下たち。アラクネの傍には氷像に閉じ込められたシェフィの魂があった。大切な仲間を取り戻すため{playername}たちの反撃が始まる！=Trong Hội nghị Công chúa, Lady Arachne và tay sai của bà đột ngột tấn công. Bên cạnh Arachne là linh hồn của Sheffy, bị mắc kẹt trong một bức tượng băng. Để giành lại người bạn quý giá, {playername} và những người khác bắt đầu cuộc phản công của họ!
 『これまでのプリンセスコネクト！　Re:Dive！』=“Trước đó trong Princess Connect! Re:Dive!”
-……改めまして。\n僭越ながら、今回の予告を務めさせていただく\n【アルターメイデン】のギルドマスター、リリと申します。=…Hãy để tôi giới thiệu bản thân một lần nữa. Tôi là Riri, Guild Master của Alter Maiden, và có vinh dự được kể lại bản xem trước hôm nay.
+……改めまして。\n僭越ながら、今回の予告を務めさせていただく\n【アルターメイデン】のギルドマスター、リリと申します。=…Hãy để tôi giới thiệu bản thân một lần nữa. Tôi là Lily, Guild Master của Alter Maiden, và có vinh dự được kể lại bản xem trước hôm nay.
 クリアです！\nよろしくお願いします、お兄さん……♪\nそしてー？=Tôi là Quria!\nRất vui được gặp cậu, anh trai…♪ Và?
 （もぐもぐ）\nにくまん。うまし。\nプレシア。です。=(*nhai* *nhai*)\nBánh bao thịt. Ngon.\nTôi là Precia.
 ……過去に犯してしまった、罪を償うため。\nロストしてしまった方々をお助けするために、わたくしたちは\n【美食殿】の皆様と、『裏世界』の旅を続けておりました。=…Để chuộc lỗi cho những tội lỗi chúng tôi đã phạm trong quá khứ. Để giúp đỡ những người đã bị lạc, chúng tôi đã du hành qua “Các Thế giới Khác” cùng với các thành viên của Gourmet Guild.

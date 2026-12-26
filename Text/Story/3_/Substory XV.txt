@@ -1,5 +1,5 @@
 プリンセス・バスタイム=Princess Bathtime
-マホとカオリは、リンドとヴルムから依頼を受け\n『ジオ・テオゴニア』の平原にて魔物退治にいそしんでいた。=Maho và Kaori nhận yêu cầu từ Lind và Vrum, và đang bận rộn với việc dẹp yên quái vật trên đồng bằng Gio Teogonia.
+マホとカオリは、リンドとヴルムから依頼を受け\n『ジオ・テオゴニア』の平原にて魔物退治にいそしんでいた。=Maho và Kaori nhận yêu cầu từ Lind và Wyrm, và đang bận rộn với việc dẹp yên quái vật trên đồng bằng Gio Teogonia.
 ──てやああぁぁっ！！=──Têeeee!!
 みらくるまほりん、くるりんぱ～☆=Phép lạ Mahorin, Kururinpa~☆
 よ～し、川辺に集まってた魔物は\n一通り退治できたね～！=Tốt lắm! Chúng ta đã xử lý được bọn quái vật tụ tập bên bờ sông!
@@ -55,9 +55,9 @@
 遠慮なんていらないさ～！\n材料とかはいろいろ持ってきてるし、キッチン借りるね～！=Đừng khiêm tốn~! Em đã mang theo nhiều nguyên liệu, vậy cho em mượn bếp nhé~?
 颯爽と行ってしまいました……\nカオリは、とてもおおらかで朗らかな方ですね。\nまるで太陽のように。=Cô ấy đi nhanh thật... Kaori trông vui vẻ và năng động quá, gần như như mặt trời vậy.
 ふふふっ、そうやろ～♪\nいつもうちに元気をくれる、大切な仲間なんよ～=Hehe, phải không~♪ Cô ấy là một người bạn quý giá luôn mang lại năng lượng cho em~
-もうっ……！　ヴルムってば、また掃除をサボろうとして！\nライラエルさまの従者として、しっかりその自覚を持って……！=Thật sự... Vrum, lại đang cố trốn việc dọn dẹp nữa rồi! Là người hầu của Lailael-sama, cậu phải chăm chỉ...!
+もうっ……！　ヴルムってば、また掃除をサボろうとして！\nライラエルさまの従者として、しっかりその自覚を持って……！=Thật sự... Wyrm, lại đang cố trốn việc dọn dẹp nữa rồi! Là người hầu của Lailael-sama, cậu phải chăm chỉ...!
 ……はぁ。\nったく、姉貴はうるさいんだから……\n……？=...Haa. Thật sự, chị chuyên môn quá... ...?
-あーっ！　リンド、ヴルム～！\nちょうど良かったさ～！　キッチンってどこね～？=À! Lind, Vrum~! Đúng lúc quá~! Bếp ở đâu~?
+あーっ！　リンド、ヴルム～！\nちょうど良かったさ～！　キッチンってどこね～？=À! Lind, Wyrm~! Đúng lúc quá~! Bếp ở đâu~?
 キッチンなら向こうですけど……\n何かご用ですか？=Bếp ở bên kia... Cậu cần gì không?
 お姫様に私の故郷の料理を食べてほしいと思って！\nチャンプルーっていう炒め料理さ～っ！=Em muốn công chúa thử món ăn quê hương của em! Đó là một món xào gọi là champuru~!
 チャンプルー？\n聞いたこともない料理ですけど……=Champuru? Tôi chưa từng nghe về món đó...
@@ -65,7 +65,7 @@
 ……ふ～ん……=...Ừm...
 ──カオリさん、でしたっけ。\nよければ料理してるとこ、見せてもらっていいですか。=──Là Kaori-san ư? Tôi có thể xem cậu nấu ăn được không?
 もちろん、いいに決まってるさ～！\n気になるなら、作り方とかも教えてあげるよ～=Tất nhiên rồi, hoàn toàn được~! Nếu cậu quan tâm, em có thể cho cậu xem cách làm nữa~
-ちょっとヴルム？\nそんなこといきなり頼んでも、迷惑でしょっ。=Khoan đã, Vrum? Đột ngột hỏi chuyện như vậy, có phiền không?
+ちょっとヴルム？\nそんなこといきなり頼んでも、迷惑でしょっ。=Khoan đã, Wyrm? Đột ngột hỏi chuyện như vậy, có phiền không?
 いやいや、これも勉強ですって。\n異世界の料理を見る機会なんてなかなかないし。\nメイドのお仕事にも役立つんじゃない？　姉さん。=Không, không, đây là cơ hội để học hỏi. Hiếm có khi thấy đồ ăn từ thế giới khác. Có thể hữu ích cho công việc hầu gái, cậu nghĩ sao? Chị.
 そうだよ～\n初めて立つキッチンだし、見ててくれたら私も安心さ～\nリンドも、興味あったら見てってね～=Đúng rồi~ Vì đây là lần đầu em vào bếp này, em sẽ thoải mái hơn nếu có cậu xem~ Lind, cậu cũng được mời tham gia nữa~
 た、確かにそうですね……\nわかりました、ぜひお手伝いさせてください！=Thật vậy, có lý đấy... Vậy, hãy để tôi giúp đỡ!
@@ -93,7 +93,7 @@
 あっ、二人ともお風呂上がった？\nちょうど今、料理ができたところさ～！=À, hai cậu đã tắm xong rồi à? Vừa nãy, đồ ăn đã sẵn sàng~!
 まあ、それがあなたの故郷の……\n見たこともない素材が使われていますが……=Ồ, đó là ẩm thực quê hương của cậu... Sử dụng nguyên liệu tôi chưa từng thấy...
 ゴーヤーっぽいものとか、豆腐とかを炒めて作ったよ～\nこれがチャンプルーさ～！=Em làm bằng cách xào những thứ trông giống goya và đậu phụ~ Đây là champuru!
-カオリさんに教わりながら、\n野菜などの下ごしらえを手伝わせていただきました。\n……ヴルムはなにもしてないけど……=Tôi đã giúp chuẩn bị rau củ và các nguyên liệu khác dưới sự hướng dẫn của Kaori. ...Vrum thì không làm gì cả...
+カオリさんに教わりながら、\n野菜などの下ごしらえを手伝わせていただきました。\n……ヴルムはなにもしてないけど……=Tôi đã giúp chuẩn bị rau củ và các nguyên liệu khác dưới sự hướng dẫn của Kaori. ...Wyrm thì không làm gì cả...
 や、ちゃんとしたし。\nお皿出したりとか。=Tôi cũng vậy! Tôi bày đĩa và mấy thứ đó.
 ふふっ、わたしの従者がお世話になったようですね。\nそれでは、早速いただきます♪　あむっ……=Hehe, dường như người hầu của tôi đã giúp đỡ một chút. Vậy, thôi nào ăn thôi♪ Ôm...
 ──んんんんっ！？=──Ồ...!?
@@ -103,7 +103,7 @@
 あ、分かった？　実は、ちょっぴり隠し味もいれたさ～！\n故郷のピリ辛調味料、食欲が出るよ～♪=À, cậu có để ý sao? Thực ra, em đã thêm một chút nguyên liệu bí mật~ Đồ gia vị cay từ quê hương của em, nó sẽ kích thích vị giác~♪
 その料理、私もいただきます！\n……んんっ、少し苦いですけど……=Em cũng xin một chút! ...Ưm, hơi đắng một chút, nhưng...
 ピリ辛ってかんじですね。\nこっちでは、あんまり味わえない刺激かもです。=Nó có một vị cay nhẹ đặc biệt. Một hương vị độc đáo không thường thấy ở đây.
-……こ、これほどまでに辛い料理だというのに……\nマホ姫も、ヴルムたちも平然と……？=...Nghĩ đến việc đây lại là một món ăn cay như vậy... Maho và Vrum ăn một cách bình thản đến thế...?
+……こ、これほどまでに辛い料理だというのに……\nマホ姫も、ヴルムたちも平然と……？=...Nghĩ đến việc đây lại là một món ăn cay như vậy... Maho và Wyrm ăn một cách bình thản đến thế...?
 あれっ！？　もしかしてねーねー、辛いのダメな人？\nごめんね、作り直してくるさ～！=Ồ!? Có phải Ne-ne không quen ăn đồ cay không? Xin lỗi, để em làm lại nhé~!
 い、いえ！　大切な客人が作ってくれた料理を、\n国主たるわたしが残すなどという無礼を働くわけには……！=Không! Làm sao ta, chủ nhân của đất nước này, lại có thể phạm phải sự thiếu lịch sự là để lại một món ăn do một vị khách quý nấu chưa ăn hết...?
 ライラエルはん、無理はせん方が……=Lailael, cậu không cần phải cố gắng quá sức...

@@ -8,7 +8,7 @@ Chapter Names
 
 Chapter 1
 へんふし騒動から数日後──\nキョウカは平和な日常生活に戻るべく、\n家で勉強をしていた。=Vài ngày sau vụ náo loạn "kẻ biến thái đáng nghi"── Kyouka đang học bài ở nhà để quay lại nhịp sống bình thường yên ả.
-溜まってた宿題も片付けたし、あとはドリルを終わらせて……と。\nジオ・ニヴルヘルに行ってた間、全然家で勉強できなかったから\n早くいつもの調子に戻さなくちゃ。=Bài tập tồn đọng mình cũng đã dọn dẹp xong rồi, giờ chỉ cần làm nốt đống bài ôn tập này nữa là…… Trong lúc ở Geo Niflhell mình hoàn toàn không thể học hành gì được, nên phải nhanh chóng lấy lại phong độ thường ngày thôi.
+溜まってた宿題も片付けたし、あとはドリルを終わらせて……と。\nジオ・ニヴルヘルに行ってた間、全然家で勉強できなかったから\n早くいつもの調子に戻さなくちゃ。=Bài tập tồn đọng mình cũng đã dọn dẹp xong rồi, giờ chỉ cần làm nốt đống bài ôn tập này nữa là…… Trong lúc ở Gio Nivlhel mình hoàn toàn không thể học hành gì được, nên phải nhanh chóng lấy lại phong độ thường ngày thôi.
 お～い、キョウカ～！=Ơi, Kyouka ơi~!
 キョウカちゃん、遊びにきたよ～♪=Kyouka-chan, tụi mình đến chơi nè~♪
 ミソギ、ミミ！？\nもう、今日は勉強をがんばらなくちゃいけないから、\nお友達とは遊べないってお母さんにも言ってたのに……=Misogi, Mimi!? Trời ạ, hôm nay mình đã bảo với mẹ là phải tập trung học bài nên không thể đi chơi với các bạn rồi mà……
@@ -60,7 +60,7 @@ Chapter 1
 わたくしたちも、おいとましますわね。=Bọn tôi cũng xin phép ra về đây ạ.
 キョウカちゃん、お勉強頑張ってね～♪　ですわ。=Kyouka-chan, cố gắng học tập nhé~ ♪ Thế nhé ạ.
 みんな、まだお嬢様が抜けきってない……\n今日は誘ってくれてありがとう、またね！=Mọi người vẫn chưa thoát vai tiểu thư được nữa…… Cảm ơn mọi người vì hôm nay đã rủ mình nhé, chào tạm biệt!
-私たちも、そろそろこの世を去りましょうか。\nではなく、ジオ・ニヴルヘルに戻りましょうか。ルルィ。=Chúng ta cũng chuẩn bị từ giã cõi đời này thôi nhỉ. À không, chuẩn bị quay về Geo Niflhell thôi nào, Lului.
+私たちも、そろそろこの世を去りましょうか。\nではなく、ジオ・ニヴルヘルに戻りましょうか。ルルィ。=Chúng ta cũng chuẩn bị từ giã cõi đời này thôi nhỉ. À không, chuẩn bị quay về Gio Nivlhel thôi nào, Lului.
 はいでしゅ！\n……あっ！　その前に……\nキョウカしゃんと騎士しゃんは、もうキしゅは済ませまちたか？=Vâng ạ! ……A! Trước đó…… Kyouka-shan với Hiệp sĩ-shan đã "hun" nhau chưa ạ?
 えっ！？！？　キ、キキキスだなんてっ……\nいきなりなに言ってるんですかルルィちゃん！\n……まだですけど……=Hả!? Kh-Kh-Hôn hít gì chứ…… Tự nhiên em nói gì vậy Lului-chan! ……Vẫn chưa làm chuyện đó đâu……
 そうなんでしゅか？\nこちらの世界には、誓いのキしゅという風習があると\n姫姉しゃまのご本にあったのでしゅが……=Thế ạ? Trong sách của chị Công chúa có viết là ở thế giới này có phong tục gọi là "nụ hôn thề nguyện" mà……
@@ -101,7 +101,7 @@ Player Prompts
 これが、僕とキョウカちゃんの絆？=Đây chính là sợi dây liên kết giữa anh và Kyouka-chan sao?
 
 Chapter 2
-{playername}と魔力の鎖で繋がれてしまったキョウカ。\n一行はジオ・ニヴルヘルで解決策を探る。=Kyouka đã bị xích cùng với {playername} bởi một sợi xích ma thuật. Cả nhóm đang tìm kiếm giải pháp tại Geo Niflhell.
+{playername}と魔力の鎖で繋がれてしまったキョウカ。\n一行はジオ・ニヴルヘルで解決策を探る。=Kyouka đã bị xích cùng với {playername} bởi một sợi xích ma thuật. Cả nhóm đang tìm kiếm giải pháp tại Gio Nivlhel.
 で、いかがですお嬢様。\n鎖の具合は？=Vậy, tiểu thư thấy sao ạ? Tình trạng sợi xích thế nào rồi?
 雑談感覚で聞かないでください。\n鎖に繋がれてるんだから、もちろん不便に決まってますよ。\nちょっと動くにしたって、息を合わせないといけませんし。=Đừng có hỏi với cái giọng như đang tán gẫu thế chứ. Đã bị xích lại thế này thì đương nhiên là bất tiện rồi. Chỉ cần cử động một chút thôi cũng phải phối hợp nhịp nhàng với nhau nữa.
 幸い、鎖の長さもそれなりにあるので、お互いのこう……\n尊厳的な部分は何とか……守られてはいますけど。=May mắn là sợi xích cũng có độ dài nhất định, nên cái gọi là…… lòng tự trọng của cả hai vẫn…… được bảo vệ phần nào.
@@ -143,7 +143,7 @@ Chapter 2
 ありがとうございます。\nわたくしが一番信頼している者なのですわ。\nこの鎖のように強い絆で結ばれているのです、おほほほほ♪=Cảm ơn bạn. Anh ấy là người mà tôi tin tưởng nhất. Tụi tôi được gắn kết bởi một sợi dây liên kết bền chặt như sợi xích này vậy, hô hô hô hô ♪
 まあ素敵。末永くお幸せにね。\nへんたいふしんしゃなんて言ってごめんなさい。\nその鎖、ずっと解けないといいわね。=Chà, thật tuyệt vời. Chúc hai người mãi hạnh phúc nhé. Xin lỗi vì đã gọi hai người là biến thái. Hy vọng sợi xích đó sẽ không bao giờ đứt.
 情報は得られませんでしたが、へんふし扱いは回避できましたわね。\n気を取り直して、次へ参りますわよ！=Tuy không thu thập được thông tin gì nhưng ít ra cũng tránh được việc bị coi là biến thái rồi. Vực lại tinh thần và đi tìm người tiếp theo thôi nào!
-まあっ、それじゃあこの執事がお嬢様にお願いして鎖を！？\n噂通りのへんふしだわっ！\nこのジオ・ニヴルヘルでは関係ないと思っていたのに！=Trời đất, vậy là anh quản gia này đã nài nỉ tiểu thư để được xích lại sao!? Đúng là kẻ biến thái như lời đồn rồi! Cứ tưởng ở Geo Niflhell này thì không liên quan gì chứ!
+まあっ、それじゃあこの執事がお嬢様にお願いして鎖を！？\n噂通りのへんふしだわっ！\nこのジオ・ニヴルヘルでは関係ないと思っていたのに！=Trời đất, vậy là anh quản gia này đã nài nỉ tiểu thư để được xích lại sao!? Đúng là kẻ biến thái như lời đồn rồi! Cứ tưởng ở Gio Nivlhel này thì không liên quan gì chứ!
 みなさん、お気をつけてくださいまし！\nここにへんふしが、へんふしがいるわよ！=Mọi người ơi, hãy cẩn thận! Ở đây có kẻ biến thái, có kẻ biến thái này!
 ああ……行っちゃいました。\nけど、その「趣味です」っていうのは\nやめたほうがいいと思いますわ。=Aaa…… đi mất rồi. Nhưng mà, em nghĩ anh nên bỏ cái kiểu nói "đó là sở thích" đi thì hơn.
 なにぃ！　魔力の鎖だとぉ！？　冗談じゃねぇ、馬鹿にしやがって！\nお前たち、へんたいふしんしゃだな！！=Cái gì! Xích ma lực á!? Đừng có đùa, định giỡn mặt ta hả! Bọn bay chắc chắn là quân biến thái đáng nghi rồi!!
@@ -259,7 +259,7 @@ Chapter 3
 よいしょ、よいしょ……っと。\nふふっ、ドレスが泥だらけになっちゃう。\nミソギに大笑いされちゃいそう。=Hầy, hầy…… xong rồi. Hì hì, váy của em lấm lem bùn đất hết rồi. Thế này mà để Misogi thấy chắc cậu ấy sẽ cười nhạo em dữ lắm đây.
 あのね、へんたいふしんしゃさん。絶対こっちを見ないで\n聞いてください。……この前、お勉強してた時に、\n外で遊んだほうがいいって背中を押してくれたこと。=Này nhé, anh biến thái. Anh tuyệt đối không được nhìn qua đây mà hãy nghe em nói này. ……Cái hôm em đang học bài ấy, anh đã cổ vũ và bảo em nên ra ngoài chơi cho thoải mái.
 私すごくうれしかったです。\n勉強を手伝いに来たって言ってたけど、\nちゃんと私の気持ちも考えてくれてたんだ、って。=Lúc đó em đã thấy rất vui. Anh nói là đến để phụ em học bài, nhưng hóa ra anh cũng rất quan tâm đến tâm trạng của em nữa.
-ジオ・ニヴルヘルで聞き込みをした時も、\n疲れてる私のこと、運んでくれましたよね。=Cả lúc đi thu thập thông tin ở Geo Niflhell, anh cũng đã bế em khi thấy em mệt, đúng không?
+ジオ・ニヴルヘルで聞き込みをした時も、\n疲れてる私のこと、運んでくれましたよね。=Cả lúc đi thu thập thông tin ở Gio Nivlhel, anh cũng đã bế em khi thấy em mệt, đúng không?
 そんなふうに私のこと、いつも気を遣ってくれてるって、\nちゃんと知ってます、私。=Em biết rất rõ là anh lúc nào cũng chu đáo và quan tâm đến em như thế.
 みんな、この鎖を外すために、\n一生懸命がんばってくれてることも。=Em cũng biết mọi người đều đang cố gắng hết sức để giúp em tháo bỏ sợi xích này nữa.
 なのに……私だけ、なんにもできなくて。\nあなたに不便な思いをさせて。\nごめんなさい。=Vậy mà…… chỉ có mỗi em là chẳng làm được gì cả. Còn làm cho anh thấy bất tiện nữa. Em xin lỗi anh nhé.
@@ -271,7 +271,7 @@ Chapter 3
 えっ？　今からですか！？=Hả? Ngay bây giờ luôn ạ!?
 ……はい。\n行きましょう、へんたいふしんしゃさん。=……Vâng. Mình đi thôi, anh biến thái đáng nghi.
 もし、この鎖が私の願望、なんだとしても……\n本当はこんなの、よくないですから。=Dù cho sợi xích này có là ước nguyện của em đi chăng nữa…… thì thật sự như thế này là không tốt chút nào đâu.
-こうして、再び二人はジオ・ニヴルヘルへ向かったのだった。=Cứ như vậy, cả hai lại một lần nữa hướng về Geo Niflhell.
+こうして、再び二人はジオ・ニヴルヘルへ向かったのだった。=Cứ như vậy, cả hai lại một lần nữa hướng về Gio Nivlhel.
 
 Player Prompts
 キョウカちゃんは偉いね。=Kyouka-chan giỏi quá nè.
@@ -283,7 +283,7 @@ Player Prompts
 これは僕たちの絆の証です。=Đây là minh chứng cho sợi dây liên kết của chúng ta.
 君が悲しい顔をするのは嫌だから。=Vì anh không muốn nhìn thấy khuôn mặt buồn bã của em đâu.
 この鎖、僕は困ったりしてないけど……=Sợi xích này không làm anh thấy phiền lòng, nhưng mà……
-やっぱり、ジオ・ニヴルヘルに行こう。=Quả nhiên là mình nên quay lại Geo Niflhell thôi.
+やっぱり、ジオ・ニヴルヘルに行こう。=Quả nhiên là mình nên quay lại Gio Nivlhel thôi.
 そんなに僕、ふらふらしてる……？=Anh hay đi lang thang đến mức đó sao……?
 追いかけよう！　森で一人なのは危ない。=Đuổi theo thôi! Để chị ấy một mình trong rừng là nguy hiểm lắm.
 
@@ -291,7 +291,7 @@ New Titlecard
 貴族の女の子=Cô bé quý tộc
 
 Chapter 4
-鎖を消す方法を探すため、再びジオ・ニヴルヘルにやってきた\n{playername}たち。\n巨鯨城の客間で──={playername} và Kyouka đã quay trở lại Geo Niflhell để tìm cách xóa bỏ sợi xích. Tại phòng khách của Thành Cự Kình...
+鎖を消す方法を探すため、再びジオ・ニヴルヘルにやってきた\n{playername}たち。\n巨鯨城の客間で──={playername} và Kyouka đã quay trở lại Gio Nivlhel để tìm cách xóa bỏ sợi xích. Tại phòng khách của Thành Cự Kình...
 …………寝ちゃってる。=…………Anh ấy ngủ thiếp đi rồi.
 はあ……\nどうしたらいいんだろう、私。=Phù…… mình nên làm gì bây giờ đây.
 この人は、このままでもいいよ、って言ってくれたけど。\nそんなの本当は、よくないもの。=Anh ấy nói rằng cứ để thế này cũng không sao, nhưng…… thực sự như vậy là không tốt chút nào.

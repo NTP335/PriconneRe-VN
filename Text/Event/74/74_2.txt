@@ -1,5 +1,5 @@
 リュウジの過去=Quá Khứ Của Ryuuji
-真面目に仕事をこなしているリュウジだが、元ギャングである\n彼に村人たちは冷たかった。{playername}たちも両者の関係を気に\nかけていたが、スズメのドジでそれどころではなくなるのだっ\nた。=Cựu thành viên băng đảng Ryuji đang làm việc chăm chỉ, nhưng người dân làng tỏ ra lạnh nhạt với anh ta. {playername} và bạn bè cũng lo lắng về mối quan hệ giữa họ, nhưng do sự vụng về của Suzume, vấn đề đó không còn là mối bận tâm nữa.
+真面目に仕事をこなしているリュウジだが、元ギャングである\n彼に村人たちは冷たかった。{playername}たちも両者の関係を気に\nかけていたが、スズメのドジでそれどころではなくなるのだっ\nた。=Cựu thành viên băng đảng Ryuuji đang làm việc chăm chỉ, nhưng người dân làng tỏ ra lạnh nhạt với anh ta. {playername} và bạn bè cũng lo lắng về mối quan hệ giữa họ, nhưng do sự vụng về của Suzume, vấn đề đó không còn là mối bận tâm nữa.
 花祭りの衣装に袖を通したスズメとキョウカ。\n準備万端で、新しい作業者も紹介してもらったのだが、\nその人物は衝撃的（？）な格好なのだった……=Suzume và Kyouka mặc trang phục cho Lễ Hội Hoa.\nMọi thứ đã sẵn sàng và họ được giới thiệu với một công nhân mới,\nnhưng người đó lại mặc một bộ trang phục gây sốc (?)...
 えっ、村長さんの指示なんですか？\n一体どういった理由で……？=Khoan, đó là lệnh của trưởng làng? \nNhưng tại sao...?
 人間に決まってんだろ！\n言っておくがな、好き好んでこんな格好をしてるわけじゃねぇ！\nじじぃに命じられて、仕方なくやってるんだ！=Tất nhiên tôi là người!\nĐể cô biết, tôi không mặc như vậy vì muốn!\nTôi làm vì miễn cưỡng vì lão già ra lệnh cho tôi!

@@ -18,7 +18,7 @@ Chapter 1
 きゃーっ！　言っちゃったーっ！\nついに{playername}くんの目の前で、\n交際宣言しちゃったわーっ！=Kyaaa! Tớ nói ra rồi! Tớ thực sự tuyên bố chính thức... ngay trước mặt {playername}-kun!
 聞いてないっ！？=CẬU KHÔNG NGHE THẤY ĐÚNG KHÔNG?!
 もうっ、鈍感なんだから。\n……そういうとこも好きだけど。=Thôi đi, cậu thật ngây thơ... Dù tớ không ghét điểm đó của cậu.
-ふふっ。甘酸っぱいねぇ。\nルイちゃん、キラキラしてて羨ましいよ。=Hehe. Vừa ngọt ngào vừa lúng túng. Rui-chan, cảm xúc của cậu lấp lánh đến mức tớ ghen tị.
+ふふっ。甘酸っぱいねぇ。\nルイちゃん、キラキラしてて羨ましいよ。=Hehe. Vừa ngọt ngào vừa lúng túng. Lou-chan, cảm xúc của cậu lấp lánh đến mức tớ ghen tị.
 えへへ、やっぱり？\n店主さんはキラキラしてないんですか？=Ehehe, phải không? Còn cô, bà chủ cửa hàng? Của cô còn lấp lánh không?
 ははっ、よしとくれよこんなおばちゃんに。\nキラキラなんてもう何十年もご無沙汰さ。=Haha, xin miễn cho bà già này. Tôi đã lâu rồi không còn lấp lánh như thế.
 歳なんて関係ありませんよ。だってうちのおばあさまなんて、\n趣味が「カルミナのダンス踊ってみた」ですから。\n毎日キラキラしててすっごく楽しいみたいですよ？=Tuổi tác không quan trọng. Bà ngoại tôi thích "thử các điệu nhảy của Carmina", và bà ấy lấp lánh mỗi ngày... bà ấy vui lắm, cậu biết chứ?
@@ -37,7 +37,7 @@ Chapter 1
 店主さん！\nお二人の気持ちをよみがえらせる秘薬、\n錬金術で作ります！=Chủ cửa hàng! Tôi sẽ dùng thuật giả kim của mình để chế tạo một Liều Thuốc Cấm Kỵ sẽ khiến cảm xúc của người sống lại!
 え？　いやいやそんなの無理だよ。\nそれに若い二人のデートの邪魔したくないしね。=Hả? Không không, điều đó đơn giản là không thể. Hơn nữa, tôi cũng không muốn xen vào buổi hẹn hò của cô đâu.
 そんなこと言わないで。\nいつもお世話になってるんだし、\nこれくらいやらせてください！=Đừng nói thế. Cô luôn giúp đỡ tôi, nên làm ơn... hãy để tôi đền đáp lại, chỉ một lần này thôi!
-……二人の気持ちをよみがえらせる秘薬……\nほ、本当に……そんなものが？\nルイちゃん作れるのかい？=...Một Liều Thuốc Cấm Kỵ sẽ khiến cảm xúc của chúng ta sống lại... T-Thật...? Cô thực sự có thể làm được thứ như vậy sao, Rui-chan?
+……二人の気持ちをよみがえらせる秘薬……\nほ、本当に……そんなものが？\nルイちゃん作れるのかい？=...Một Liều Thuốc Cấm Kỵ sẽ khiến cảm xúc của chúng ta sống lại... T-Thật...? Cô thực sự có thể làm được thứ như vậy sao, Lou-chan?
 もちろん！\n天才錬金術師・ルイズマリーにお任せを♪=Tất nhiên! Giao cho thiên tài giả kim, Louise Marie♪
 『基創錬成』！="Biến Chuyển Nguyên Bản"!
 よし、できた！\n『記憶を呼び起こす秘薬』完成よ！=Được rồi, xong rồi! "Thuốc Phi Thường Cấm Kỵ Hồi Tưởng Tái Hiện" đã hoàn thành!
@@ -90,10 +90,10 @@ Player Prompts
 僕が淹れてきますよ！=Tôi sẽ đi làm vài cái cho cậu!
 うん……なんとかしてあげたい。=Ừ... Tôi muốn làm gì đó cho cô ấy
 それってどういう薬？=Đó là loại đan dược gì vậy?
-やっぱりルイちゃんは天才だね。=Cậu thực sự là thiên tài, Rui-chan
+やっぱりルイちゃんは天才だね。=Cậu thực sự là thiên tài, Lou-chan
 妄想中？=Đang mơ mộng gì đó à?
 僕でよかったら一緒に試そうか？=Cậu có muốn thử cùng tôi không?
-ルイちゃんは失敗しないでしょ？=Nhưng cậu chưa bao giờ thất bại, phải không, Rui-chan?
+ルイちゃんは失敗しないでしょ？=Nhưng cậu chưa bao giờ thất bại, phải không, Lou-chan?
 ……ごめんね。怪我はない？=...Xin lỗi. Cậu có bị thương không?
 手を差し伸べる。=*Tôi chìa tay ra*
 ……どうしたの、体が痛む？=...Sao vậy? Cậu có bị thương ở đâu không?
@@ -155,17 +155,17 @@ Chapter 2
 その名も……\n『おしゃべりゴーレムくん』よ！！=Tên nó là... Golem Ba Hoạt Động-kun!!
 我ながら見た目はバッチリ……超お似合い♪\n……さて、肝心の機能の方はどうかしら……？\nドキドキ……よし、試すわよ……=Không phải khoe khoang, nhưng... Màu này? Hợp với em phết. Siêu chất luôn~♪ ...Vậy thì, thời gian kiểm tra phần quan trọng nhất... Nó có thật sự hoạt động không...? Tim em đập thình thịch... được rồi, bắt đầu!
 ……あ、あの……ダーリン？\nおしゃべり、できるかなぁ……？=...Ơ-Ơ... Cưng? Cưng có thể nói được không...?
-ルイちゃん。=Rui-chan.
+ルイちゃん。=Lou-chan.
 きゃーっ！　ダーリンの声だわっ！\n大成功よ～～～っ！=A...! KYAAAAH! ĐÓ LÀ GIỌNG NÓI CỦA CƯNG! THÀNH CÔNG RỒI!!!!
-ねえルイちゃん。=Này, Rui-chan.
+ねえルイちゃん。=Này, Lou-chan.
 えっ！　は……はい！\nどうしたの？=Hả?! D-Dạ! Có chuyện gì ạ?
 今日もとってもかわいいね。=Hôm nay em vẫn dễ thương như thường.
 はぅあっ！！？=Hauah!!?
-すてきだよルイちゃん。さあ、僕の目を見て？\n君の目が僕だけを映すように、僕も君だけを見つめるから……=Em thật tuyệt vời, Rui-chan. Giờ, nhìn vào mắt anh... Chỉ còn anh trong mắt em, và anh cũng sẽ chỉ nhìn em...
+すてきだよルイちゃん。さあ、僕の目を見て？\n君の目が僕だけを映すように、僕も君だけを見つめるから……=Em thật tuyệt vời, Lou-chan. Giờ, nhìn vào mắt anh... Chỉ còn anh trong mắt em, và anh cũng sẽ chỉ nhìn em...
 ちょ……ちょちょ……ダーリン？\nちょっと大胆過ぎないかしら……？=C-C-C-CƯNG...? Anh có hơi... quá mạnh bạo một chút không?
 もしかして天才すぎて成功しすぎちゃった……？\nなんだかいつもの{playername}くんより積極的……♡=Đừng nói là... trí tuệ thiên tài của em lại khiến em thành công quá mức lần nữa? Em cảm thấy {playername}-kun tự tin hơn thường lễ nhiều rồi...♡
 ……っ！\nなんて照れてる場合じゃないわ、誰も見てないんだし……！\n今のうちにおしゃべりを楽しまないと……！=...! Bây giờ không phải lúc để đỏ mặt, chẳng ai xem đâu...! Em phải tận hưởng điều này khi còn có thể...!
-ああルイちゃん、\nなんてすてきな人なんだ。=Aaaa, Rui-chan, em thật là một cô gái tuyệt vời.
+ああルイちゃん、\nなんてすてきな人なんだ。=Aaaa, Lou-chan, em thật là một cô gái tuyệt vời.
 あ、ああ、あ……\nありがと……ダーリ──=D-Dạ, c-c-cảm ơn... Cư~ng...
 うふ♪　ありがとうダーリン♪\nあなたもすてきだぞっ♪=Ufu♪ Cảm ơn cưng♪ Anh cũng là một người đàn ông tuyệt vời♪
 はわっ！？=HAWAH?!
@@ -175,19 +175,19 @@ Chapter 2
 いいえ。白銀の霊峰にも、満天を描く夜空の星にも、\n私はきっとときめかないわ。\nだってあなたの笑顔の前では全て霞んでしまうもの♪=Không... Anh sẽ không bị choáng ngợp bởi đỉnh núi tuyết hay bầu trời sao. Bởi vì mọi thứ đều tối sẫm so với nụ cười rạng rỡ của em♪
 なっ！？=GÌ...!?
 うふふ。二人の新居はどうしよっか？\n寝室には大きな天蓋つきのベッドを置きたいな♪\nレースの天蓋の間から差し込む朝日を、二人で見たいの……♡=Ufufu. Về ngôi nhà mới của chúng ta... mình nên làm gì đây? Em muốn một chiếc giường trải rộng lớn trong phòng ngủ~ Với ánh nắng ban mai chiếu qua ren... chỉ cho hai đứa mình♡
-僕はルイちゃんの望むものがいいな。\n君と一緒に眠れるのなら、それが僕の望みだから。\n一日の始まりに君の顔が見られる幸せが、毎日続くなんて夢みたいさ。=Nếu đó là điều em muốn, Rui-chan, thì cũng là điều anh muốn. Nếu anh có thể ngủ bên cạnh em, đó là tất cả những gì anh cần. Nhìn thấy khuôn mặt em mỗi lần anh thức dậy vào buổi sáng... nó sẽ như một giấc mơ thành hiện thực.
+僕はルイちゃんの望むものがいいな。\n君と一緒に眠れるのなら、それが僕の望みだから。\n一日の始まりに君の顔が見られる幸せが、毎日続くなんて夢みたいさ。=Nếu đó là điều em muốn, Lou-chan, thì cũng là điều anh muốn. Nếu anh có thể ngủ bên cạnh em, đó là tất cả những gì anh cần. Nhìn thấy khuôn mặt em mỗi lần anh thức dậy vào buổi sáng... nó sẽ như một giấc mơ thành hiện thực.
 な……\nなな……っ！？=GÌ... GÌ-GÌ...!?
 ねえねえ。\n私たち二人の赤ちゃん、きっとかわいいよね。=Này, này... Con cái của chúng ta sẽ dễ thương nhất đấy, phải không?
 ああ、世界一。\n二人でかわいがろうね。=Ừ, dễ thương nhất cả thế giới. Chúng ta sẽ cùng nhau cưng nựng chúng.
 ……ダーリン。=...Cưng.
-……ルイちゃん。=...Rui-chan.
+……ルイちゃん。=...Lou-chan.
 待てーーーいっっ！！！=KHOAN ĐÃAAAAA!!!
 ちょ、あなたたち何見せつけてくれてんのよっ！？\nいい加減にしなさいよこの破廉恥ゴーレムっっ！=Này, hai người đang cho tao xem cái gì vậy?! Thôi đi, hai con Golem VÔ LIÊM SỈ kia!!!!
 は？　私はあなた。\nつ・ま・り。\n破廉恥はあなたよ！=Hả? Nhưng tao là mày. VẬY-TỬ-TẾ-TAO. Mày mới là người vô liêm sỉ!
 なっ……なんですって！？\nってかなんであなたが仲良くしゃべってるわけ！？\n私が作ったんだから邪魔しないでくれる！？=M-Mày vừa nói cái gì?! Và tại sao hai người lại đóng cặp như một cặp vợ chồng thật?! Tao là người tạo ra mày, thôi ngay việc chiếm đoạt trí tưởng tượng của tao!
 ダーリン……\nハグしたい……♪=Cưng... Một cái ôm... làm ơn đi♪
 完全無視っ！！\nって、今あなた何を……！？　ハ……ハハハ……\nハグ的な破廉恥ワードが聞こえたんですけど！？=TAO ĐÃ BỊ BỎ QUÊN HOÀN TOÀN!! K-Không, đợi đã, mày vừa yêu cầu cái gì?! Một cái ô... ô... Một từ khiêu khích, tán tỉnh về cái ôm?!
-うん、いいよ。\nルイちゃんこっちに来て？=Được thôi. Rui-chan, lại đây
+うん、いいよ。\nルイちゃんこっちに来て？=Được thôi. Lou-chan, lại đây
 ひいいうらやまっ……じゃなくて！！\n破廉恥禁止ーっ！！=Hiiii, mình ghen tị quá... Không, ý mình là!! KHÔNG ĐƯỢC XẤU HỔ!!!!
 ああそう、分かったわ……\nそっちがその気なら私も勇気だすんだから……！\nゴーレムの私なんかに負けないわ！=Ồ, ra vậy, mình hiểu rồi... nếu vậy... Vậy mình cũng sẽ không lùi bước! Mình sẽ không thua một phiên bản golem của chính mình!!
 ……{playername}くん！\n私も……=...{playername}-kun! Mình cũng...
@@ -207,21 +207,21 @@ Chapter 2
 これならまだベッドの下見られた方がましなレベルだわ……\n……終わりすぎてる……うう。ぐすん……=Cứ thế này thì thà anh ấy thấy thứ mình giấu dưới giường còn hơn... Tất cả đã quá muộn... Ugh. *hụt hơi*...
 うえぇぇ～んっ！=UỤCỤCỤCỤCỤ!!!!
 ドンマイ。=Thôi nào. Đừng lo.
-とても恥ずかしい所を見られ落ち込むルイズマリーは、\nゴーレムルイちゃんに慰められるのだった。=Louise Marie -- chán nản vì bị thấy trong tình huống xấu hổ như vậy -- được Golem Rui-chan an ủi.
+とても恥ずかしい所を見られ落ち込むルイズマリーは、\nゴーレムルイちゃんに慰められるのだった。=Louise Marie -- chán nản vì bị thấy trong tình huống xấu hổ như vậy -- được Golem Lou-chan an ủi.
 そして{playername}は、\nルイズマリーの言い訳を普通に信じていたのだった。=Còn về {playername}, cậu ấy đã tin tưởng lời giải thích của cô ấy một cách chân thành.
 
 Player Prompts
-ルイちゃん、何を見てるの？=Rui-chan, cậu đang nhìn gì vậy?
+ルイちゃん、何を見てるの？=Lou-chan, cậu đang nhìn gì vậy?
 全然変じゃないよ？=Nhưng cậu trông không có vẻ gì lạ cả?
-ルイちゃん、この依頼を受けたいの？=Vậy cậu đang muốn nhận yêu cầu này, Rui-chan?
+ルイちゃん、この依頼を受けたいの？=Vậy cậu đang muốn nhận yêu cầu này, Lou-chan?
 僕が一緒に行こうか？=Muốn mình đi cùng không?
 頑張れ、あと少し！=Cố lên, chỉ một chút nữa thôi!
-やったね、ルイちゃん！=Cậu làm được rồi, Rui-chan!
+やったね、ルイちゃん！=Cậu làm được rồi, Lou-chan!
 アレって何？="Cái đó" là cái gì cậu đang nói vậy?
 僕の後ろに！=Đứng sau tôi!
-ルイちゃん──=Rui-chan...
+ルイちゃん──=Lou-chan...
 僕が足止めしているうちになにか案を！=Trong khi tôi giữ nó bận, hãy nghĩ ra một kế hoạch!
-ルイちゃんのおかげで助かったよ。=Mình được cứu nhờ cậu, Rui-chan
+ルイちゃんのおかげで助かったよ。=Mình được cứu nhờ cậu, Lou-chan
 工房に鍵落としたかも。=Có lẽ mình đã làm rơi chìa khóa nhà ở xưởng.
 工房の扉をノックする。=*Tôi gõ cửa xưởng*
 工房の扉を開く。=*Tôi mở cửa xưởng*
@@ -234,7 +234,7 @@ Player Prompts
 
 New Titlecards
 ゴーレムダーリンくん=Golem Darling
-ゴーレムルイちゃん=Golem Rui-chan
+ゴーレムルイちゃん=Golem Lou-chan
 
 Chapter 3
 {playername}に恥ずかしいところを見られてしまったと\n落ち込むルイズマリー\n一夜明け──=Louise Marie buồn bã vì {playername} đã thấy cô ấy trong tình huống xấu hổ. Sáng hôm sau...
@@ -247,12 +247,12 @@ Chapter 3
 今日は何するか覚えてる？=Cậu còn nhớ chúng ta đang làm gì không?
 うん、そうなの。\nまだ引っ越してきてあんまり知り合いもいないから。\nそれにやっぱり、ちゃんと挨拶しておかないと……こんなふうに。=Ừ, đúng rồi. Từ khi chuyển đến đây, em chưa thực sự quen biết nhiều người. Hơn nữa, như em nghĩ... em cần chào hỏi bạn bè của cậu cho đúng lễ... như thế này.
 「いつもうちのダーリンがお世話になってます♪」\n「おお、すてきなベストカップル！　結婚式が楽しみだなぁ～♪」\n「そんな、結婚式なんてまだ先ですよ～ね、ダーリン……」="Cảm ơn vì luôn chăm sóc anh yêu em~♪" "Ôi, một cặp đôi TUYỆT VỜI! Em rất mong chờ đám cưới~♪" "Đừng nói thế, đám cưới còn xa xôi lắm, phải không anh yêu...?"
-「え、ダーリン？　これは報酬３か月分の婚約指輪……？」\n「ルイちゃん、僕と結婚してください」\n「っっ！　はい、もちろんです……っ！」="Hả? Anh yêu...? Đây... là nhẫn đính hôn đáng giá ba tháng lương của cậu...?" "Rui-chan, cưới em đi!" "...! Vâng, tất nhiên em sẽ...!"
+「え、ダーリン？　これは報酬３か月分の婚約指輪……？」\n「ルイちゃん、僕と結婚してください」\n「っっ！　はい、もちろんです……っ！」="Hả? Anh yêu...? Đây... là nhẫn đính hôn đáng giá ba tháng lương của cậu...?" "Lou-chan, cưới em đi!" "...! Vâng, tất nhiên em sẽ...!"
 きゃーっ！\nなんちゃってー！　なんちゃってー！=KYYYAAAAHHH!!! Cái gì vậy?! Đùa thôi!
 はっ！　……や、違……っ！\nな、なんでもないの……！=Hà! K-Không, em không... ý là... không có gì đâu, thật mà!
 ……今日で妄想じゃなくなるんだから。\n彼の友だちに挨拶して、みんなの公認カップルになるのよ！=...Từ hôm nay, đó sẽ không còn là ảo tưởng nữa. Em sẽ gặp bạn bè của anh và trở thành bạn gái chính thức của anh!
 うん！　事前に聞いてたのだと、サレンディア救護院に牧場。\nエルフの森にルーセント学院……他にもたくさん。\nまずはどこから連れて行ってくれるのかな？=Ừ! Nghe nói trước có Nhà mồ côi Sarendia, trang trại Elizabeth Park, Rừng Elf, Học viện Lucent... và nhiều nơi khác. Không biết anh ấy sẽ đưa em đi đâu trước đây...
-ルイちゃん！　ルイちゃん、いるかい？\n素材屋のおばちゃんだよー！=Rui-chan! Rui-chan, có ai ở đó không? Là bà cụ từ cửa hàng nguyên liệu đây!
+ルイちゃん！　ルイちゃん、いるかい？\n素材屋のおばちゃんだよー！=Lou-chan! Lou-chan, có ai ở đó không? Là bà cụ từ cửa hàng nguyên liệu đây!
 突然すまないね。\n実はすごく希少な素材が手に入ってさ。\nこれルイちゃんにどうかなって……=Xin lỗi vì xông vào, nhưng tôi có được một số nguyên liệu cực kỳ hiếm. Nghĩ là cô có thể quan tâm và—
 死んでいる！！！=CÔ ẤY CHẾT RỒI!!!
 生きてます……辛うじて。=Em còn sống... chỉ vừa đủ.
@@ -291,7 +291,7 @@ Chapter 3
 ……どんなにライバルが多くても、\nダーリンさんを好きな気持ちだけは誰にも負けないって。\nあなたは諦めなかった……=...Dù có bao nhiêu đối thủ, cậu vẫn tin rằng không ai yêu anh ấy sâu sắc như em. Vì vậy cậu chưa bao giờ bỏ cuộc.
 想いが空回りしちゃうこともあるけど。\nその気持ちは無駄じゃない……\n──人を。=Tất nhiên, đôi khi tình cảm của cậu có thể không được đáp lại. Nhưng chúng chưa bao giờ vô nghĩa... tình cảm...
 人を愛する気持ちは決して無駄になったりはしない。\n……ですか。=...Tình cảm như tình yêu một người khác chưa bao giờ vô nghĩa... Em hiểu rồi.
-ふふっ！\nくよくよしてるのなんてルイちゃんらしくないよ！\nさ、顔をあげな！=Hehe! Đúng vậy! Chán nản không phải phong cách của cậu đâu, Rui-chan. Nào, ngẩng cao đầu lên.
+ふふっ！\nくよくよしてるのなんてルイちゃんらしくないよ！\nさ、顔をあげな！=Hehe! Đúng vậy! Chán nản không phải phong cách của cậu đâu, Lou-chan. Nào, ngẩng cao đầu lên.
 ……あ。=...À.
 ……ありがとう、店主さん。=...Cảm ơn cô, bà chủ cửa hàng.
 そうよ、私は絶対に諦めない。\nちょっとつまずいちゃったくらいで諦めないわ……！=Đúng vậy, mình sẽ không bao giờ bỏ cuộc. Mình vấp ngã một chút, thì đã sao? Điều đó chưa đủ để mình bỏ cuộc...!
@@ -299,7 +299,7 @@ Chapter 3
 だから私、負けたくない。=...Vì vậy mình không muốn thua.
 今すぐじゃなくたっていい。\nでも、いつかきっと、振り向かせてみせる。\n私の魅力に気づいてもらえるように、頑張るわっ！=Dù không xảy ra ngay lập tức... Một ngày nào đó, mình sẽ khiến anh ấy chú ý đến mình. Mình sẽ dùng mọi khả năng để cho anh ấy thấy mình hấp dẫn đến mức nào, đặc biệt đến mức nào!
 いつか必ず王子さまを──=Một ngày nào đó, mình chắc chắn sẽ khiến Hoàng Tử Số Phận của mình...!
-ルイちゃん！=Rui-chan!
+ルイちゃん！=Lou-chan!
 ここでカットイン！？=CẬU CẮT VÀO NGAY BÂY GIỜ?!
 ちょ、……やめてくださいよカットイン。\n{playername}くんへの\n恋の決意を新たにしてたんですから……=H-Hey, thôi đi, đừng cắt vào như vậy! Mình đang giữa chừng tái khẳng định lời thề yêu đương nhiệt thành với {playername}-kun...
 ええっっ！？=ƠIIIIIIII?!
@@ -307,7 +307,7 @@ Chapter 3
 また……？　この間もそうだったよね……\n……はっ！！\nも、もしかして私に会いに来るための口実……っ！？=LẠI...? Hôm kia cậu cũng nói y hệt... HAH!! K-Không lẽ đó chỉ là... cái cớ mỏng manh để đến gặp mình...!?
 普通に落としてたっ！=ANH ẤY CHỈ BÌNH THƯỜNG QUÊN THÔI!
 ……て、店主さん、彼はいつから……っ！？\n脳内見られてた時に立ち会われてたらもう、\n完全終了なんですけど……！=...Cô chủ tiệm, anh ấy đã ở đây từ bao lâu rồi...?! Nếu anh ấy xuất hiện khi suy nghĩ của mình đang được phát thanh, thì thật là xong đời rồi...!!
-はは……その後だから大丈夫。\nただまあ、察しのいい男の子なら気づいちゃうかもね。\nルイちゃんの気持ち。=Haha... Đừng lo, anh ấy đến sau khi cô "phát thanh" xong. Dù vậy... nếu anh ấy thông minh một chút, chắc chắn anh ấy đã hiểu ra rồi, tức là... cảm xúc của cô, Rui-chan.
+はは……その後だから大丈夫。\nただまあ、察しのいい男の子なら気づいちゃうかもね。\nルイちゃんの気持ち。=Haha... Đừng lo, anh ấy đến sau khi cô "phát thanh" xong. Dù vậy... nếu anh ấy thông minh một chút, chắc chắn anh ấy đã hiểu ra rồi, tức là... cảm xúc của cô, Lou-chan.
 ……ねえ、{playername}くん。\n今の、何のことか分かった……？=...Này, {playername}-kun. Vừa nãy, cậu có hiểu chuyện đó là gì không...?
 ひあっ！？\n手……握られた……っ！=ÁI CHÀ?! H-ANH ẤY... đang nắm tay mình...!
 けど……応援するよ、ってことは。\nもしかして……本当に何のことか分かってない？=Nhưng... nếu cậu nói cậu đang cổ vũ mình... Điều đó có nghĩa là... cậu thực sự không hiểu sao?
@@ -317,13 +317,13 @@ Chapter 3
 多くのライバルの存在に刺激を受けて、\nいつかの告白を夢見るルイズマリーだった。=Và thế là, được thúc đẩy bởi sự hiện diện của vô số tình đối thủ, Louise Marie tiếp tục theo đuổi giấc mơ của mình. Giấc mơ thổ lộ cảm xúc yêu đương thật sự... một ngày nào đó.
 
 Player Prompts
-ルイちゃん。お待たせ！=Xin lỗi để cậu chờ, Rui-chan!
+ルイちゃん。お待たせ！=Xin lỗi để cậu chờ, Lou-chan!
 僕の友達を紹介してほしいんだよね？=Cậu muốn mình giới thiệu cậu với bạn bè của mình, đúng không?
 それじゃあいこう！=Được rồi, đi thôi!
 僕への、なに？=Lời thề nhiệt thành gì, với mình...?
 ギルドハウスの鍵無くしちゃって……=Mình lại mất chìa khóa rồi...
 あ、鍵見つけた。=À, tìm thấy rồi!
-僕もルイちゃんのこと、応援するよ！=Mình sẽ cổ vũ cậu, Rui-chan!
+僕もルイちゃんのこと、応援するよ！=Mình sẽ cổ vũ cậu, Lou-chan!
 難しい話だよね……？=Khó giải thích nhỉ...?
 
 New Titlecards
@@ -422,7 +422,7 @@ Chapter 4
 過激な妄想に頬を染め、\n一人微笑むルイズマリーだった。=Và thế là, với đôi má ửng hồng bởi những suy nghĩ xấu hổ, Louise Marie mỉm cười thầm lặng một mình.
 
 Player Prompts
-ルイちゃん、こんにちは！=Xin chào, Rui-chan!
+ルイちゃん、こんにちは！=Xin chào, Lou-chan!
 ごめんね、大丈夫……？=Xin lỗi, cậu ổn chứ...?
 どこか痛むの……！？=Có đau chỗ nào không...!?
 今のは、一体……=Vừa rồi chuyện gì vậy...

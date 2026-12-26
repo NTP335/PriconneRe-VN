@@ -7,7 +7,7 @@
 ジオ・ゲヘナ～火山の麓～=Gio Gehenna
 ──第二の裏世界、『ジオ・ゲヘナ』にて。=── Ở thế giới ngầm thứ hai, Gio Gehenna.
 転生の際に失われたというホウオウの力を探すため、\nそして『ジオ・ゲヘナ』を詳しく知るために\n炎のくすぶる密林地帯へと向かった{playername}と【美食殿】。={playername} và Guild Đầu Bếp đến rừng nhiệt đới đang bốc cháy để tìm kiếm sức mạnh của Ho-oh đã mất trong quá trình tái sinh và tìm hiểu thêm về 'Gio Gehenna'.
-アルミラージの少女・ナーナが偶然、目当ての品を手にするものの、\n『ジオ・テオゴニア』でも暗躍していた謎の少女・フレイヤが介入する。\nそして──=May mắn, cô gái Al-mi'raj trẻ tên Nana đã có được vật phẩm mong muốn,\nnhưng bị cô gái bí ẩn Freyja, người đã hoạt động\nở 'Gio Teogonia', ngắt lời. Và rồi──
+アルミラージの少女・ナーナが偶然、目当ての品を手にするものの、\n『ジオ・テオゴニア』でも暗躍していた謎の少女・フレイヤが介入する。\nそして──=May mắn, cô gái Al-mi'raj trẻ tên Naana đã có được vật phẩm mong muốn,\nnhưng bị cô gái bí ẩn Freyja, người đã hoạt động\nở 'Gio Teogonia', ngắt lời. Và rồi──
 ──フム。\nそれで、鳳凰の権能が残されし羽根は\n誰ぞに奪われてしまった……と。=──Hmm.\nVậy là chiếc lông vũ mang sức mạnh của Phoenix đã bị đánh cắp bởi...\nai đó...
 ──申し訳ありません。\n媛。=──Em xin lỗi vô cùng.\nCông Chúa.
 ほーちゃん、ごめんなさいっ！\n羽根を見つけるところまでは良かったんですけど……=Em xin lỗi, Ho-oh-chan!\nEm tìm thấy chiếc lông rồi, nhưng...
@@ -44,7 +44,7 @@
 ん。\nてつだう？=Ừm.\nGiúp?
 結構ですわ！！！\n失礼いたしましてよっ！！！=Không cần đâu!\nVô lễ quá!!!
 あ、いっちゃったぁ……=À, cô ấy đi rồi...
-……ナーナや。\nカノンの見張りを頼めるかえ。=...Nana.\nCậu canh chừng Kanon giúp mình được chứ?
+……ナーナや。\nカノンの見張りを頼めるかえ。=...Naana.\nCậu canh chừng Kanon giúp mình được chứ?
 はーいっ♪\nまっかせて～♪=Vâng♪\nGiao cho em~♪
 ──手緩くないですか？　媛。\nもっと厳しい処置でも……=──Liệu có quá mềm mỏng không?\nCông Chúa. Cần áp dụng biện pháp nghiêm khắc hơn...
 見せしめや贄が要るとあらば、処することもあろうがの。\nやたら首を刎ねるばかりが治世ではあるまいよ。\nとまれかくまれ──=Nếu cần một tấm gương hoặc hy sinh, sẽ có hành động.\nNhưng vấn đề không chỉ là trừng phạt.\nChừng nào──
@@ -99,7 +99,7 @@
 たとえば！　家宝の名剣を没収されて、おナマクラな剣を渡されて！\nコロッセオで亀の魔物相手に、無様な戦いを強いられましたわ！\nあまつさえ、このように露出過多なお装束を押し付けられて……！= Ví dụ! Kiếm quý của gia tộc tôi bị tịch thu và thay bằng một thanh kiếm mờ! Tôi bị ép phải chiến đấu nhục nhã với một con rùa quái vật trong Đấu trường!\nVà nếu chưa đủ, tôi còn bị ép mặc bộ đồ quá mức hở hang này...!
 う～んっ、それはちょっとヒドいかも？　だね～=Hmm, nghe có vẻ hơi khắc nghiệt nhỉ? Ừ~
 そのお次には！\n余興だと言って、一輪車で皿回しとお手玉をさせられましたわ！\nさらにはこの誇りあるお尻尾に傘をくくりつけてお玉を転がす辱めまで！=Sau đó nữa! Tôi bị bắt làm trò xiếc: ném đĩa và xoay đĩa trên một chiếc xe đạp một bánh! Và cả cái đuôi danh dự của tôi còn bị trói bằng ô và lăn lóc nhục nhã bằng một cái gáo!
-あっ、それナーナも見たよ～♪\nおもしろかったぁ、またやって～？=Ồ, Nana cũng thấy rồi~♪ Vui lắm, làm lại nữa đi~?
+あっ、それナーナも見たよ～♪\nおもしろかったぁ、またやって～？=Ồ, Naana cũng thấy rồi~♪ Vui lắm, làm lại nữa đi~?
 あﾞあﾞんﾞっﾞ！？=Ưưư!?
 他にもまだまだまだまだございましてよっ！\nたとえばっ──=Và vẫn còn nhiều nữa, rất nhiều! Ví dụ──
 ──あとはそうですわね、\nやったことのないお料理をさせられたりとか！\nしかもたった一口食べただけで「毒を盛るな」と罵られたりとかっ！=──Còn bắt tôi nấu những món chưa từng nấu!\nVà chỉ sau khi ăn một miếng,\nlại bị cáo buộc đầu độc!
@@ -107,10 +107,10 @@
 う、う～ん……\nでもぉ～……\nとにかく今は、帰ったほうが……=H-Hừ...\nnhưng mà...\nGiờ thì, tốt hơn là nên quay về...
 って！\nあれっ？　あれれっ！？　ここどこぉ！？\nおしゃべりしてるうちに、ヘンなところに来ちゃったぁ！=Khoan! Hả? Hả!?\nChúng ta đang ở đâu?\nĐang nói chuyện, chúng ta đã lạc vào chỗ kỳ quặc rồi!
 ……火聚山の麓、まだ一合目の入り口ですわ。\nお目当てはもう少し先でしてよ。=...Chúng ta đang ở chân núi Kajuu,\nvẫn ở lối vào đầu tiên. Đích đến của chúng ta là một chút xa hơn phía trước.
-か、かじゅーざんっ！？　……ナーナ、しってるよぉ。\nここって、とってもコワ～い大大大精霊さんがいるところ……だよね？\nあれっ？　でもでも、ふーいん？　されちゃったんだっけ？=N-Núi Kajuu!? Tôi nghe nói rồi, Nana biết.\nĐây là nơi có đại đại tinh linh thực sự đáng sợ... đúng chứ?\nHả? Nhưng, chúng không bị phong ấn sao?
+か、かじゅーざんっ！？　……ナーナ、しってるよぉ。\nここって、とってもコワ～い大大大精霊さんがいるところ……だよね？\nあれっ？　でもでも、ふーいん？　されちゃったんだっけ？=N-Núi Kajuu!? Tôi nghe nói rồi, Naana biết.\nĐây là nơi có đại đại tinh linh thực sự đáng sợ... đúng chứ?\nHả? Nhưng, chúng không bị phong ấn sao?
 そうですわね。\n今からあたくしが、その封印を解くのですけれど。=Đúng vậy.\nGiờ tôi sẽ phá những phong ấn đó.
 えええっ！？\nなんでぇ～っ！？=Sao cơ!?\nTại sao~!?
-……本当、おポンコツですわねナーナさん。\n話の流れでおわかりになりませんの？=...Thật đừng có ngốc vậy chứ, Nana-san?\nCô không hiểu từ mạch của cuộc trò chuyện sao?
+……本当、おポンコツですわねナーナさん。\n話の流れでおわかりになりませんの？=...Thật đừng có ngốc vậy chứ, Naana-san?\nCô không hiểu từ mạch của cuộc trò chuyện sao?
 えっ？　えっ？\nえ～っと？=Hả? Hả?\nƠ?
 ……はぁ。\nつまりは──=...*thở dài*.\nĐơn giản thì──
 お恨み晴らさでおくべきか！\nですわ～っ！！=Tôi không thể để oán hận không được trả thù!

@@ -233,7 +233,7 @@
 思い浮かべる。=Đang tưởng tượng.
 あー、【アルターメイデン】だっけ？\nまずこの３人組が思い浮かぶんだ。ふ～ん……\nま、いいや。次次♪=À, là [Alter Maiden] à?\nBa người đó hiện lên trước tiên. Hmm...\nThôi kệ, tiếp theo♪
 あのお菓子の城のお姫サマたちね？\nジオ・テオゴニアにいるからイメージしやすかったのかな？\nうーんまあ、次！=Những công chúa từ lâu đài kẹo?\nCó lẽ dễ tưởng tượng vì họ đang ở trong Gio Teogonia?\nThôi, tiếp theo!
-次はジオ・ゲヘナかー……=Tiếp theo là Gio-Gehena...
+次はジオ・ゲヘナかー……=Tiếp theo là Gio Gehenna...
 えー？\nべっつにー=Hả?\nKhông có gì đặc biệt~
 てかさー？\n気になる女の子って言われて思い浮かべる数、多くない？\nどんだけ出会ってんだっつーの。=Ý tớ là, số lượng con gái cậu nghĩ đến\nkhi được hỏi về người bạn gái tiềm năng có phải quá nhiều không?\nCậu đã có bao nhiêu cuộc gặp gỡ?
 ……あーもう、気に入らないつまんなーい！\nいつまで経ってもぼくが出てこないんですけどー！=Thôi đi, chán quá!\nVà tớ chưa bao giờ xuất hiện dù thời gian trôi qua!
@@ -258,7 +258,7 @@
 うっさいバカバカナ！\n一言余計！=Câm miệng, đồ kuna-baka!\nBình luận vô dụng!
 要するに、ボーヤの眼中に\n自分が入ってなかったのが悔しかったんだろう？\nならハナシは簡単じゃないか。=Về cơ bản, cậu bực bội vì\ncậu không hiện diện trong tầm nhìn của thằng bé, đúng không?\nVậy giải pháp thì đơn giản.
 フブキ。\nアタシらが何なのか、思い出しな。=Fubuki.\nNhớ chúng ta là ai.
-えぇ……？　えーと……\nぼくたちは……【バンディ・シスターズ】……=Hả...? Vậy thì...\nChúng ta... là [Vandy Sisters]...
+えぇ……？　えーと……\nぼくたちは……【バンディ・シスターズ】……=Hả...? Vậy thì...\nChúng ta... là [Bandy Sisters]...
 ……泣く子も黙る……盗賊ギルド！=...Một băng đảng trộm... khiến cả đứa trẻ khóc cũng phải dừng lại!
 そういうこった！\n気に入らないなら奪っちまえばいいんだよ！\nお宝だろうと、ボーヤだろうとねッ！=Chính xác!\nNếu cậu không thích, cứ trộm lấy!\nDù là kho báu hay thằng bé!
 ヤマ姉……！\nありがとう、ぼく行ってくるよ！=Yama-nee...!\nCảm ơn, tớ đi đây!
@@ -269,7 +269,7 @@
 はぁ～？\nさっきとかカンケーないし～！\n今ぼくが通れないって言ったから、ココは通れないんです～♡=Hả~?\nKhông quan trọng tớ nói gì trước đó~!\nTớ chỉ nói cậu không thể đi qua bây giờ, vậy là cậu không thể đi qua♡
 メチャクチャだ……=Điều đó phi lý...
 いひひっ♡\nメチャクチャなんて当たり前じゃーん♡\nぼくのコト誰だと思ってんの～？=Hehehe♡\nPhi lý mới là bình thường♡\nCậu tưởng tớ là ai~?
-盗賊ギルド、【バンディ・シスターズ】の三女、フブキ！\n今から攫っちゃうけど、逃げたければ逃げていーよ♡=Em gái thứ ba của băng đảng trộm, [Vandy Sisters], Fubuki!\nTớ sắp bắt cóc cậu rồi, nhưng cứ thoải mái chạy trốn nếu muốn♡
+盗賊ギルド、【バンディ・シスターズ】の三女、フブキ！\n今から攫っちゃうけど、逃げたければ逃げていーよ♡=Em gái thứ ba của băng đảng trộm, [Bandy Sisters], Fubuki!\nTớ sắp bắt cóc cậu rồi, nhưng cứ thoải mái chạy trốn nếu muốn♡
 お兄さん、ノロマすぎてすぐ追いついちゃうけどね♡\nいひひ、ざぁ～こ♡=Nhưng cậu chậm quá, Onii-san, tớ sẽ đuổi kịp ngay♡\nHehe, za~aako♡
 この日から、{playername}はたびたびフブキに攫われて\nデートに付き合わされることになるのだった。=Từ hôm nay, {playername} thường xuyên bị Fubuki bắt cóc\nvà đi chơi cùng.
 甘～い♡　ユメの出会い=Cuộc Gặp Gỡ Ngọt Ngào♡

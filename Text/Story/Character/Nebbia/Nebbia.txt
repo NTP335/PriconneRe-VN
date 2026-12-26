@@ -53,7 +53,7 @@
 ……あの人たち、何してんの？=...Họ đang làm gì vậy?
 ふ～ん……訓練ね～\nふふっ♪　それならちょっと手伝ってあげようかしら。=Ừm... Tập luyện, hả? Hehe♪ Nếu thế thì, em nghĩ mình sẽ giúp các cậu một chút.
 悪戯じゃなくって、お・て・つ・だ・い！\nってわけで行くわよ──=Đây không phải trò nghịch ngợm! Đi thôi!
-──『幻影湖の霧』♪=⁇  ⁇ Mist of Lake Illusion ⁇ ♪
+──『幻影湖の霧』♪=──"Mist of Lake Illusion"♪
 む？　なんだ……突然霧が出てきたな。\n総員、一度集合──=Hả? Cái gì thế này...? Sương mù đột nhiên xuất hiện. Mọi người, tụm lại!
 なにっ！？　魔物だと！\nこの──全て倒してくれるっ！=Gì?! Quái vật?! Chúng sẽ đánh bại tất cả chúng ta!
 きゃはは！　お互いのこと魔物だと思って戦ってるわ。\nいい戦闘訓練になってそうね。\nあ～、いいことした♪=Kyahaha! Chúng ta đánh nhau vì nghĩ đối phương là quái vật. Trông như đây sẽ là một buổi tập luyện chiến đấu tốt. À~, giỏi lắm♪
@@ -106,7 +106,7 @@
 ……何かしら。胸の奥が、あったかい……\n私はフィオみたいに一緒に冒険するタイプのガイド妖精じゃないし。\nそれを喜ぶ機能もないはず。なのに、どうして？=...Không biết tại sao. Trong lòng em ấm áp quá... Em không phải loại thần tiên dẫn đường đi phiêu lưu như Fio. Em không nghĩ mình có khả năng hạnh phúc về điều đó. Vậy tại sao?
 ……これも、『ソル・ジェネレーター』のせいで起きた\nバグか何かかしら？=...Đây có phải là một lỗi khác do Máy Phát Sol gây ra không?
 それとも……これはもしかして……=Hoặc... đây có thể là...
-──『幸せ』？=⁇  ⁇ hạnh phúc ⁇ ?
+──『幸せ』？=──"Hạnh phúc"?
 どうしたんですか？　ネビアちゃん。\n肉団子なくなっちゃいますよー？=Sao vậy, Nevia-chan? Thịt viên sắp hết mất!
 えっ……あ！　なんでもないわ。\nじゃ、私も一つもらっちゃおーっと！　ぱくっ！=Ừ... À! Không có gì. Vậy mình cũng lấy một cái nữa! *nhai*!
 あっ！？　それあたしのぶん～っ！=À?! Đó là dành cho mình sao?!
@@ -120,13 +120,13 @@
 
 自らの変化をバグだと考え眠れないネビアは{playername}と共に夜の散歩へ向\nかう。プリンセスナイトの力で魔物を退けたネビアは、その変化……人肌の\nぬくもりを感じる機能と共に眠りにつくのだった。=Nebbia, người không thể ngủ vì nghĩ rằng sự thay đổi của mình là một lỗi, đã đi dạo ban đêm cùng {playername}. Nebbia đã đánh bại quái vật bằng sức mạnh của Kỵ sĩ Công chúa, và sự thay đổi đó... cô ngủ thiếp đi với chức năng cảm nhận được hơi ấm của làn da người.
 静まり返った夜中のギルドハウス。\nリビングには一人、眠れない少女の姿があった。=Nhà guild yên tĩnh giữa đêm khuya. Có một cô gái trong phòng khách không thể ngủ.
-……『幸せ』、か。=⁇  ⁇ hạnh phúc ⁇  hả?
+……『幸せ』、か。=──"Hạnh phúc",hả?
 前に……フィオが言ってたわね……=Đó là những gì Fio đã nói trước đây...
 人肌のぬくもりを、幸せを感じる機能……\nこの間感じた胸の奥のあったかさが、それだっていうなら……=Hơi ấm của làn da người, khả năng cảm nhận được hạnh phúc... Nếu đó là cảm giác ấm áp sâu trong lồng ngực mình cảm thấy hôm kia...
 ……はぁ。\nそんなわけ、ないか。=...Hah. Tất nhiên là không.
 私はソルの塔に行ったこともないし、\nフィオみたいに夢を見せる力もないし。\nそんな機能が……備わるわけないわよね。=Mình chưa bao giờ đến Tháp Sol, và mình cũng không có sức mạnh để mơ như Fio đã làm. Làm sao có thể... mình lại có chức năng như vậy.
 ……やっぱバグね。絶対そう。\nだからあの気持ちも、いつか修復されて消えていくんだわ。\nもしくは、もっとバグが拡大して私自身が壊れていくか。=...Thật sự là một lỗi. Mình chắc chắn là vậy. Chính vì vậy, những cảm xúc đó một ngày nào đó sẽ được sửa chữa và biến mất. Hoặc có thể lỗi sẽ lan rộng hơn nữa và mình sẽ bị hủy diệt.
-そうよ……そもそも私は、\nデバッグの済んでいないガイド妖精。\nいつだって不安定な存在なんだから──=Đúng vậy... Trước tiên, mình là một yêu tinh hướng dẫn chưa hoàn thành việc gỡ lỗi. Mình luôn không ổn định ⁇
+そうよ……そもそも私は、\nデバッグの済んでいないガイド妖精。\nいつだって不安定な存在なんだから──=Đúng vậy... Trước tiên, mình là một yêu tinh hướng dẫn chưa hoàn thành việc gỡ lỗi. Mình luôn không ổn định──
 ！　あんた……起きちゃったの？\nさっきまでぐっすり眠ってたのに。=...! Cậu đã tỉnh rồi? Lúc nãy cậu đang ngủ rất say mà.
 ほんと……タイミングいいんだか悪いんだか。=Thật sự... Mình không biết thời điểm này là tốt hay xấu.
 ……あのさ。\nちょっと、聞きたいんだけど……=...Này. Mình muốn hỏi cậu một chuyện...
@@ -146,7 +146,7 @@
 ……連れてきてくれて、ありがと。=...Cảm ơn vì đã đưa tôi đến đây.
 や、やーね！　こういうの！\n今のなし！　やっぱり私は悪戯してるほうが性に合うわ！=T-Tôi không muốn làm chuyện này! Chuyện này không xảy ra! Tôi phù hợp hơn với việc chơi khăm!
 あっ！　ほら、見て。この植物。\n動物の毛みたいな葉っぱが生えてる～！\n引っ張ってみようかな～？=À! Nhìn loại cây này kìa. Nó có lá trông giống lông động vật! Có lẽ nên kéo thử?
-え？　どうしたのよ、血相変えて。\nもう引っ張っちゃったけど──=Hả? Có chuyện gì? Trông cậu tái mét. Tôi đã kéo cậu rồi, nhưng ⁇
+え？　どうしたのよ、血相変えて。\nもう引っ張っちゃったけど──=Hả? Có chuyện gì? Trông cậu tái mét. Tôi đã kéo cậu rồi, nhưng──
 んきゃあああ～っ！？\n魔物だった～！？=Aaaa?! Là quái vật?!
 え、ええ！　じゃあ、とりあえずこっちに！=D-Dạ! Vậy đi hướng này trước đã!
 はぁ……！　はぁ……！\nいつまで追いかけてくんのよ～！？\nこれじゃ逃げきれないわ！=Haa...! Haaa......! Còn đuổi theo tôi đến bao lâu nữa?! Tôi không thể chạy trốn như thế này được!
@@ -322,11 +322,11 @@
 その前にまずメッセージの確認よ。\n見落としたらまずいもの。\n……って……=Trước tiên, hãy kiểm tra tin nhắn. Sẽ tệ nếu bỏ lỡ nó. ...Khoan...
 どうしたの、じゃないわよ！？\nものすごい量の着信だけどそれよりも！\nこれ、ぜーーんぶ、女の子からのメッセージじゃないっ！！=Đừng hỏi tớ chuyện gì! Có một số lượng cuộc gọi khủng khiếp, nhưng quan trọng hơn! Đây chắc chắn là tin nhắn từ một cô gái!!
 ……ま、でも。\nこれがあんたの本当の日常なの。\nたくさんの子と絆を結んでこんなふうにゲームを楽しんでたのよ。=...Nhưng mà... đây là cuộc sống hàng ngày thực sự của cậu. Cậu đã tạo ra mối quan hệ với rất nhiều cô gái và tận hưởng trò chơi như thế này.
-平凡だけど楽しい毎日、ってね。だけど──=Họ nói nó bình thường nhưng vui. Nhưng ⁇
+平凡だけど楽しい毎日、ってね。だけど──=Họ nói nó bình thường nhưng vui. Nhưng──
 ねえ、どんな交友関係を持とうと個人の自由なのは重々承知してるけど、\nあえて言わせてもらうわ。\nさすがに多すぎない……？=Tớ hiểu rõ là dù bạn có quan hệ xã hội nào đi nữa, bạn vẫn hoàn toàn tự do làm theo ý mình, nhưng tớ vẫn phải nói điều này. Có phải hơi quá đáng... không?
 なんだか腹が立ってきたわ。\nちょっと混線させてやろうかしら♪\nどれどれ……=Nó bắt đầu làm tớ tức rồi. Có lẽ tớ sẽ làm nó phức tạp hơn một chút♪ Để xem nào...
 きゃはは☆　冗談よ。\nさ、メッセージも確認し終わったでしょ？\nそろそろアストルムに行きましょ♪=Kyahaha☆ Tớ đùa thôi. Giờ đã xác nhận được thông điệp, chúng ta đi đến Asturm nào♪
-ざーんねん☆　夢じゃないわ。今のは、ただの幻覚。\n幻影湖の霧が見せる偽物の夢──つまり、私の悪戯よ♪=Tiếc thật☆ Đó không phải giấc mơ. Chỉ là ảo giác thôi. Một giấc mơ giả được tạo ra từ sương mù Hồ Ảo Ảnh ⁇ Nói cách khác, là trò đùa của tớ♪
+ざーんねん☆　夢じゃないわ。今のは、ただの幻覚。\n幻影湖の霧が見せる偽物の夢──つまり、私の悪戯よ♪=Tiếc thật☆ Đó không phải giấc mơ. Chỉ là ảo giác thôi. Một giấc mơ giả được tạo ra từ sương mù Hồ Ảo Ảnh──Nói cách khác, là trò đùa của tớ♪
 どう？　楽しめた？=Thấy sao? Có vui không?
 なんで、ねえ……\n理由なんてないわよ♪　私は悪戯妖精だもの、\n心の向くままに悪戯しただけ♪=Tại sao, này... Không có lý do gì cả♪ Tớ là một tiên nữ nghịch ngợm, nên chỉ làm những gì tớ thích thôi♪
 そこにもし、意味があるんだとしたら、\nあんたが自分で見出したんだわ。=Nếu phải tìm ý nghĩa, thì người tìm ra chính là cậu.
@@ -336,7 +336,7 @@
 多少バグがあったって、自分でもよく分からない機能があったって\nかまわないわ。=Dù có vài lỗi nhỏ, cũng không quan trọng nếu có chức năng tớ không hiểu.
 昔のアストルムも悪くなかったし、正直懐かしい気持ちもあるけどね？=Astorm cũ cũng không tệ, và thành thật mà nói, tớ cảm thấy hoài niệm về nó, cậu biết mà?
 あんたがここにいるなら、それでいいわ。\n今のアストルムも結構気に入ってるの。\nあんたが、私は私なんだって言ってくれちゃったんだもの。=Miễn là cậu ở đây, vậy là được. Tớ khá thích Astorm lúc này. Người nói tớ chính là tớ chính là cậu.
-だから、ね。\nこれからも──、その……=Chính vì vậy, từ giờ trở đi ⁇ , ừm...
+だから、ね。\nこれからも──、その……=Chính vì vậy, từ giờ trở đi──, ừm...
 あ、あ、あ、あんたねええっ！？\nせっかく……！　せっかくいい感じのことを言おうとしてるときにっ！\n人の台詞を取るんじゃないわよっ！！=S-S-Sao cậu làm vậy?! Cuối cùng cũng...! Ngay lúc tớ sắp nói điều hay! Đừng cướp lời người ta!!
 
 ……コホン。\nこれからも、よろしくね。=...À ừm. Tớ sẽ nhờ cậu từ giờ trở đi.

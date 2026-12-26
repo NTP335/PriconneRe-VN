@@ -5,7 +5,7 @@ Daring Tact Stories
 Chapter Names
 故郷のために=Vì quê hương thân yêu
 自然と共に駆けるウマ娘=Mã nương tung bước chạy cùng thiên nhiên
-ジオ・テオゴニアの贈り物=Món quà từ Geo Theogonia
+ジオ・テオゴニアの贈り物=Món quà từ Gio Teogonia
 自然と共にあるウマ娘=Mã nương hòa mình cùng thiên nhiên
 
 Chapter 1
@@ -82,8 +82,8 @@ Chapter 1
 コッコロたちが調理した魔物料理を食べながら\nデアリングタクトは未知の『自然』に心を躍らせるのだった。=Vừa thưởng thức món ăn nấu từ ma vật do Kokkoro và {playername} chế biến, \n Daring Tact vừa thấy lòng rộn ràng phấn khích trước "thiên nhiên" chưa từng biết tới.
 
 Chapter 2
-シャドウゴルシとの大レースから少し経ち──\n{playername}とデアリングタクトは\nジオ・テオゴニアを訪れていた。=Ít lâu sau cuộc đại đua với Shadow Golshi──\n{playername} và Daring Tact\nđã đặt chân đến Geo Theogonia.
-ここが、『ジオ・テオゴニア』──\nお話を伺っていた通り、空も大地も、\nランドソルとは全く違いますね。=Đây chính là "Geo Theogonia" ư──\nQuả đúng như lời đồn, từ bầu trời cho đến mặt đất\nđều khác xa hoàn toàn so với Landosol nhỉ.
+シャドウゴルシとの大レースから少し経ち──\n{playername}とデアリングタクトは\nジオ・テオゴニアを訪れていた。=Ít lâu sau cuộc đại đua với Shadow Golshi──\n{playername} và Daring Tact\nđã đặt chân đến Gio Teogonia.
+ここが、『ジオ・テオゴニア』──\nお話を伺っていた通り、空も大地も、\nランドソルとは全く違いますね。=Đây chính là "Gio Teogonia" ư──\nQuả đúng như lời đồn, từ bầu trời cho đến mặt đất\nđều khác xa hoàn toàn so với Landosol nhỉ.
 驚いた？=Ngạc nhiên lắm phải không?
 はい！　それに、何もかもがお菓子でできているなんて。\nこんなおとぎ話みたいな世界、初めてです！=Vâng ạ! Hơn nữa, mọi thứ ở đây đều được làm từ bánh kẹo nữa chứ.\nMột thế giới đẹp như truyện cổ tích thế này, lần đầu tiên em mới thấy đấy ạ!
 ……あら？　あちらのご婦人。\n道の真ん中で立ち止まって、どうしたのかしら……\n少し、声をかけてみましょうか。=...Ơ kìa? Vị phu nhân đằng kia.\nBà ấy đứng khựng lại giữa đường, không biết có chuyện gì thế nhỉ...\nChúng ta lại bắt chuyện hỏi thăm thử xem sao nhé.
@@ -99,7 +99,7 @@ Chapter 2
 あの大荷物を汗一つかかないで運べるなんて、\n他の世界にはこんなにすごい子がいるのねぇ。\nおしゃべりもできて、とっても楽しかったわ！　ありがとう。=Kéo cả một đống hàng to tướng như thế mà không đổ lấy một giọt mồ hôi...\nỞ thế giới khác lại có cô bé tài giỏi đến thế cơ à.\nLại còn được trò chuyện vui vẻ nữa chứ! Cảm ơn cháu nhiều lắm nhé.
 あっ、そうだ！\nよかったら、このキャンディチェリーを持っていってちょうだい。\n今朝採れたばっかりなの。=À, đúng rồi!\nNếu không chê thì hai cháu cầm lấy chỗ kẹo anh đào này mang theo ăn đường đi.\nBác mới hái hồi sáng nay đấy.
 まぁ、良いのですか？=Ôi chao, thế có tiện không ạ?
-ほんの気持ちよ。\nジオ・テオゴニアを楽しんでいってちょうだいね。=Chút tấm lòng của bác thôi mà.\nChúc hai cháu có khoảng thời gian vui vẻ ở Geo Theogonia nhé.
+ほんの気持ちよ。\nジオ・テオゴニアを楽しんでいってちょうだいね。=Chút tấm lòng của bác thôi mà.\nChúc hai cháu có khoảng thời gian vui vẻ ở Gio Teogonia nhé.
 なら、お言葉に甘えていただきますね。\n帰り道、お気をつけて！=Vậy thì cháu xin phép không khách sáo nhận lấy ạ.\nTrên đường về bác nhớ đi đứng cẩn thận nhé ạ!
 力持ちなんだね。=Cậu khỏe thật đấy nhỉ.
 いえ、そんな……この程度の力は、ウマ娘ならみんな持っていますよ。\nもっと力強い先輩もいらっしゃいますし、私なんてまだまだです。=Không có đâu ạ... Sức lực tầm này thì mã nương nào cũng có cả.\nCòn nhiều tiền bối khỏe hơn em gấp bội nữa, em vẫn còn non kém lắm ạ.
@@ -117,7 +117,7 @@ Chapter 2
 あ、ありがとうございます！\n……行ってしまわれましたね。=À, cảm ơn chị nhiều ạ!\n...Chị ấy chạy đi mất rồi nhỉ.
 動物たち、みんな捕まえられてよかったね。=May mà bắt lại được hết đám động vật rồi nhỉ.
 ええ。\nそれに、どの子も元気いっぱいでかわいらしかったです。=Vâng ạ.\nHơn nữa, bé nào cũng tràn đầy năng lượng và dễ thương hết sức.
-その後もデアリングタクトと{playername}は\nジオ・テオゴニア各地を巡っていた。=Sau đó, Daring Tact và {playername} tiếp tục hành trình khám phá khắp mọi miền ở Geo Theogonia.
+その後もデアリングタクトと{playername}は\nジオ・テオゴニア各地を巡っていた。=Sau đó, Daring Tact và {playername} tiếp tục hành trình khám phá khắp mọi miền ở Gio Teogonia.
 はい、どうぞ。\n捜していた杖はこちらですか？=Vâng, của ông đây ạ.\nCây gậy ông đang tìm có phải cây này không ạ?
 おお、これだ！　この杖だよ！\nこいつがないと、この辺りを歩くのも一苦労でね。\nお嬢ちゃんたちすまないねぇ。=Ồ, chính nó rồi! Đúng là cây gậy này rồi!\nKhông có nó thì đi lại quanh vùng này cũng vất vả lắm.\nLàm phiền hai cháu quá, cảm ơn nhiều nhé.
 コボルト族のおじいさん=Ông lão tộc Kobold
@@ -164,7 +164,7 @@ Chapter 2
 いえ、そんな……\n私にはもったいないお言葉です、ライラエル様。=Không dám đâu ạ...\nThần không dám nhận những lời khen ngợi quý báu ấy đâu ạ, thưa Ngài Lyrael.
 ふふ、そんなに硬くならないでください。\nそれから、わたしのことはどうか「ライラエル」と。=Fufu, xin đừng khách sáo gượng gạo như vậy.\nVà cũng xin hãy gọi ta là "Lyrael" thôi nhé.
 あなた方がランドソルを救ったことは、\nペコリーヌ姫よりお聞きしました。=Ta đã nghe Công chúa Pecorine kể lại việc hai người từng góp sức giải cứu Landosol.
-今回あなた方を招いたのは\nそのような方がジオ・テオゴニアを訪れていると知り\n会ってみたい、と思ったからでもあるのです。=Lần này ta mời hai người tới đây cũng là vì khi hay tin những vị anh hùng lập nên chiến công ấy đang ghé thăm Geo Theogonia,\nta rất mong muốn được trực tiếp gặp mặt một lần.
+今回あなた方を招いたのは\nそのような方がジオ・テオゴニアを訪れていると知り\n会ってみたい、と思ったからでもあるのです。=Lần này ta mời hai người tới đây cũng là vì khi hay tin những vị anh hùng lập nên chiến công ấy đang ghé thăm Gio Teogonia,\nta rất mong muốn được trực tiếp gặp mặt một lần.
 ですから今回はお礼として、\nなるべく堅苦しくないものを用意いたしました。\nさ、こちらへどうぞ。=Vì thế, để bày tỏ lòng biết ơn lần này,\nta đã chuẩn bị một buổi tiếp đón thật thoải mái, không câu nệ lễ nghi.\nNào, xin mời hai người lại đây.
 まぁ……！\nこれは……アフタヌーンティーですか？=Ôi chao...!\nĐây là... tiệc trà chiều sao ạ?
 気に入っていただけましたか？\n城のパティシエたちと、わたしの手で。\n腕によりをかけてつくりました。=Không biết hai người có vừa ý không?\nCác thợ làm bánh của lâu đài cùng chính tay ta\nđã trổ hết tài nghệ để chuẩn bị tất cả đấy.
@@ -175,7 +175,7 @@ Chapter 2
 ふふ、ありがとうございます。\nこの茶葉は我が国の特産品。別の世界から来たあなたにも\n気に入ってもらえたならうれしいのですが……=Fufu, cảm ơn lời khen của cô.\nLoại lá trà này là đặc sản của đất nước ta. Nếu đến cả người từ thế giới khác như cô cũng yêu thích thì ta vui lắm...
 もちろんです！\nもし元の世界に持ち帰れるなら、\n友人や先輩方にお勧めしたいほどです。=Dĩ nhiên là thích rồi ạ!\nNếu có thể mang loại trà này về thế giới ban đầu,\nem nhất định sẽ giới thiệu cho bạn bè và các tiền bối cùng thưởng thức.
 紅茶だけではありません。\nこちらのお菓子も、どれも大変美味で……=Không chỉ có hồng trà đâu ạ.\nNhững món bánh ngọt ở đây, món nào cũng ngon tuyệt hảo...
-{playername}さんと共にこの国を巡って感じました。\nジオ・テオゴニアという国は、まさにこの紅茶やお菓子のよう。=Đồng hành cùng {playername}-san dạo quanh đất nước này, em đã cảm nhận được một điều.\nVương quốc Geo Theogonia này thực sự giống hệt như tách hồng trà và những món bánh ngọt này vậy.
+{playername}さんと共にこの国を巡って感じました。\nジオ・テオゴニアという国は、まさにこの紅茶やお菓子のよう。=Đồng hành cùng {playername}-san dạo quanh đất nước này, em đã cảm nhận được một điều.\nVương quốc Gio Teogonia này thực sự giống hệt như tách hồng trà và những món bánh ngọt này vậy.
 明るくかわいらしい彩りの中に、柔らかさと親しみやすさがあり。\n少し味わうだけで、心がふっと安らぐ。=Ẩn sau sắc màu tươi sáng, đáng yêu là sự dịu dàng và gần gũi.\nChỉ cần nếm trải một chút thôi cũng đủ khiến tâm hồn bỗng chốc bình yên nhẹ nhõm.
 特に人々の穏やかさ、優しさは、\nまるで私の故郷の人々のようで──\nみなさんとお話しできて、私まで心が温かくなりました。=Đặc biệt là sự ôn hòa và tốt bụng của người dân nơi đây,\nhệt như những người dân ở quê hương của em vậy──\nĐược trò chuyện cùng mọi người khiến lòng em cũng trở nên ấm áp vô cùng.
 まぁ……！\nそのように感じてもらえたなら、民もとても喜ぶでしょう。=Ôi chao...!\nNếu cô cảm nhận được như vậy, hẳn thần dân của ta sẽ vui mừng khôn xiết.
@@ -183,8 +183,8 @@ Chapter 2
 優雅にお茶会を楽しむライラエルとデアリングタクト。\n真心が詰まったお菓子と共に、二人は会話に花を咲かせるのだった。=Lyrael và Daring Tact cùng nhau tận hưởng buổi tiệc trà thanh nhã.\nBên những món bánh ngọt chứa đựng trọn vẹn tấm chân tình, cả hai say sưa trò chuyện không ngớt.
 
 Chapter 3
-ジオ・テオゴニア観光を終えたデアリングタクトたちは\n改めて己を磨くべく、練習相手を探していた。\nが、しかし……=Sau khi kết thúc chuyến tham quan Geo Theogonia, Daring Tact cùng {playername} đi tìm đối thủ luyện tập để trau dồi thêm bản thân. \n Thế nhưng, có điều là...
-そのすさまじい速さ……まさか、\nジオ・ゲヘナで暴れたっていう、噂の……！？\n……悪いが、練習相手は他をあたってくれ。=Tốc độ kinh thiên động địa đó... Không lẽ nào, \n chính là cô nàng có lời đồn đại từng đại náo ở Geo Gehenna sao...?! \n ...Xin lỗi nhé, nhưng tìm đối thủ luyện tập thì đi hỏi người khác đi.
+ジオ・テオゴニア観光を終えたデアリングタクトたちは\n改めて己を磨くべく、練習相手を探していた。\nが、しかし……=Sau khi kết thúc chuyến tham quan Gio Teogonia, Daring Tact cùng {playername} đi tìm đối thủ luyện tập để trau dồi thêm bản thân. \n Thế nhưng, có điều là...
+そのすさまじい速さ……まさか、\nジオ・ゲヘナで暴れたっていう、噂の……！？\n……悪いが、練習相手は他をあたってくれ。=Tốc độ kinh thiên động địa đó... Không lẽ nào, \n chính là cô nàng có lời đồn đại từng đại náo ở Gio Gehenna sao...?! \n ...Xin lỗi nhé, nhưng tìm đối thủ luyện tập thì đi hỏi người khác đi.
 あんた、あのきれいな目した子と知り合いでしょ？\nあの走りっぷりはすごかったし憧れるけど、\n練習相手になれるかは、正直魔法を使っても自信がないわ……=Cậu quen biết với cô bé có đôi mắt đẹp long lanh kia đúng không? \n Cái dáng chạy thần sầu đó đỉnh thật đấy và tớ cũng ngưỡng mộ lắm, \n nhưng liệu có làm đối thủ luyện tập được hay không thì nói thật, dù có dùng ma pháp tớ cũng chẳng tự tin đâu...
 また断られちゃった……=Lại bị từ chối nữa rồi...
 きれいな目……もしやアーモンドアイさまのことでしょうか？\n各地で様々な方と勝負している、と伺っていましたが、\nこれほど有名になっているとは……=Đôi mắt đẹp... Chẳng lẽ ý họ là Tiểu thư Almond Eye sao ạ? \n Em có nghe nói chị ấy đi tỷ thí với đủ mọi người ở khắp nơi, \n nhưng không ngờ lại nổi tiếng đến mức độ này...

@@ -151,7 +151,7 @@
 ネア=Nea
 プレシア=Precia
 クリア=Quria
-リリ=Riri
+リリ=Lily
 ライラエル=Lyrael
 クルル=Kururu
 ヤマト=Yamato
@@ -163,14 +163,14 @@
 ネビア=Nebbia
 ホウオウ=Ho-oh
 
-ルルィ=Rurui
+ルルィ=Lului
 ヴァイオレット=Violet
 グレイス=Grace
 イロハ=Iroha
 ルイズマリー=Louise Marie
 ソノ=Sono
 リンド=Lind
-ヴルム=Wurm
+ヴルム=Wyrm
 ヴォルガーノ=Volgano
 フレイヤ=Freyja
 アラクネ=Arachne
@@ -192,7 +192,7 @@ Ameth alias
 ミホ=Miho
 エリカ=Erika
 
-リーザ・フレイヤ=Lisa Freyja
+リーザ・フレイヤ=Liza Freyja
 アルシャト=Alshat
 アグライア=Aglaia
 エウロス=Euros

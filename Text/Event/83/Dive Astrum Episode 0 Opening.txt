@@ -1,5 +1,5 @@
 かつて、その始まり=Ngày xửa ngày xưa, mọi chuyện bắt đầu...
-ある日突然、ガイド妖精フィオが{playername}の元を訪れる。なぜ昔の姿に\n戻ったのか、その理由を調べはじめた二人は調査中に『謎のアメス』と遭\n遇、訳の分からぬうちに謎の光に包まれるのであった。=Một ngày nọ, nàng tiên hướng dẫn Fio đột nhiên đến thăm {playername}. Khi cả hai bắt đầu điều tra lý do tại sao cô ấy trở lại hình dáng cũ, họ đã chạm trán với một "Ames bí ẩn" và bị bao bọc trong một luồng sáng kỳ lạ trước khi kịp nhận ra chuyện gì đang xảy ra.
+ある日突然、ガイド妖精フィオが{playername}の元を訪れる。なぜ昔の姿に\n戻ったのか、その理由を調べはじめた二人は調査中に『謎のアメス』と遭\n遇、訳の分からぬうちに謎の光に包まれるのであった。=Một ngày nọ, nàng tiên hướng dẫn Fio đột nhiên đến thăm {playername}. Khi cả hai bắt đầu điều tra lý do tại sao cô ấy trở lại hình dáng cũ, họ đã chạm trán với một "Ameth bí ẩn" và bị bao bọc trong một luồng sáng kỳ lạ trước khi kịp nhận ra chuyện gì đang xảy ra.
 まだ意識がはっきりしてないみたいね。\n仕方ないわね、一応確認よ。=Có vẻ như cậu vẫn chưa hoàn toàn tỉnh táo nhỉ.\nĐành chịu vậy, để tôi xác nhận lại một chút nhé.
 あたしが誰だか分かる？=Cậu có biết tôi là ai không?
 ──それはかつて、確かにあった記憶。=──Đó là những ký ức chắc chắn đã từng tồn tại.
@@ -29,8 +29,8 @@
 あんたね～……ま、無理もないんだけどさ。=Cậu thật là~...... mà, cũng khó trách được cậu.
 だったら自己紹介からね。\nあたしはフィオ。\nレジェンドオブアストルムにかつて存在していたガイド妖精よ。=Vậy thì bắt đầu từ việc giới thiệu bản thân nhé.\nTôi là Fio.\nTôi từng là tiên hướng dẫn tồn tại trong Legend of Astrum.
 まぁナビ妖精とかって呼ばれたりもしてたけど、大した違いはないわ。\n色々あってガイド妖精はほとんど消去されちゃったんだけど、\nあたしとネビアはなんとか生き延びてるってわけ。=Thì, tôi cũng từng được gọi là tiên điều hướng, nhưng cũng chẳng khác biệt mấy đâu.\nVì nhiều lý do mà hầu hết các tiên hướng dẫn đã bị xóa sổ, nhưng tôi và Nebbia bằng cách nào đó vẫn sống sót.
-これがあたしの本来の姿。\nあんたがいつも見てた『アメス』は、あたしたちガイド妖精の\nプロトタイプ……まぁご先祖様みたいな存在の姿だったわけよ。=Đây mới là hình dáng nguyên bản của tôi. "Ames" mà cậu vẫn hay thấy là bản mẫu đầu tiên của các tiên hướng dẫn tụi tôi... giống như là một kiểu tổ tiên vậy.
-これまであたしは、訳が分からないまま『アメス』の体に入ってて、\n元の姿には戻れなかったんだけど……=Cho đến giờ, tôi vẫn ở trong cơ thể của Ames mà không hiểu rõ lý do, và cũng không thể trở lại hình dáng ban đầu, nhưng...
+これがあたしの本来の姿。\nあんたがいつも見てた『アメス』は、あたしたちガイド妖精の\nプロトタイプ……まぁご先祖様みたいな存在の姿だったわけよ。=Đây mới là hình dáng nguyên bản của tôi. "Ameth" mà cậu vẫn hay thấy là bản mẫu đầu tiên của các tiên hướng dẫn tụi tôi... giống như là một kiểu tổ tiên vậy.
+これまであたしは、訳が分からないまま『アメス』の体に入ってて、\n元の姿には戻れなかったんだけど……=Cho đến giờ, tôi vẫn ở trong cơ thể của Ameth mà không hiểu rõ lý do, và cũng không thể trở lại hình dáng ban đầu, nhưng...
 今朝、急にこの姿になってたのよね。\nほんとびっくりだわ。=Sáng nay, đột nhiên tôi lại trở lại hình dáng này.\nThật sự là hết hồn luôn.
 きっかけ……=Tác nhân kích hoạt......
 ……夢を、見てた気がする。=......Tôi cảm giác như mình vừa mơ thấy gì đó.
@@ -38,7 +38,7 @@
 ううん……とにかく。\nどうしてあたしがこの姿に戻ったのか、ちゃんと原因を突き止めないと。=Nhưng thôi...... gác chuyện đó qua một bên.\nTôi cần phải tìm ra nguyên nhân chính xác tại sao mình lại trở lại hình dáng này.
 もちろんあんたに手伝ってもらうわよ。\n拒否権なんてないんだからねっ！=Dĩ nhiên là cậu phải giúp tôi rồi.\nCậu không có quyền từ chối đâu đấy!
 あ、ごめん、ちょっと強引だったわね。\nいけないいけない、昔のノリが出ちゃってるわ。\n気を付けないと……=A, xin lỗi, tôi hơi ép buộc quá nhỉ.\nKhông được không được, cái thói quen hồi xưa lại lộ ra rồi.\nPhải cẩn thận mới được......
-……素のまま、ね。\n別にアメスを演じてたつもりはないんだけど。\nこういうのって、体に引っ張られるものなのかしら。=......Cứ để tự nhiên à.\nTôi cũng không có ý định diễn vai Ames hay gì đâu.\nTôi tự hỏi liệu mấy chuyện này có bị ảnh hưởng bởi cơ thể không nhỉ.
+……素のまま、ね。\n別にアメスを演じてたつもりはないんだけど。\nこういうのって、体に引っ張られるものなのかしら。=......Cứ để tự nhiên à.\nTôi cũng không có ý định diễn vai Ameth hay gì đâu.\nTôi tự hỏi liệu mấy chuyện này có bị ảnh hưởng bởi cơ thể không nhỉ.
 ま、あんたがいいっていうのなら──=Mà, nếu cậu đã nói là không sao thì──
 ほらほら、なにボケっとしてんのっ？\nちゃちゃっと出かける準備をしなさいよね！=Này này, sao cứ đứng thẫn thờ ra đó thế?\nMau mau chuẩn bị để ra ngoài thôi nào!
 あ、着替えは自分でしなさいよ？\n一人前のガイド妖精であるあたしでも、\nそこまでは手伝ってあげないんだから♪=A, quần áo thì cậu tự thay đi nhé?\nCho dù tôi là một tiên hướng dẫn thực thụ,\nthì tôi cũng sẽ không giúp cậu đến mức đó đâu ♪
@@ -70,7 +70,7 @@
 ──ッ……！=──...!
 これは……！？\nなんであんたが……！=Cái này là......!?\nTại sao cậu lại......!
 待ちなさい！\n一体あんたは何を──！=Đứng lại mau!\nRốt cuộc cô định làm cái gì──!
-見慣れない姿の『アメス』との邂逅。\n直後、{playername}とフィオは光に包まれる。\nその輝きは{playername}にとって、なじみのあるものであった。=Cuộc hội ngộ với một "Ames" có hình dáng lạ lẫm.\nNgay sau đó, {playername} và Fio bị bao phủ bởi ánh sáng.\nLuồng sáng đó đối với {playername} là một cảm giác vô cùng quen thuộc.
+見慣れない姿の『アメス』との邂逅。\n直後、{playername}とフィオは光に包まれる。\nその輝きは{playername}にとって、なじみのあるものであった。=Cuộc hội ngộ với một "Ameth" có hình dáng lạ lẫm.\nNgay sau đó, {playername} và Fio bị bao phủ bởi ánh sáng.\nLuồng sáng đó đối với {playername} là một cảm giác vô cùng quen thuộc.
 よーしっ、『mimi』の調整完了。\n悪いね、それ特注の開発機だからさ、チューニングが面倒でね。=Được rồi, điều chỉnh "mimi" đã xong.\nXin lỗi nhé, vì đó là máy phát triển hàng đặt riêng nên việc căn chỉnh hơi rắc rối chút.
 調子はどう？\n気分が悪かったりしない？=Cậu thấy thế nào?\nCó cảm thấy khó chịu ở đâu không?
 うん？\nああ、起き抜けで意識がまだはっきりしてないのかな。\nごめんね～、長々と待たせちゃって。=Hửm?\nÀ, chắc là do vừa mới tỉnh dậy nên ý thức vẫn chưa được minh mẫn nhỉ.\nXin lỗi nhé~, để cậu phải đợi lâu quá.
@@ -85,5 +85,5 @@
 何かきっかけはなかったの？=Có tác nhân nào kích hoạt không?
 素のままのフィオでいいよ。=Cứ để Fio như bình thường là được rồi.
 人が……一人もいない。=Không có...... một bóng người nào cả.
-アメスさま……！？=Ngài Ames......!?
+アメスさま……！？=Ngài Ameth......!?
 ここ、は……？=Nơi này... là đâu......?

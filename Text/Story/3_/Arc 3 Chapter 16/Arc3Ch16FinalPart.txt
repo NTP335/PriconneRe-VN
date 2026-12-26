@@ -209,7 +209,7 @@ Interlude XXVIII
 ああ！\n「準備した」って言ったはずだ！=Đúng vậy!\nĐã bảo là "chuẩn bị trước" rồi mà!
 ──やれ！\nヴァイオレット！！=──Lên đi!\nViolet!!
 お二人とも！\nノウェム様から、合図をいただきました……！=Cả hai người!\nTôi đã nhận được tín hiệu từ Novem-sama rồi……!
-ヴルムを貶めた敵の首魁──決して許すことはできません。\n用意はよろしいですね、ネフィ＝ネラ媛。=Thủ lĩnh của phe địch kẻ đã hạ nhục Wurm── tuyệt đối không thể dung thứ.\nCô đã chuẩn bị sẵn sàng chưa, Vương nữ Nephy Nella.
+ヴルムを貶めた敵の首魁──決して許すことはできません。\n用意はよろしいですね、ネフィ＝ネラ媛。=Thủ lĩnh của phe địch kẻ đã hạ nhục Wyrm── tuyệt đối không thể dung thứ.\nCô đã chuẩn bị sẵn sàng chưa, Vương nữ Nephy Nella.
 何時也と、ライラエル姫。\n幻境竜后──其の罪科、万死に値せん。=Bất cứ lúc nào cũng đều sẵn sàng, Công chúa Lyrael.\nHuyễn Cảnh Long Hậu── tội trạng của ả, có chết vạn lần cũng không rửa hết.
 ──fauna　of　whale　falls.\n大いなる命、神なる勇魚。\n冥海の慈しみをご照覧あれ──『イサナミ』。=──fauna of whale falls.\nSinh mệnh vĩ đại, thần ngư dũng mãnh.\nXin hãy chứng giám cho lòng từ bi của biển cả cõi minh ty── 『Isanami』.
 甘く、優しく、嫋やかに。\n愛する者たちと結ぶ調和が、わたしの力となるでしょう──\n『パルフェクト』。=Ngọt ngào, dịu dàng và thướt tha.\nSự hòa hợp kết nối cùng những người ta yêu thương sẽ trở thành sức mạnh của tôi──\n『Parfect』.
@@ -378,7 +378,7 @@ Interlude XXIX
 これは……シャドウ！？\nなぜ、このような場所に……！=Cái này là…… Shadow sao!?\nTại sao tụi chúng lại xuất hiện ở một nơi như thế này cơ chứ……!
 ──ネフィ＝ネラ様たちの御不在を狙って？\n空のあの異変と、何か関係が？\n……しかも、このシャドウたち……、様子が──=──Chúng đang cố tình nhắm vào khoảng thời gian nhóm của Nephy Nella-sama vắng mặt sao?\nLiệu chuyện này có mối liên hệ gì với hiện tượng dị thường trên bầu trời kia không nhỉ?\n……Đã vậy, lũ Shadow này…… tình trạng của chúng trông có vẻ──
 『苦しい、苦しい、苦しい……』\n『たすけて、たすけて……』\n『みんな、どこ……』=『Đau đớn quá, đau đớn quá, đau đớn quá……』\n『Cứu tôi với, cứu tôi với……』\n『Mọi người đâu hết rồi, ở đâu vậy……』
-リリ……！=Riri……!
+リリ……！=Lily……!
 ぶぅー！=Bù~!
 プレシアさんっ……！？\nまだ、寝ていなくては……！=Precia-san……!?\nEm vẫn cần phải nằm nghỉ ngơi thêm nữa chứ……!
 だいじょぶ。\nでも──=Em không sao đâu.\nNhưng mà──

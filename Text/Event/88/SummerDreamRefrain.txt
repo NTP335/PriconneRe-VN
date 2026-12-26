@@ -822,7 +822,7 @@ Chapter 6
 話を聞いてくれた彼らのために、\nできることをする……それでいい。=Tôi sẽ làm mọi thứ tôi có thể cho họ, những người đã lắng nghe tôi... Đó là tất cả những gì tôi cần làm.
 さようなら──\n自分の願いも忘れた、愚かな『わたし』……！=Tạm biệt, "tao" ngốc nghếch đã quên ước muốn của chính mình...!
 すきあり。\nシュヴァイン・クラプフェン。=Mở cửa. Schwein Krapfen.
-なっ──\nデュスノミア……！=Cái gì--... Dysnomia...! ( TLNote: Một trong những con gái của Eris trong thần thoại )
+なっ──\nデュスノミア……！=Cái gì--... Dysnomia...!
 『わたし』を囮にして、拘束を……！？\nしかも、わたしの持つ情報よりもずっと強力な……！=Dùng "tao" làm mồi nhử để thành công trói chặt tao...?! Hơn nữa, cô ta mạnh hơn rất nhiều so với dữ liệu tao có về cô ta...!
 油断したわね。\nこの時を待っていたわ。=Mày đã lơ là. Tao đã chờ đợi khoảnh khắc này.
 記録と共にわたしの想いを流し込む。\n……もういいのよ。=Tao sẽ đổ cả tình cảm vào bản ghi dữ liệu này. ...Thế là đủ.
@@ -963,7 +963,7 @@ Finale
 ……ごめんなさい。\nこれまでのこと……=...Em xin lỗi. Về tất cả những gì em đã gây ra...
 望まぬ提案なら、この話は忘れてもらって構わない。\n……傷つけることは、わたしの真意ではないから。=Nếu đây là đề nghị không mong muốn, xin hãy quên nó đi. ...Đó không phải ý định làm tổn thương anh.
 つぐなうの。\nだいじ。\nパパ、いってた。=Sửa sai. Là quan trọng. Papa. Đã nói.
-だから。\nリリも。クリアも。わたしも。\nがんばる。=Chính vì vậy. Riri cũng vậy. Quria cũng vậy. Mình cũng vậy. Chúng ta. Đang cố gắng. Hết sức.
+だから。\nリリも。クリアも。わたしも。\nがんばる。=Chính vì vậy. Lily cũng vậy. Quria cũng vậy. Mình cũng vậy. Chúng ta. Đang cố gắng. Hết sức.
 だから。エリスも。\nだいじょぶ。\nおねがい、します。=Vậy nên, Eris. Em cũng vậy. Không sao. Rất vui. Được. Cộng tác. Cùng em.
 ええ……\nこちらこそ、よろしくお願いします。=Ừ... Em cũng vậy. Em cũng rất mong được thế.
 じゃ。はなそ。\nこれからの。こと。=Được. Đi thôi. Đến. Những gì. Tiếp theo.

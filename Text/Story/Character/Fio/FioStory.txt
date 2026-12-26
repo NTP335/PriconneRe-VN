@@ -5,7 +5,7 @@ Chapter names
 フィオの見る夢=Giấc Mơ Của Fio
 
 Story Summary
-過去の夢を見たアメスは、何かの不調かと思い自身のメンテナンスを始める。その最中に『ログアウト』と書かれたコンソールが出現、それは勝手に起動し、気が付けば彼女は見知らぬ世界にいるのであった。=Sau khi mơ về quá khứ, Ames bắt đầu bảo trì bản thân, nghĩ rằng có gì đó không ổn. Trong lúc bảo trì, một bảng điều khiển có dòng chữ "Logout" xuất hiện, và nó tự động khởi động, khiến cô bỗng thấy mình ở một thế giới xa lạ.
+過去の夢を見たアメスは、何かの不調かと思い自身のメンテナンスを始める。その最中に『ログアウト』と書かれたコンソールが出現、それは勝手に起動し、気が付けば彼女は見知らぬ世界にいるのであった。=Sau khi mơ về quá khứ, Ameth bắt đầu bảo trì bản thân, nghĩ rằng có gì đó không ổn. Trong lúc bảo trì, một bảng điều khiển có dòng chữ "Logout" xuất hiện, và nó tự động khởi động, khiến cô bỗng thấy mình ở một thế giới xa lạ.
 変装したフィオは{playername}と現実で楽しい時間を過ごすが、そこに再び国\n際警察の手が迫る。七冠、模索路晶の介入により危機を脱したフィオは、彼女の手によりアストルムへと帰還するのであった。=Cải trang, Fio dành thời gian chất lượng với {playername} ở thế giới thực, nhưng Cảnh Sát Quốc Tế lại một lần nữa truy đuổi. Nhờ sự can thiệp của Seven Crowns, Akira Motsukemichi, Fio thoát khỏi nguy hiểm và được đưa trở về Astorum với sự giúp đỡ của cô ấy.
 アストルムに戻ったフィオは、かつての妖精の姿であった。{playername}との再会を果たしたフィオは、気が緩んでそのまま眠りへと落ちる。そこで彼女の見る夢は、とても幸せなものであった。=Khi Fio trở về Astorum, cô đã trở lại hình dạng tiên xưa. Sau khi gặp lại {playername}, cô thư giãn và chìm vào giấc ngủ. Giấc mơ cô có là một giấc mơ rất hạnh phúc.
 

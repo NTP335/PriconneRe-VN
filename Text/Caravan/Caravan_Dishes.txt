@@ -42,10 +42,10 @@ r:"^このターンに振るダイスの目が必ず「(\d+)」になる。$"=L�
 ペコリーヌの満腹ツインおにぎり=Onigiri Đôi Thỏa Mãn Của Pecorine
 コッコロのゆるりと休憩サラダ=Salad Thư Giãn Thoải Mái Của Kokkoro
 キャルの絶品五つ星バーガー=Burger 5 Sao Ngon Một Cách Của Kyaru
-リリのコツコツまい進かしわ餅=Kashiwa Mochi Chậm Rãi Vững Chắc Của Riri
+リリのコツコツまい進かしわ餅=Kashiwa Mochi Chậm Rãi Vững Chắc Của Lily
 プレシアの食いしん坊ぶーぶー肉まん=Bánh Bao Heo Bu-Bu Đẳng Cấp Của Precia
 クローチェのフルパワーポテトサラダ=Salad Khoai Tất Cả Sức Mạnh Của Croce
-リマの不思議なスイートアップル=Quả Táo Ngọt Bí Ẩn Của Rima
+リマの不思議なスイートアップル=Quả Táo Ngọt Bí Ẩn Của Lima
 ニノンのオリジナル一二三寿司=Sushi Hifumi Độc Bản Của Ninon
 クレジッタの開運お菓子盛り合わせ=Đĩa Bánh Ngọt May Mắn Của Creditta
 リノの「時は金時」かき氷=Đá Bào "Thời Gian Là Tiền" Của Rino
@@ -151,7 +151,7 @@ r:"^このターンに振るダイスの目を必ず「(\d)」に、次のター
 ---Effects---
 【料理】=[Nấu ăn]
 【イベント】=[Sự kiện]
-【仲間】=[Bạn bè]
+【仲間】=[Bạn đồng hành]
 
 発動中の効果一覧=Danh sách Hiệu ứng Đang hoạt động
 ダイス 残り3回=3 Lần Lăn Thêm
@@ -260,13 +260,13 @@ sr:"^(.+)を([0-9,]+)個獲得…$"=Nhận được $2 x $1.
 
 キャルが食べたい物を挟み込んだハンバーガー。香ばしいパンとお肉の香りが食欲を刺激する。魔物でない素材で作られた、冒険中に食べるにはゴージャスすぎる一品、とキャルは信じている。=Một chiếc hamburger dùng nguyên liệu Kyaru yêu thích. Mùi thơm của bánh mì nướng và thịt kích thích vị giác. Là món ăn làm hoàn toàn từ nguyên liệu không phải quái vật, Kyaru nghĩ ăn bữa ăn xa hoa như vậy trên đường là phí phạm.
 
-リリが作った柏餅……の中でも、上手く作れた選りすぐりの品。最高の素材を使用した上、失敗した分はリリが自分で食べてしまったため単価でみるとかなりの高級品となっている。=Kashiwa-mochi ngon nhất của Riri... trong số những cô làm. Ngoài việc dùng nguyên liệu hàng đầu, Riri tự ăn những lần thất bại, khiến đây là món ăn rất tốn kém trên mỗi đơn vị.
+リリが作った柏餅……の中でも、上手く作れた選りすぐりの品。最高の素材を使用した上、失敗した分はリリが自分で食べてしまったため単価でみるとかなりの高級品となっている。=Kashiwa-mochi ngon nhất của Lily... trong số những cô làm. Ngoài việc dùng nguyên liệu hàng đầu, Lily tự ăn những lần thất bại, khiến đây là món ăn rất tốn kém trên mỗi đơn vị.
 
 プレシアが選び抜いた具を詰め込んだ肉まん。\n彼女の希望で、通常の肉まんの数倍のサイズに\nなっている。味もボリュームも満点でハッピー\n間違いなしですよ♪とは調理担当クリアの談。=Một chiếc bao tử hepsteam nhân đầy nguyên liệu Precia chọn. Theo yêu cầu của cô, nó lớn vài lần so với bao tử hepsteam bình thường. Theo Quria, đầu bếp phụ trách; hương vị và khối lượng đều tuyệt vời, sự thỏa mãn gần như chắc chắn♪
 
 クローチェがフルパワーで作ったポテトサラダ。本来はガレットを作ろうとしたが、うっかり握り潰してしまったため、軌道修正して仕上げた一品。経緯はともかく味は非常に美味である。=Món salad khoai tây này được Croce làm với toàn bộ sức mạnh. Ý định ban đầu là làm potato galette, nhưng cô vô tình nghiền nát nó, nên chuyển hướng làm món này thay thế. Bất kể chuyện gì xảy ra, nó vẫn rất ngon.
 
-リマがネネカにもらったリンゴで作った秘密の\nスイーツ。爽やかな酸味と濃厚な甘さがまるで\n魔法のようなバランスでお互いを引きたてており\n食べた者をたちまち虜にしてしまうという。=Món tráng miệng ẩn được làm từ quả táo Rima nhận từ Neneka. Vị chua nhẹ tươi mát và vị ngọt đậm đà bổ sung cho nhau tạo nên sự cân bằng thực sự ma thuật, mê hoặc bất kỳ ai chỉ một miếng.
+リマがネネカにもらったリンゴで作った秘密の\nスイーツ。爽やかな酸味と濃厚な甘さがまるで\n魔法のようなバランスでお互いを引きたてており\n食べた者をたちまち虜にしてしまうという。=Món tráng miệng ẩn được làm từ quả táo Lima nhận từ Neneka. Vị chua nhẹ tươi mát và vị ngọt đậm đà bổ sung cho nhau tạo nên sự cân bằng thực sự ma thuật, mê hoặc bất kỳ ai chỉ một miếng.
 
 クレジッタが考案した、ジオ・テオゴニアで流通\nしているチョコの貨幣の盛り合わせ。一見すると\n金貨を口に入れるおバカさんではあるが、通貨を\n食べるという背徳感が隠し味となっている。=Bộ sưu tập đồng tiền sô cô la lưu hành trong Gio Teogonia, được Creditta sáng chế. Ban đầu, có thể thấy ngốc khi ăn tiền của mình, nhưng cảm giác phi đạo đức khi tiêu thụ tiền tệ tạo nên một sở thích cần phải dần dần cảm nhận.
 
@@ -301,7 +301,7 @@ sr:"^(.+)を([0-9,]+)個獲得…$"=Nhận được $2 x $1.
 コッコロの指導により料理の腕を上げたランファ\nが手作りした肉じゃが。まだ改善の余地はある\nものの、不器用なランファが誰かのために積み\n重ねた努力を思うととてもおいしく味わえる。=Sau khi nhận được nhiều hướng dẫn từ Kokkoro về cách nấu ăn, Ranpha làm món thịt kho khoai củ homestyle này. Có chỗ để cải thiện, nhưng biết rằng Ranpha vụng về thông thường đã cố gắng nhiều như thế nào vì người khác khiến dạ dày bạn ngập tràn niềm vui.
 
 アユミの隠密ガトーインビジブル=Gâteau Invisible của Ayumi
-気が付くとリリの手元にあった不思議なお菓子。一見普通のケーキだが、内部に様々な具材が隠れるように入っている。複雑で重層的な味わいを見せる様は、まるで誰かさんのよう。=Trước khi biết chuyện, Riri tìm thấy một chiếc bánh kỳ lạ trong tay. Nhìn qua, nó giống như chiếc bánh thông thường, nhưng có nhiều nguyên liệu ẩn bên trong. Hương vị phức tạp và nhiều lớp khiến bạn nhớ đến ai đó.
+気が付くとリリの手元にあった不思議なお菓子。一見普通のケーキだが、内部に様々な具材が隠れるように入っている。複雑で重層的な味わいを見せる様は、まるで誰かさんのよう。=Trước khi biết chuyện, Lily tìm thấy một chiếc bánh kỳ lạ trong tay. Nhìn qua, nó giống như chiếc bánh thông thường, nhưng có nhiều nguyên liệu ẩn bên trong. Hương vị phức tạp và nhiều lớp khiến bạn nhớ đến ai đó.
 
 「マイルマス」「トレジャーマス」をスキップして移動できる。効果は1ターンの間継続する。=Bạn sẽ bỏ qua ô Mile và ô Kho báu khi di chuyển. Hiệu ứng kéo dài trong 1 lượt.
 
@@ -320,10 +320,10 @@ sr:"^(.+)を([0-9,]+)個獲得…$"=Nhận được $2 x $1.
 
 
 出たダイスの目が奇数だった場合、\nライバルを1ターン休みにできる=Nếu mặt xúc xắc có số chấm lẻ, bạn có thể lấy một lượt đi của đối thủ.
-【仲間】出たダイスの目が奇数だった場合、ライバルを1ターン休みにできる=[Bạn] Nếu tổng số chấm xúc xắc là số lẻ, bạn có thể cho đối thui mất một lượt.
+【仲間】出たダイスの目が奇数だった場合、ライバルを1ターン休みにできる=[Bạn đồng hành] Nếu tổng số chấm xúc xắc là số lẻ, bạn có thể cho đối thui mất một lượt.
 
 出たダイスの目が偶数だった場合、\n+1進める=Nếu tổng số chấm xúc xắc là số chẵn, di chuyển tới +1.
-【仲間】出たダイスの目が偶数だった場合、1マス分多く進める=[Bạn] Nếu tổng số chấm xúc xắc là số chẵn, di chuyển tới một ô.
+【仲間】出たダイスの目が偶数だった場合、1マス分多く進める=[Bạn đồng hành] Nếu tổng số chấm xúc xắc là số chẵn, di chuyển tới một ô.
 \n「まとめて３個」モードでダイスを振ると、\n出現中の仲間効果は消失します。\nダイスを振ってもよろしいですか？=\nNếu bạn tung xúc xắc ở chế độ "Ba cùng một lúc",\ntất cả hiệu ứng đồng hành đang hoạt động sẽ biến mất.\nBạn có chắc muốn tung xúc xắc?
 
 
@@ -346,11 +346,11 @@ sr:"^(.+)を([0-9,]+)個獲得…$"=Nhận được $2 x $1.
 
 この我に店番させるとは…全て買わねば許さぬぞ我が国庫に貢献するが良い=Nghĩ tới việc ngươi bắt ta trông coi cửa hàng... Ta sẽ không tha thứ trừ khi ngươi mua hết mọi thứ. Đóng góp vào kho báu của ta đi.
 ギガンティックローチェ、おひとついかがですかっ？格納庫用意して下さいねっ=Thử món Đá Cứng Khổng Lồ nhé? Xin hãy chuẩn bị một nhà kho!
-…リマさんのブロマイド？買い取るに決まってらぁ！なんでも持ってけ泥棒っ！=...Bromure của Rima ư? Tất nhiên ta sẽ mua! Lấy bất cứ thứ gì cậu muốn, tên trộm!
+…リマさんのブロマイド？買い取るに決まってらぁ！なんでも持ってけ泥棒っ！=...Bromure của Lima ư? Tất nhiên ta sẽ mua! Lấy bất cứ thứ gì cậu muốn, tên trộm!
 アナライズっ！本日のオススメ商品は～…こちらですっ♪=Phân tích! Món được khuyên dùng hôm nay là... món này♪
 クルルをお求めですかっ？それならお礼に、こちらの jewels もどうぞですよ～♪=Cậu đang tìm Kururu? Vậy như một lời cảm ơn, xin hãy nhận những viên ngọc này nữa♪
 よぅ！　今日の俺さまは門番じゃなく、店番だぜメモピ～スフィア～てな！=Ê! Hôm nay tao không phải người gác cổng, tao là chủ cửa hàng—Memo-Pi~Sphere~!
-こ、この格好は…ヴルムが集客効果があると言って……本当でしょうか？=B-bộ đồ này là... Wurm nói sẽ thu hút khách... Có thật không vậy?
+こ、この格好は…ヴルムが集客効果があると言って……本当でしょうか？=B-bộ đồ này là... Wyrm nói sẽ thu hút khách... Có thật không vậy?
 はっ！　ヒーローさんからお代なんて頂けないです！どうぞどうぞ…え、ダメ？=À! Tôi không thể nhận thanh toán từ một anh hùng! Xin mời cứ tự nhiên... Hả, không?
 
 

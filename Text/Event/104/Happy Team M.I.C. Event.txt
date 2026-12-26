@@ -11,7 +11,7 @@ Chapter Names
 ありがとうの輝き=Ánh hào quang của lòng biết ơn
 
 Opening
-クリスマスが近づくある日──\n休業日のアルケス錬金堂では、\n上機嫌なイロハの歌声が響いていた。=Một ngày nọ khi Giáng Sinh đang đến gần──\nBên trong Xưởng Chế Tác Alces đang ngày nghỉ,\ntiếng hát vui vẻ tràn đầy hứng khởi của Iroha vang vọng khắp nơi.
+クリスマスが近づくある日──\n休業日のアルケス錬金堂では、\n上機嫌なイロハの歌声が響いていた。=Một ngày nọ khi Giáng Sinh đang đến gần──\nBên trong Alces Atelier đang ngày nghỉ,\ntiếng hát vui vẻ tràn đầy hứng khởi của Iroha vang vọng khắp nơi.
 Holy　Night　夜空を駆け抜け～君がいる場所～♪\n見つけて抱きしめにゆ～く～よ～♪=Holy Night, băng qua bầu trời đêm~♪\nĐến nơi cậu đang chờ~♪\nTớ sẽ tìm thấy và ôm chặt lấy cậu~♪
 ──おっと！=...Ối chà!
 今日はカルミナライブをソノちゃんと～♪\n見に行く約束なんだよ～～♪=Hôm nay mình có hẹn đi xem buổi diễn trực tiếp của Carmina cùng với Sono-chan đó nha~~♪
@@ -110,14 +110,14 @@ Chapter 1
 はいですはいですっ♪\nみなさんをお元気に、お幸せになっていただくため！\nグランドリームパークからはせ参じましたです～っ♪=Vâng ạ vâng ạ♪ Để giúp mọi người luôn khỏe mạnh và hạnh phúc! Em đã tức tốc chạy tới từ Grand Dream Park đây ạ~♪
 やっほー！　クルルおねーちゃん久しぶりー！\n来てくれると思ってたよー！=Yoho! Chị Kururu lâu rồi không gặp! Em biết ngay là chị sẽ tới mà!
 もちろんですます～っ♪\nみなさんの溜息を減らす大作戦なんて、素晴らしすぎですよ～♪\nクルルでよければ、喜んで参加させていただきますですっ！=Tất nhiên rồi ạ~♪ Đại kế hoạch giảm bớt tiếng thở dài của mọi người thì tuyệt vời quá chừng luôn ạ~♪ Nếu chị Kururu đây được góp mặt thì chị rất sẵn lòng tham gia ạ!
-うん！　よろしくおねがいします！\nそれから、ナーナおねえちゃんも……=Vâng ạ! Nhờ chị giúp đỡ nhé! Rồi cả chị Nana nữa...
-ダーダ、がん゛ばる゛ね゛～…=N-Nana sẽ cố gắng hết sức nhaaaa~...
+うん！　よろしくおねがいします！\nそれから、ナーナおねえちゃんも……=Vâng ạ! Nhờ chị giúp đỡ nhé! Rồi cả chị Naana nữa...
+ダーダ、がん゛ばる゛ね゛～…=N-Naana sẽ cố gắng hết sức nhaaaa~...
 ひゃわっ！？\nナっちゃん、風邪引いてます～～～っ！？=Á á á!? Nacchan bị cảm lạnh rồi sao~~~!?
-ナーナおねえちゃん、しっかり～～っ！？=Chị Nana, cố lên, tỉnh táo lại đi chị ơi~~!?
-う゛う゛……ジオ・ゲヘナからごっぢに来だら\n寒すぎでえぇぇ……\nごべん゛ね゛ぇ゛ぇ゛。=Ư ư... từ Geo Gehenna đi sang bên này... lạnh cóng quá đi mất... xin lỗi mọi người nhaaaaa.
+ナーナおねえちゃん、しっかり～～っ！？=Chị Naana, cố lên, tỉnh táo lại đi chị ơi~~!?
+う゛う゛……ジオ・ゲヘナからごっぢに来だら\n寒すぎでえぇぇ……\nごべん゛ね゛ぇ゛ぇ゛。=Ư ư... từ Gio Gehenna đi sang bên này... lạnh cóng quá đi mất... xin lỗi mọi người nhaaaaa.
 流行の風邪とは関係なさそうだけど……=Có vẻ không liên quan tới đợt cảm cúm đang lưu hành này nhỉ...
-あー、ジオ・ゲヘナはずっとアチアチだもんねー\n寒暖差でちゃったかー=À, Geo Gehenna lúc nào cũng nóng hầm hập mà nhỉ. Chắc tại chênh lệch nhiệt độ quá mức rồi.
-じゃ、ナーナおねーちゃんはイロハたちの錬金堂で休んでて。\nあとで薬とご飯をもってくよ！=Thế thì chị Nana cứ về Xưởng Chế Tác của bọn em nghỉ ngơi đi nhé. Lát nữa em mang thuốc với đồ ăn sang cho!
+あー、ジオ・ゲヘナはずっとアチアチだもんねー\n寒暖差でちゃったかー=À, Gio Gehenna lúc nào cũng nóng hầm hập mà nhỉ. Chắc tại chênh lệch nhiệt độ quá mức rồi.
+じゃ、ナーナおねーちゃんはイロハたちの錬金堂で休んでて。\nあとで薬とご飯をもってくよ！=Thế thì chị Naana cứ về Xưởng Chế Tác của bọn em nghỉ ngơi đi nhé. Lát nữa em mang thuốc với đồ ăn sang cho!
 ぴぃ～っ。\nみんな本当にごべぇぇぇん……=Pií~~. Mọi người ơi xin lỗi thật nhiều nha...
 お大事にね。=Giữ gìn sức khỏe nhé.
 ナっちゃんが心配しないで休めるように\nクルルが100倍頑張りますですっ！\nそれでそれで、わたしは何をすればいいんでしょうかっ？=Để Nacchan có thể yên tâm nghỉ ngơi, Kururu sẽ cố gắng gấp 100 lần ạ! Vậy thì vậy thì, chị phải làm gì bây giờ?
@@ -132,7 +132,7 @@ Chapter 1
 こうして、ハッピーチームM.I.Cは活動を開始したのだった。=Và thế là, Happy Team M.I.C chính thức bắt đầu các hoạt động của mình.
 
 Chapter 2
-日を改めて、【アルケス錬金堂】のギルドハウスに集まったミミたちは、\n{playername}から大きな荷物を渡された。=Vào một ngày khác, Mimi và mọi người tụ họp tại hội quán của [Xưởng Chế Tác Alces], nơi {playername} trao cho họ một kiện hàng lớn.
+日を改めて、【アルケス錬金堂】のギルドハウスに集まったミミたちは、\n{playername}から大きな荷物を渡された。=Vào một ngày khác, Mimi và mọi người tụ họp tại hội quán của [Alces Atelier], nơi {playername} trao cho họ một kiện hàng lớn.
 じゃーん！！=Tèn ten!!
 ハッピーチームM.I.C=Happy Team M.I.C
 これが、ハッピーチームM.I.Cのユニフォーム！？\nすごくかわいいですますっ！=Đây là đồng phục của Happy Team M.I.C sao ạ?!\nDễ thương hết chỗ nói luôn ạ!
@@ -299,7 +299,7 @@ Chapter 3
 ハッピーチームM.I.C、クルル＆かばばん君隊！\n再始動ですます～っ！=Happy Team M.I.C, Biệt đội Kururu & Kababan-kun!\nChính thức tái khởi động đây ạ~!
 
 Chapter 4
-アルケス錬金堂の店内を、イロハは忙しく走り回っていた。=Bên trong Xưởng Chế Tác Alces, Iroha đang tất bật chạy ngược chạy xuôi giải quyết đủ thứ việc.
+アルケス錬金堂の店内を、イロハは忙しく走り回っていた。=Bên trong Alces Atelier, Iroha đang tất bật chạy ngược chạy xuôi giải quyết đủ thứ việc.
 錬金素材の棚卸しでしょ～、注文の管理でしょ～\nゴミ出しにお店の掃除……あとやることは～\nソノちゃんの看病にルイちゃんのベッドの下のチェックでしょ～=Nào là kiểm kê nguyên liệu luyện kim này~, quản lý đơn đặt hàng này~, đổ rác rồi dọn dẹp cửa hàng... Còn việc cần làm nữa là~ chăm sóc cho Sono-chan rồi kiểm tra gầm giường của Lou-chan này~
 んーやることが山積みだ～……そうだっ！\nルイちゃんに頼んで『分身できる秘薬』作ってもーらお！\nおーいルイちゃーん……は、まだ出張中だった。=Ừm... việc chất đống như núi luôn~... À, đúng rồi! Nhờ Lou-chan làm cho "Bí Dược Phân Thân" đi! Lou-chaaaan ơiii... à, chị ấy vẫn đang đi công tác mất rồi.
 ……ソノちゃんも風邪でダウンしてるし、仕方ありませんな。\nってことでイロハ！　一日カンチョーやりまーすっ！=...Sono-chan cũng đang đổ bệnh vì cảm lạnh nên đành chịu vậy. Thế nên là Iroha đây! Sẽ đảm nhận chức Thụt Két Một Ngày đây!

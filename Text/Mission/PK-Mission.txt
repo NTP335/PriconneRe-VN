@@ -12,4 +12,4 @@ r:"^(\[[0-9A-F]{6}\])?プリンセスナイトRANK(\d+)を達成しよう(\[-\])
 
 r:"^(\[[0-9A-F]{6}\])?ノードを(\d+)個強化完了しよう(\[-\])?$"="$1Nâng cấp $2 nút. $3"
 
-ちょっとあんた、報酬が\n受け取れるじゃない！\n忘れずにチェックなさい。\nアメス様との約束よ？=Này cậu! Cậu có thể nhận phần thưởng của mình đấy! Đừng quên kiểm tra. Đó là lời hứa với Ames-sama, nhé?
+ちょっとあんた、報酬が\n受け取れるじゃない！\n忘れずにチェックなさい。\nアメス様との約束よ？=Này cậu! Cậu có thể nhận phần thưởng của mình đấy! Đừng quên kiểm tra. Đó là lời hứa với Ameth-sama, nhé?

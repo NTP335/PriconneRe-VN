@@ -92,7 +92,7 @@ r:"^([0-9.]+)th Anniversary カウントダウンログインボーナス$"=Thư
 r:"^([0-9.]+) Year Anniversary スペシャル$"=Đặc biệt Kỷ niệm $1 năm
 期間限定ストーリーの通知=Thông báo Cốt truyện Giới hạn thời gian
 r:"^([0-9.]+) Year Anniversary カウントダウンログインボーナスの開催期間中、通知を表示するか設定します。$"=Bộ Kỷ niệm $1 năm để hiển thị thông báo trong sự kiện thưởng đăng nhập đếm ngược.
-謹賀新年 お正月ログインボーナス」2日目「大吉=⁇ Thưởng đăng nhập Ngày Tết ⁇ Ngày 2, ⁇ Đại cát ⁇
+謹賀新年 お正月ログインボーナス」2日目「大吉="Thưởng đăng nhập Ngày Tết" Ngày 2, "Đại cát"
 
 sr:"^「ログインボーナス」(\d+日)目で獲得したアイテムです。$"="Vật phẩm nhận được vào ngày $1 của "Thưởng đăng nhập"."
 sr:"^「(.+)キャンペーン」(\d+日)目で獲得したアイテムです。$"="Vật phẩm nhận được vào ngày $2 của "Chiến dịch $1"."

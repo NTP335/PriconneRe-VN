@@ -75,5 +75,5 @@
 な、なんでもありませんっ！\nえへへ……☆=K-Không có gì! Ehehe... ☆
 ……わたしたち、これからどうしたらいいんでしょうか……=...Từ đây chúng ta phải làm gì đây...?
 アメスの声によって、\n{playername}の身に起きている事態を知ったぺコリーヌたち。\nしかしどうしたらいいか分からず、夕暮れの教室で立ち尽くすのだった。=Hai người khám phá ra điều đang xảy ra với {playername} thông qua giọng nói của Ameth. Họ rời khỏi lớp học buổi tối, không có chút manh mối nào về việc tiếp theo nên làm gì.
-『自らの力に耐えられなくなりつつある{playername}を救うため、この世界に\n隔離した』アメスにそう告げられた{playername}とペコリーヌは、これから先\nどうしたらいいのか、不安を抱く。='{playername} được Ames nói rằng {playername} bị cô lập trong thế giới này để cứu cậu ấy khỏi việc không thể chịu đựng được sức mạnh của chính mình.' {playername} và Pecorine lo lắng về việc từ đây nên làm gì.
+『自らの力に耐えられなくなりつつある{playername}を救うため、この世界に\n隔離した』アメスにそう告げられた{playername}とペコリーヌは、これから先\nどうしたらいいのか、不安を抱く。='{playername} được Ameth nói rằng {playername} bị cô lập trong thế giới này để cứu cậu ấy khỏi việc không thể chịu đựng được sức mạnh của chính mình.' {playername} và Pecorine lo lắng về việc từ đây nên làm gì.
 裂け目に手を伸ばす。=Vươn tay chạm vào khe nứt.

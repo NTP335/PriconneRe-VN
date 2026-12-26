@@ -11,7 +11,7 @@ Chapter Names
 サツキ復活祭、そして…=Lễ Hội Phục Hồi Của Satsuki, Và...
 
 Opening
-行方不明になっていた{playername}が帰還した後。\nジオ・ニヴルヘルでは、リーザの凶矢からヴァイオレットをかばって\n死亡したサツキのお別れ会が開かれていた。=Sau khi {playername} mất tích trở về, một đám tang được tổ chức ở Gio Nivlhel cho Satsuki, người đã chết để bảo vệ Violet khỏi mũi tên chết người của Lisa.
+行方不明になっていた{playername}が帰還した後。\nジオ・ニヴルヘルでは、リーザの凶矢からヴァイオレットをかばって\n死亡したサツキのお別れ会が開かれていた。=Sau khi {playername} mất tích trở về, một đám tang được tổ chức ở Gio Nivlhel cho Satsuki, người đã chết để bảo vệ Violet khỏi mũi tên chết người của Liza.
 あれから、バタバタちて忙ちかったでしゅけど。\nう、うじゅる……とうとう、この日でしゅね。=Từ đó trôi qua bận rộn và nhốn nháo nhé. N-Ngụm... Cuối cùng, ngày cũng đã đến rồi nhé.
 う、うん……でも、まだ信じらんね……\nサツキちゃんが呪いの矢で死んじまったなんて。=D-Dạ... Nhưng em vẫn không thể tin nổi... Satsuki-chan chết vì một mũi tên nguyền rủa.
 あ、ユキノ姉しゃま。騎士しゃんでしゅよ。\n騎士しゃん、今日はご列席いただきありがとうございましゅ。\n姫姉しゃまに代わって、ご挨拶申し上げましゅ。=À, Đại Chị Yukino. Kishi-shan đã đến rồi. Kishi-shan, cảm ơn ngài đã đến tham dự hôm nay nhé. Em đứng ra chào đón thay cho Công Chúa...
@@ -38,7 +38,7 @@ Opening
 サ、サツキちゃ……！？\nき、聞いでだ……？=S-Satsuki-chan...!? N-Người có đang nghe...?
 サ、サツキ姉しゃまみたいに、仁義を切る練習をしてたんでしゅ。\nどうでちたか……？=Ch-Chúng em đã luyện tập bài nói trang trọng để giống Đại Chị Satsuki. Người nghĩ sao...?
 手が逆だ。突き出すのは左じゃねェ。右だ。\n……何でまた仁義なんだ？=Tay ngươi hoàn toàn sai. Không phải tay trái đưa ra. Là tay phải. ...Và tại sao ngươi lại cố gắng để trang trọng?
-サ、サツキちゃんも、リーザちゃんもしゃべり上手だども。\n三魔姫属ん中で、あてはそうじゃねぇから……=C-Cả người và Lisa-chan đều là người nói giỏi, Satsuki-chan. Em cũng là một phần của Ba Công Chúa Ma Quỷ, nhưng...
+サ、サツキちゃんも、リーザちゃんもしゃべり上手だども。\n三魔姫属ん中で、あてはそうじゃねぇから……=C-Cả người và Liza-chan đều là người nói giỏi, Satsuki-chan. Em cũng là một phần của Ba Công Chúa Ma Quỷ, nhưng...
 マネすれば、なんかコツつかめんじゃねぇかなって。\nあ、あて、口下手で、あがり症なとこあっから……=Em-em nghĩ rằng nếu thử bắt chước người, em sẽ nắm bắt được cách nói. T-Tuy nhiên em không giỏi nói chuyện... và em dễ bị căng thẳng...
 ……え、えらい人とか、男の人と話す時は、特に……=...Đ-Biệt nhất là khi nói chuyện với người quan trọng hoặc đàn ông...
 あたちも小姓として、お客しゃまを接待しゅることも多いでしゅし。\n姫姉しゃまの威厳を保ちたくて、滑舌を鍛えたかったんでしゅ。=Là một trang chủ, em thường phải chào đón khách. Em muốn-luyện tập để có cách phát âm trơn tru để giữ vững phong thái của Công Chúa...
@@ -119,7 +119,7 @@ Chapter 1
 ん？\n俺、透けてねェか……？=Hả? Tôi... đã trở nên trong suốt...?
 さあな。\n俺も頭がぼうっとしてんだ。\n体までぼうっとしちまったようだが……=Ai biết. Đầu tôi choáng váng. Có vẻ toàn thân tôi cũng không khác gì...
 服の話じゃねェ。体の話だ。\n……てぇか、人の体をジロジロ見るもんじゃねェぜ。=Tôi không nói về quần áo. Mà là cơ thể. ...Ý tôi là, cậu không nên nhìn chằm chằm vào cơ thể người khác.
-チ。リザ公め。\n思い出したぜ……てこたぁ、俺ァ死んだのか。=Tch. Con đầy tớ đáng nguyền rủa, Duchess Lisa. Giờ tôi nhớ ra... Nói ngắn gọn, tôi đã chết?
+チ。リザ公め。\n思い出したぜ……てこたぁ、俺ァ死んだのか。=Tch. Con đầy tớ đáng nguyền rủa, Duchess Liza. Giờ tôi nhớ ra... Nói ngắn gọn, tôi đã chết?
 ……や、死んだんだよな？\nこりゃ何だ？=...T-Tôi đáng lẽ đã chết rồi, đúng không? Vậy cái này là sao?
 化けて出たってか？\nお姫を守れたなら、未練なんざねェんだが……=Cậu nói tôi đã trở về từ mộ? Nếu tôi đã bảo vệ được Công Chúa, thì tôi chẳng có gì hối tiếc...
 ……ああ。\n悔いはねェよ。=...Ừ. Chẳng có gì hối tiếc chút nào.
@@ -494,7 +494,7 @@ Chapter 4
 や、夜叉峠出る時に、埋め合わせするって、約束したし……\nあ、案内してぇんだ……=T-Tại Yasha Pass lần trước tôi đã hứa sẽ bù đắp cho cậu... N-Nên tôi muốn dẫn cậu đi xem...
 あ、あん時はその……あて、慌てると力の制御が利かなくなるから。\n騎士さのこと、凍らせんじゃねぇかって、怖くて……\n先行っちったけど……=Lúc đó, ừm... N-Nếu tôi hoảng loạn, tôi sẽ không kiểm soát được sức mạnh. Tôi sợ mình có thể đã đóng băng cậu, Kishi-sa... nên tôi đã chạy đi...
 で、でもこのままじゃ、臆病なままだし……\n申し訳ねぇし、嫌だなって……=N-Nhưng mà cứ thế này...! Tôi vẫn sẽ là chính mình, nhút nhát và hèn nhát... Tôi cảm thấy tệ và không muốn thế...
-ジオ・ニヴルヘルのこと……し、知ってもらえたら、うれしいし……\n……そ、それに……あ、あてのことも……=T-Tôi sẽ rất vui nếu cậu biết... về Gio Niflhel... V-Và... à, về tôi...
+ジオ・ニヴルヘルのこと……し、知ってもらえたら、うれしいし……\n……そ、それに……あ、あてのことも……=T-Tôi sẽ rất vui nếu cậu biết... về Gio Nivlhel... V-Và... à, về tôi...
 そ、そだなあ……や、やっぱ涼しいとこかな……\nあて、暑いの苦手だから、過ごしやすくて……\n氷河の割れ目なんかだと、また静かで落ち着けんだ……=Đ-Để tôi nghĩ... T-Tôi đoán là điểm nổi bật là nó rất lạnh. Tôi không thích nóng, nên ở đây dễ chịu và thoải mái... Đặc biệt là ngay đây, trong khe nứt của sông băng...
 ほ、他にもあるよ。かき氷がうめぇとか……\nあっ、こ、今度騎士さにも、食わしてあげるね……\nあ、あての、手作りでよかったら、だけど……=T-Trong còn có cả những thứ khác nữa, tất nhiên! Ví dụ, đá bào rất ngon... À. T-Lần sau tôi sẽ mời cậu ăn, Kishi-sa... À, n-nhưng là tự làm nếu cậu không phiền...
 タ、タタタタ、タイプ……！？\nえ、ええ！？　タイプ！？=K-K-K-KIỂU...?! C-CÁI GÌ?! KIỂU GÌ?!
@@ -547,7 +547,7 @@ Player Prompts
 久遠氷河の好きなところを教えてほしい。=Hãy nói cho tôi biết điều bạn thích về nơi này.
 あっ。あそこにあるのがプリンです！=À, kia là pudding kìa!
 うん、プリンは確保したよ！=Ừ, tôi hiểu rồi!
-なんてこったパンナコッタ……＼ド／=Tất nhiên rồi! (Nante kotta!) Đó là panna cotta... \ba-dum ts/ \n( TLNote: it's a pun )
+なんてこったパンナコッタ……＼ド／=Tất nhiên rồi! Đó là panna cotta... \ba-dum ts/
 ユキノさんの好きなタイプを教えて。=Nói cho tôi biết kiểu người cậu thích đi, Yukino-san.
 
 New Titlecards
@@ -567,10 +567,10 @@ Chapter 5
 ……そうだ、プリンだ。\nなんで気づかなかった……──=...Đúng rồi, pudding. Tại sao tôi không nhận ra...?
 ──呪術で体が死に近づけば、食べ物は受けつけねェ。\nだが、ミヤコは俺の体でプリンを食ってやがった。うまそうにな。=...Khi cơ thể cậu gần chết do lời nguyền của dark elf, cậu sẽ không thể ăn được. Nhưng Miyako đã ăn pudding bằng cơ thể của tôi. Trông nó trông ngon lành.
 つまり、ミヤコが取り憑いた俺の体は、まだ死んでねェ。=Nói cách khác, cơ thể mà Miyako chiếm hữu vẫn chưa chết.
-リザ公は体じゃなく、\n魂に作用する呪いを使ったんだろうよ。=Bá tước phu nhân Lisa chắc hẳn đã sử dụng một lời nguyền ảnh hưởng đến linh hồn, chứ không phải cơ thể.
+リザ公は体じゃなく、\n魂に作用する呪いを使ったんだろうよ。=Bá tước phu nhân Liza chắc hẳn đã sử dụng một lời nguyền ảnh hưởng đến linh hồn, chứ không phải cơ thể.
 そもそも、ターゲットだったお姫はゾンビだ。\n普通に殺っても、死なねェ。元から死んでるからな。=Đầu tiên, mục tiêu, Công chúa, là một xác sống. Ngay cả khi cậu giết cô ấy theo cách thông thường, cô ấy cũng sẽ không chết. Cô ấy đã chết ngay từ đầu.
 だから、魂に作用する呪術を使った。\nいつもの呪災の矢じゃなくてな。\nそれなら、ミヤコがうまそうにプリンを食ってた説明がつく。=Đó là lý do tại sao cô ấy dùng lời nguyền tác động lên linh hồn -- chứ không phải mũi tên nguyền rủa thông thường của cô ấy. Điều đó giải thích tại sao Miyako lại ăn pudding với vẻ thích thú như vậy.
-……こうして、俺が存在してるってこたァ。\nリザ公の野郎、本気でお姫を殺すつもりはなかったのかもな。=...Và vì vậy, tôi vẫn còn tồn tại. Có lẽ tên khốn Lisa đó chưa bao giờ định giết Công chúa thẳng tay.
+……こうして、俺が存在してるってこたァ。\nリザ公の野郎、本気でお姫を殺すつもりはなかったのかもな。=...Và vì vậy, tôi vẫn còn tồn tại. Có lẽ tên khốn Liza đó chưa bao giờ định giết Công chúa thẳng tay.
 仮死状態に、留めるつもりだったんだろう。=Cô ấy có lẽ đang cố gắng để cô ấy trong trạng thái chết treo.
 だがミヤコによって、\n体からはじき出された俺は、その反動で目を覚ました。=Tuy nhiên, Miyako đã đánh bật tôi ra khỏi cơ thể, và phản lực đó đã đánh thức linh hồn tôi.
 ……ミヤコに借りができたな。\n奴は、ただプリンを食いたかっただけだろうが。=...Heh. Có lẽ tôi nợ Miyako một lần. Dù cô ấy chẳng quan tâm -- cô ấy có lẽ chỉ muốn ăn pudding thôi.
@@ -621,7 +621,7 @@ Chapter 5
 霊体のサツキ……異界の騎士の話だったか。=Linh hồn Satsuki... Câu chuyện tôi nghe được đến từ hiệp sĩ từ thế giới khác.
 もうよいだろう。\nユキノは異界人にそそのかされておるのだ。=Đủ rồi. Các người đang bị lừa bởi người ngoài thế giới khác đó, Yukino.
 皆も、先の件は記憶に新しいだろう。\n奴らが黒曜宮に足を踏み入れ、【ウォーロック】を招き入れたこと。=Tôi chắc chắn mọi người đều nhớ chuyện gì vừa xảy ra gần đây. Khi họ bước chân vào Cung Điền Obsidian và mời những tội phạm "Phù Thủy" vào.
-リーザによるサツキ殺害も、アストルムという異世界──\n連中の世界の側で起きたことだ。\n偶然と片づけるには、あまりにも都合が良すぎるとは思わないか？=Ngay cả cái chết của Satsuki dưới tay Lisa cũng xảy ra ở phía bên kia -- trong thế giới khác mà họ gọi là "Astrum". Các người không thấy hơi quá may mắn nếu gạt đi như một sự trùng hợp?
+リーザによるサツキ殺害も、アストルムという異世界──\n連中の世界の側で起きたことだ。\n偶然と片づけるには、あまりにも都合が良すぎるとは思わないか？=Ngay cả cái chết của Satsuki dưới tay Liza cũng xảy ra ở phía bên kia -- trong thế giới khác mà họ gọi là "Astrum". Các người không thấy hơi quá may mắn nếu gạt đi như một sự trùng hợp?
 ヴァイオレット姫は異界人に友好的な立場を取られているが、\n我々は、もう少し慎重になるべきだろう。=Công Chúa Violet đã có thái độ thân thiện với những người ngoài thế giới khác này, nhưng chúng ta nên cẩn thận hơn một chút.
 異界人は、この国を混乱に陥れようとしているのかもしれぬのだから。\n無論、今回の件に関しても。=Những người ngoài thế giới khác có thể đang cố gắng lật đổ đất nước này. Tất nhiên, logic đó cũng áp dụng cho sự kiện này.
 やはり、これ以上混乱の種を抱えるべきではないな。=Như tôi nghĩ, chúng ta nên tránh bất kỳ nguồn gốc bất ổn nào.
@@ -856,7 +856,7 @@ Finale
 あっ、そうです！　ダークエルフ族の男がナイフを捨てるのを見まして。\n上等な刃物ですし、要らないなら自分がもらっちゃおうって……\nただ、それが枕刀だとは、知らなかったんです……=À, đúng rồi! Tôi thấy một người Dark Elf ném một con dao đi. Nó là lưỡi dao chất lượng cao, nên tôi nghĩ nếu hắn không cần thì tôi lấy luôn... Tuy nhiên, tôi không biết đó là một 'gối kiếm'...
 ってわけだ。そのダークエルフ族の男も呼んである。\n締め上げたら、伯爵の名前が挙がったぜ。=Và đó là câu chuyện của hắn. Vì vậy tôi cũng đã gọi 'người Dark Elf' này tới. Sau khi tôi đánh hắn một trận, một cái tên nhất định đã được nhắc tới. Của cậu, Bá tước.
 ど、どうも…………ダークエルフ族の男です……=C-Chào... Tôi là người Dark Elf trong vụ này...
-リザ公後任の、ダークエルフ族の代表になれるよう力添えするからって、\n伯爵に裏取引を持ちかけられて、欲に目が眩んだって教えてくれたよ。=Hắn nói với tôi rằng Bá tước đã đề nghị một thỏa thuận bí mật để giúp hắn kế nhiệm Nữ công tước Lisa làm đại diện của người Dark Elf, và hắn bị tham lam che mắt.
+リザ公後任の、ダークエルフ族の代表になれるよう力添えするからって、\n伯爵に裏取引を持ちかけられて、欲に目が眩んだって教えてくれたよ。=Hắn nói với tôi rằng Bá tước đã đề nghị một thỏa thuận bí mật để giúp hắn kế nhiệm Nữ công tước Liza làm đại diện của người Dark Elf, và hắn bị tham lam che mắt.
 枕刀の紛失は別れの会を早め、お姫と鬼族の関係悪化を狙った計画。\n夜叉峠での魔物騒ぎは、緊急会議で親分を出し抜くためだったってな。=Việc mất 'gối kiếm' của tôi là một kế hoạch để đẩy nhanh lễ kỷ niệm tang lễ và làm xấu đi mối quan hệ giữa Công chúa và bộ lạc oni. Trong khi vụ tai nạn quái vật tại Đèo Yasha dường như là một nỗ lực để lừa tộc trưởng không tham dự cuộc họp khẩn cấp.
 お姫の成長で、非主流派に転落したからって。\nしょうもねェ画描きやがって。=Tất cả chỉ vì cậu bị bỏ qua khi Công chúa bắt đầu đảm nhận vai trò của mình. Một kế hoạch nhỏ nhen biết bao.
 そ、そんな男、私は知らん！\n貴様が無理やりそう言わせたんだろう！=T-Người đó...! Tôi không biết hắn chút nào! Cậu ép hắn phải nói thế!
@@ -895,17 +895,17 @@ Finale
 おや、ミヤコセンパイじゃないですか。\nサツキがお世話になったみたいで。=Ôi chao, nếu không phải Miyako-senpai. Có vẻ như lần này Satsuki được chị chăm sóc rồi.
 そうなの、コーハイ！\nだから、そのプリンもよこせなの。=Đúng vậy, hậu bối! Vì vậy pudding cậu đang cầm ở đó... cũng nên thuộc về ta.
 フフ。相変わらず元気そうで、私もうれしいです。\nプリンは少し残念ですが。=Hehe. Mình mừng là cậu vẫn khỏe re như mọi khi. Nhưng mà, giao cái pudding này đi hơi tiếc thật.
-あ、そうそう。残念といえば、リーザですよ。\n復活祭に来てないんですか？=À, đúng rồi, đúng rồi. Nói về chuyện tiếc nuối, thôi nói về Lisa đi. Cô ấy không tham dự Lễ Hội Phục Sinh này à?
+あ、そうそう。残念といえば、リーザですよ。\n復活祭に来てないんですか？=À, đúng rồi, đúng rồi. Nói về chuyện tiếc nuối, thôi nói về Liza đi. Cô ấy không tham dự Lễ Hội Phục Sinh này à?
 来るわけねェだろ。=Cô ấy đâu thể nào tới được.
-リーザ、どうしているのでしょうね……=Lisa... Mình tự hỏi cô ấy đang làm gì đây...
+リーザ、どうしているのでしょうね……=Liza... Mình tự hỏi cô ấy đang làm gì đây...
 サ、サツキちゃんも蘇ったんだし。\nいつか、仲直りできるといいけど……=R-Rồi, giờ Satsuki-chan đã trở về... Mình mong một ngày nào đó chúng ta có thể làm lành với nhau...
 そう簡単にはいかねェさ。\nお姫のタマ狙ったんだ。=Chuyện đó sẽ không dễ dàng thế đâu. Cô ta đã nhắm vào linh hồn của Công Chúa.
 だがあいつにも、迷いがあったはずだ。\nでなけりゃ、俺が庇う暇もなかった。=Nhưng mà, đứa con gái đó... chắc chắn phải có chút nghi ngờ. Nếu không, mình đã không có thời gian để bảo vệ nó.
-……いずれにせよ。\nリザ公にはケジメをつけてもらわねェとな。=...Dù sao đi nữa, chúng ta cần phải thanh toán sổ sách với Duchess Lisa.
-じゃあ罰として、ミヤコセンパイ監修のもと、\nリーザには、プリンを作らせましょう。山ほど。=Vậy thì, như một hình phạt, dưới sự giám sát của Miyako-senpai, mình sẽ bắt Lisa làm pudding. Một ngọn núi pudding.
+……いずれにせよ。\nリザ公にはケジメをつけてもらわねェとな。=...Dù sao đi nữa, chúng ta cần phải thanh toán sổ sách với Duchess Liza.
+じゃあ罰として、ミヤコセンパイ監修のもと、\nリーザには、プリンを作らせましょう。山ほど。=Vậy thì, như một hình phạt, dưới sự giám sát của Miyako-senpai, mình sẽ bắt Liza làm pudding. Một ngọn núi pudding.
 流石、コーハイなの。\nミヤコも賛成なの♪=Đúng như mong đợi của hậu bối. Miyako cũng tán thưởng kế hoạch đó♪
 フ。いいじゃねェか。\n生きる楽しみが一つ増えた。=Heh. Hay phải không? Có vẻ mình lại có thêm một thứ để mong chờ.
-{playername}たちの働きによって、完全復活を果たしたサツキ。\nグレイスの発言をきっかけに、リーザのケジメ案は大喜利大会と化し、\nサツキ復活祭は大いに盛り上がるのだった。=Nhờ nỗ lực của {playername} và mọi người, Satsuki đã hoàn toàn bình phục. Nhận xét của Grace biến kế hoạch thanh toán sổ sách với Lisa thành thói quen thường ngày của cô ấy, và lễ hội kết thúc trong thành công vang dội.
+{playername}たちの働きによって、完全復活を果たしたサツキ。\nグレイスの発言をきっかけに、リーザのケジメ案は大喜利大会と化し、\nサツキ復活祭は大いに盛り上がるのだった。=Nhờ nỗ lực của {playername} và mọi người, Satsuki đã hoàn toàn bình phục. Nhận xét của Grace biến kế hoạch thanh toán sổ sách với Liza thành thói quen thường ngày của cô ấy, và lễ hội kết thúc trong thành công vang dội.
 
 Player Prompts
 乾杯！=Nâng ly!

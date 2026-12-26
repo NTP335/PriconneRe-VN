@@ -67,7 +67,7 @@ Summary:
 えん、せき？=A, 'bữa tiệc'?
 いわゆる、パーティーですね。\n兄様、いかがなさいますか？=Là một bữa tiệc phải không? Nii-sama, anh nghĩ sao?
 もちろん、喜んで。=Tất nhiên là tôi rất vui rồi.
-ふふっ、良かった。\nではリンド、ヴルム。メイド長らとともに、準備をはじめるように。=Hehe, thật tốt. Vậy thì, Lind, Wurm. Các cô hãy bắt đầu chuẩn bị với các đầu bếp và mọi người.
+ふふっ、良かった。\nではリンド、ヴルム。メイド長らとともに、準備をはじめるように。=Hehe, thật tốt. Vậy thì, Lind, Wyrm. Các cô hãy bắt đầu chuẩn bị với các đầu bếp và mọi người.
 「かしこまりました」\n「……かしこまりました」=「Hiểu rồi.」「...Chắc chắn.」
 ああ、それと──=Ồ, và─
 騎士。\n────=Kỵ sĩ──
@@ -270,7 +270,7 @@ Summary:
 たとえ後ろめたいことがなくとも、\n誰かの目のある場所では、できない話もあると思うからです。=Bởi vì ngay cả khi ngài không có gì phải xấu hổ với chúng tôi, tôi cảm thấy có những điều mọi người không thể nói trước mặt người khác.
 どうして僕なんですか？=Vậy sao lại là "tôi"?
 ペコリーヌ姫には、プリンセスとしての立場があるでしょう。\nキャルは、心を開いてくれるにはまだ時間がかかるでしょう。=Công chúa Pecorine có hoàn cảnh riêng của mình khi là một công chúa. Còn về Kyaru, sẽ cần thêm một chút thời gian trước khi cô ấy mở lòng với chúng ta.
-コッコロやリリたちは、程度の違いこそあれ\n騎士の意向に従う者たちだと見ました。=Kokkoro, Riri và mọi người khác đều là những người sẽ lắng nghe ước nguyện của Knight, bất kể mức độ khác nhau.
+コッコロやリリたちは、程度の違いこそあれ\n騎士の意向に従う者たちだと見ました。=Kokkoro, Lily và mọi người khác đều là những người sẽ lắng nghe ước nguyện của Knight, bất kể mức độ khác nhau.
 よって、こうした秘密の会談の相手には\nあなたが最適だと考えたわけです。=Vì vậy, tôi nghĩ ngài sẽ là đối tác tốt nhất cho những cuộc họp bí mật này.
 今ここには、わたしとあなたしかいません。\n言いにくいこともあるかもしれませんが……\nどうか聞かせていただけますか、騎士。=Bây giờ chỉ có ngài và tôi ở đây.\nCó thể sẽ khó để nói cho tôi biết hoàn cảnh của ngài, nhưng... xin hãy nói đi, Knight.
 あなた方の──本当の目的を。\n何を求めて、この世界に来たのかを……=Mục đích thực sự của ngài. Điều ngài tìm kiếm khi đến thế giới này...
@@ -372,7 +372,7 @@ Cutscene:
 たたた大変なんですますお姫さまっ！\nなななんだか黒幕っぽい女のひとがセンセンフコクを～っ！！=T-T-T-Thật khủng khiếp, Bệ hạ! V-V-Vì lý do nào đó, một người phụ nữ dường như là kẻ chủ mưu đã tuyên chiến!
 状況は、粗方把握しています。\nヴォルガーノ、城の入り口は？=Tôi đã nắm bắt sơ lược tình hình. Volgano, tình hình ở cổng lâu đài thế nào?
 しばらくヘーキだ。\n俺の子分たちにゃ、なんかあったらすぐに全部の門を\n閉めるように言ってあっからな。=Sẽ ổn thôi một thời gian. Tôi sẽ báo thuộc hạ đóng ngay tất cả cổng nếu có chuyện gì xảy ra.
-良いでしょう。\nではリンド、ヴルム。街の皆を城に避難させるように。\nわたしは──=Rất tốt. Vậy thì, Lind, Wurm. Di tản mọi người trong thành đến lâu đài. Còn tôi─
+良いでしょう。\nではリンド、ヴルム。街の皆を城に避難させるように。\nわたしは──=Rất tốt. Vậy thì, Lind, Wyrm. Di tản mọi người trong thành đến lâu đài. Còn tôi─
 わたしは城外に打って出て、魔物たちを一掃します。=Tôi sẽ ra ngoài và quét sạch bọn quái vật bên ngoài lâu đài.
 お、お待ちくださいライラエルさま！\nそれってまた、『王家の装備』を使うってことですよね……！？=K-Khoan đã, Nữ sĩ Lyrael! Điều đó cũng có nghĩa là ngài sẽ dùng 『Royal Equipment』 lần nữa?!
 ダ、ダメですっ！\nいくら姫さまだって、あんなに敵がたくさんいたんじゃ……！=K-Không! Ngay cả Bệ hạ cũng không thể đối phó với nhiều kẻ thù như vậy cùng lúc...!
@@ -537,13 +537,13 @@ Chapter 3:
 Summary:
 城外に現れた魔物退治に向かう一同。リンドたちはライラエルから住民の避難誘導を命じられたが、彼女を想い、皆で国を守ることを選ぶ。一同は心を一つにしたジオ・テオゴニアの人々と共に魔物に立ち向かっていく。=Mọi người đang trên đường đi tiêu diệt những con quái vật xuất hiện bên ngoài lâu đài. Lind và những người khác được Lyrael ra lệnh sơ tán dân cư, nhưng họ lựa chọn ở lại và chiến đấu cùng cô ấy để bảo vệ đất nước. Cùng với người dân Gio Teogonia, họ đoàn kết và sẵn sàng đối mặt với quái vật.
 
-ライラエルや{playername}たちは城の外に向かい、\nキャッスル・オブ・パルフェの大広間には\nリンドとヴルムが残されていた。=Laiael, {playername}, và những người khác đi ra bên ngoài lâu đài, để lại Lind và Wurm trong đại sảnh Lâu đài Parfait
-ちょっと、私たちも急ぎましょヴルム……！\nライラエルさまから、\n街の人たちの避難誘導を任されてるんだから……！=Này, chúng ta cũng nhanh lên đi, Wurm...!\nCông chúa Lyrael đã giao phó cho chúng ta việc sơ tán người dân thành phố...!
+ライラエルや{playername}たちは城の外に向かい、\nキャッスル・オブ・パルフェの大広間には\nリンドとヴルムが残されていた。=Laiael, {playername}, và những người khác đi ra bên ngoài lâu đài, để lại Lind và Wyrm trong đại sảnh Lâu đài Parfait
+ちょっと、私たちも急ぎましょヴルム……！\nライラエルさまから、\n街の人たちの避難誘導を任されてるんだから……！=Này, chúng ta cũng nhanh lên đi, Wyrm...!\nCông chúa Lyrael đã giao phó cho chúng ta việc sơ tán người dân thành phố...!
 ……だる。=...Phiền phức thật.
 はぁっ！？　こ、こんなときに……！\nだるいとか面倒とか、言ってる場合じゃないでしょう！？\nライラエルさまたちが、戦いに出られているのに……！=Hả?! Ở lúc như thế này mà...! Bây giờ không phải lúc để nói những chuyện "mệt mỏi" và "phiền phức" chứ?!\nDù Lyrael và những người khác đang ra trận chiến đấu...!
 それは、そうだけど。\n……てか。=Đúng thật...\nTuy nhiên...
 王家の装備関係なしで。\nうちのお姫さまは、ペコリーヌさんと違って\n戦いに慣れてるワケじゃないって思う。=Không có Trang Bị Hoàng Gia, tôi không nghĩ Bệ hạ quen chiến đấu như Pecorine.
-そ、そんなこと！\nヴルムに言われなくても、知ってるわよ……！！\n私だって、すっごい心配してるの！=K-Không phải thế!\nKhông cần em nói đâu, Wurm...!! Tôi cũng thực sự lo lắng mà!
+そ、そんなこと！\nヴルムに言われなくても、知ってるわよ……！！\n私だって、すっごい心配してるの！=K-Không phải thế!\nKhông cần em nói đâu, Wyrm...!! Tôi cũng thực sự lo lắng mà!
 姫さまが、争いごとを好まれないのも知ってる！\nクローチェさんたちみたいに戦えるなら、とっくに行ってるわよ！\nでも……でも……！=Tôi biết Bệ hạ không thích chiến đấu!\nNếu tôi có thể chiến đấu như Croce và những người khác, tôi đã làm từ lâu rồi! Nhưng... Nhưng...!
 じゃあ、私になにができるっていうの……！=Vậy tôi có thể làm gì...?!
 ……姉貴もさ。\nたまにはサボったらいいんじゃん。=...Cũng vậy thôi, chị. Chị nên trốn việc một chút đi
@@ -640,18 +640,18 @@ Summary:
 祖国と同胞、そして主を守るため。\nジオ・テオゴニアの民衆は\n手に手に慣れない武器を持ち、魔物の群れへと立ち向かう。=Để bảo vệ quê hương, đồng đội, và Chủ nhân, người dân của Gio Teogonia đã đứng lên, vũ khí xa lạ trong tay, khi đối mặt với đàn quái vật.
 まもの。\nおおすぎ。=Quái vật.\nQuá nhiều.
 ……そうですね。\n兄様たちからは、\n決して無理をしないようにと仰せつかっておりますが……=...Hình như vậy.\nNii-sama và những người khác bảo em đừng ép bản thân quá, nhưng...
-はい、リリちゃん。\nこの世界のみなさん、とっても良くしてくれて。\n力になりたいって、がんばりどころだって……わたしもそう思います。=Em hiểu rồi, Riri-chan.\nMọi người trong thế giới này đã rất tốt bụng với chúng ta. "Tôi muốn giúp họ",\n"Tôi muốn cố gắng hết sức vì họ" ...Em cũng cảm thấy giống vậy.
+はい、リリちゃん。\nこの世界のみなさん、とっても良くしてくれて。\n力になりたいって、がんばりどころだって……わたしもそう思います。=Em hiểu rồi, Lily-chan.\nMọi người trong thế giới này đã rất tốt bụng với chúng ta. "Tôi muốn giúp họ",\n"Tôi muốn cố gắng hết sức vì họ" ...Em cũng cảm thấy giống vậy.
 はい！\n修行の成果、今こそ……！=Vâng! Đã đến lúc thể hiện kết quả của việc luyện tập rồi!
 いっぱい、だすよ──=Em sẽ dốc hết sức─
 『シャドウ・スプリット』……！=『Shadow Split』……！
-リリさんたち、すごい……！\nたくさんの分身で、魔物たちを押し返すなんて……！=Nhóm của Riri thật tuyệt vời...!\nĐẩy lùi quái vật với hàng loạt bản sao...!
+リリさんたち、すごい……！\nたくさんの分身で、魔物たちを押し返すなんて……！=Nhóm của Lily thật tuyệt vời...!\nĐẩy lùi quái vật với hàng loạt bản sao...!
 すごいけど、でも。\n前は２、３人出すだけでしんどそうだったのに\n10人以上も影を増やすとか……=Thật tuyệt, nhưng... Trước đây, chỉ phóng ra hai ba bóng đã khiến họ kiệt sức rồi, mà giờ đang có hơn mười bóng...
 そ、それだけ無理してるってこと……？=C-Chẳng lẽ họ đang ép bản thân quá sức...?
 ……たぶんね。=...Có lẽ.
 ……\n私たちも、もっと戦えたらいいのに……=...Ước gì chúng ta có khả năng chiến đấu hơn...
-──リンドちゃん、ヴルムちゃん！\n鳥人族の子が羽をケガしちゃったわ、手当てをお願い！=─Lind-chan, Wurm-chan!\nĐứa trẻ người chim bị thương cánh rồi! Làm ơn chữa cho nó!
+──リンドちゃん、ヴルムちゃん！\n鳥人族の子が羽をケガしちゃったわ、手当てをお願い！=─Lind-chan, Wyrm-chan!\nĐứa trẻ người chim bị thương cánh rồi! Làm ơn chữa cho nó!
 そうよね、戦う以外にもやれることはたくさんあるしっ……=Đúng vậy, còn nhiều việc khác chúng ta có thể làm ngoài chiến đấu...
-もうっ、ヴルム！\nあなたも手伝って！=Nào, Wurm!\nCậu cũng giúp đi!
+もうっ、ヴルム！\nあなたも手伝って！=Nào, Wyrm!\nCậu cũng giúp đi!
 ……はい、姉さん。=...Vâng, chị.
 ジオ・テオゴニアの人々の戦列に加わる【アルターメイデン】。\nその後方──=Alter Maiden đã gia nhập hàng ngũ của người dân Gio Teogonia.\nTrong khi đó, phía sau họ─
 ほんとはわたしたち、護衛役なのに……！\nみなさんが倒し損ねた魔物たちを\n城の前でお掃除するだけなんて……！=Chúng tôi đáng lẽ là lính canh...!\nChỉ cần dọn sạch những tên lạc đã lọt qua phía trước lâu đài, nhưng...!
@@ -670,7 +670,7 @@ Summary:
 おう、クロ！\n姫さんは無事かよ！？=Này, Cro!\nCông chúa ổn chứ?!
 はいっ、大丈夫ですっ！\nお城に戻られましたので！\nお医者さまにお手当てしてもらってると思いますっ！=Vâng, ổn rồi!\nCông chúa đã về lâu đài rồi! Tôi nghĩ bác sĩ đang chữa cho người!
 わたしもまだまだ戦えますよっ！\nちょっと遠いですけど、ナイトさんから充填してもらってますし！\nヴォルさんたちのほうはどうですかっ？=Em cũng vẫn có thể chiến đấu! Hơi xa một chút, nhưng Naito-san đang sạc điện cho em!\nCòn Vol và những người khác thì sao?
-リリ嬢ちゃんたちが気張ってくれてるおかげで、今んとこ\nなんとかなっちゃいるけどな。ウチの連中はケンカ慣れしてねェし、\nどうにかして魔物の元栓閉めないことにゃ──=Nhờ cô Riri và những người khác cố gắng, chúng tôi đã tạm thời qua được. Người của chúng tôi chưa quen chiến đấu, nên phải tìm cách ngăn quái vật ở nguồn nào đó~
+リリ嬢ちゃんたちが気張ってくれてるおかげで、今んとこ\nなんとかなっちゃいるけどな。ウチの連中はケンカ慣れしてねェし、\nどうにかして魔物の元栓閉めないことにゃ──=Nhờ cô Lily và những người khác cố gắng, chúng tôi đã tạm thời qua được. Người của chúng tôi chưa quen chiến đấu, nên phải tìm cách ngăn quái vật ở nguồn nào đó~
 いっ、いってぇー！！\nいてえよぉ、ママー！=O-Owwww!!\nĐau quá, Mẹ!
 きゃいんきゃいん……=*rên rỉ*...
 ああくそっ！\nここは任せて下がってろオメーら！=Khốn kiếp!\nĐể tôi lo việc này và rút lui!
@@ -854,7 +854,7 @@ Summary:
 悪口の主語が大きすぎです、姉さん……=Chị quá tàn nhẫn rồi, chị...
 んじゃ、お次は今度こそ。\nザコお兄さんたちを\nザコザコのぼこぼっこにしてあげちゃおっかな～♡=Thôi, lần sau chắc chắn rồi.\nCó lẽ tôi sẽ đập bại Ông Anh Trai Thua Chơi và mấy người kia, và làm bừa bãi chút đã~♡
 そうは、させません……！=Tôi sẽ không để điều đó xảy ra...!
-リリさま、お気を付けを！\n【バンディ・シスターズ】だけでなく\nまだ、魔物も大量に残っております……！=Cẩn thận, Cô Riri!\nVẫn còn rất nhiều quái vật, không chỉ là Chị Em Bandy...!
+リリさま、お気を付けを！\n【バンディ・シスターズ】だけでなく\nまだ、魔物も大量に残っております……！=Cẩn thận, Cô Lily!\nVẫn còn rất nhiều quái vật, không chỉ là Chị Em Bandy...!
 ひゃわわわっ！\nも、もう宝石の魔力もカラッポです～っ！=Hyawawawa!\nT-Tôi còn không còn viên đá ma thuật nào nữa!
 おなかも。\nからっぽ。=Dạ dày tôi.\nTrống rỗng.
 もうひとがんばりですよプレシアちゃん、クルルちゃんっ。\nここで負けるわけにはっ……！=Xin hãy cố gắng thêm chút nữa, Precia-chan, Kururu-chan.\nChúng ta không thể thua ở đây...!
@@ -1017,10 +1017,10 @@ Summary:
 王家の装備の反動、ということでしたが。\nひょっとしたら、当面このままなのかも……=Đó là tác dụng phụ của Trang Bị Hoàng Gia của cô ấy.\nCó lẽ, cô ấy sẽ giữ nguyên như thế này trong một thời gian...
 あ。\nめいどらおねえさんたち。=Ồ, Meidora Onee-san và mọi người.
 無事に、終わったみたいですね。\nお疲れさまでした。=Có vẻ như mọi chuyện đã kết thúc mà không có sự cố gì.\nLàm tốt lắm.
-リンドちゃんもヴルムちゃんもっ！\n後方支援、ご苦労さまでしたっ！=Lind-chan và Wurm-chan nữa!\nCảm ơn vì đã phụ tá hậu cần vất vả!
+リンドちゃんもヴルムちゃんもっ！\n後方支援、ご苦労さまでしたっ！=Lind-chan và Wyrm-chan nữa!\nCảm ơn vì đã phụ tá hậu cần vất vả!
 いえ、みなさんに比べたら全然大したことは……\nあっ──=Không, so với mọi người thì chuyện này chẳng là gì...\nÀ~
 ……ライラエルさま。\nその……=...Thưa Lady Lyrael. Ưm...
-リンド。\nそれにヴルム。=Lind, Wurm.
+リンド。\nそれにヴルム。=Lind, Wyrm.
 お前たちは、このライラエルの従僕という立場も弁えず。\n民を逃がせという命に背いたな？=Các ngươi đã không tôn trọng vị trí của mình như nô lệ của Công Chúa Lyrael, thách thức mệnh lệnh của ta và để người dân của chúng ta trốn thoát, phải không?
 ……はい。\n大変、申し訳ありません。=...Vâng.\nXin tha thứ cho tội lỗi của chúng tôi.
 お叱りは、如何様にも。=Xin hãy trừng phạt chúng tôi bằng bất kỳ cách nào người thấy phù hợp.
@@ -1030,7 +1030,7 @@ Summary:
 汝も国主であるなら、理解すべきであろう。\nいかに理不尽な命であろうと、それに背くは従者にあるまじきこと。\nひいては命を下した者の顔に、泥を塗ると同義なのだと。=Là một người cai trị đất nước, ngươi được kỳ vọng phải hiểu điều này.\nRằng dù mệnh lệnh của người có bất hợp lý đến đâu, việc bất tuân cũng không phải là điều một người hầu nên làm.\nVà mở rộng ra, nó đồng nghĩa với việc làm bẩn mặt của người đã ra lệnh.
 おっしゃるとおりです。=Đúng như ngươi nói.
 か……覚悟はできてます！=T-Tôi đã sẵn sàng cho hình phạt của người!
-宜しい。\nでは──\nリンド。ヴルム。=Tốt lắm.\nBây giờ─\nLind. Wurm.
+宜しい。\nでは──\nリンド。ヴルム。=Tốt lắm.\nBây giờ─\nLind. Wyrm.
 この勝利を祝し。\n国をあげて、盛大な宴の用意をするように。=Để ăn mừng chiến thắng này,\nhãy chuẩn bị một bữa tiệc lớn cho cả đất nước.
 もうっ。\n次は、本当に怒りますからね。=Nhưng,\nlần sau ta sẽ thực sự tức giận đấy.
 でも……皆が無事で、良かった。=Nhưng...\nTớ vui vì mọi người đều an toàn.
@@ -1062,7 +1062,7 @@ Summary:
 ええっ！？\nナイトさんたち、『ジオ・ゲヘナ』に行っちゃうんですか～っ！？\nそんなぁ～っ！=Cái gì?!\nNaito-san và mọi người sẽ rời đi sang 『Gio Gehenna』?!\nKhông thể nào～
 ……クローチェ。\n気持ちはよくわかりますが……引き留めてはなりませんよ。\n騎士たちには、大事な目的があるのですから。=...Croce.\nTớ hiểu cảm xúc của cậu, nhưng cậu không được giữ họ lại...\nNhóm của Knight có những mục tiêu quan trọng.
 うぅ～んっ……！\nでもでも～っ！=Ưuuu...!\nNhưng, nhưng...!
-ま、坊主たちも今すぐ出てくってワケじゃねぇみてえだしよ。\nゆっくり名残りを惜しむ時間くらいはあるだろうさ。\nリンドやヴルムたちが、また宴会の用意をしてくれるらしいしな？=Ừm, những bạn trẻ ở đây cũng không đi ngay,\ncho nên chúng ta còn vài ngày để tận hưởng trước khi họ rời đi.\nVà có vẻ như Lind, Wurm và mọi người sẽ chuẩn bị một bữa tiệc nữa, phải không?
+ま、坊主たちも今すぐ出てくってワケじゃねぇみてえだしよ。\nゆっくり名残りを惜しむ時間くらいはあるだろうさ。\nリンドやヴルムたちが、また宴会の用意をしてくれるらしいしな？=Ừm, những bạn trẻ ở đây cũng không đi ngay,\ncho nên chúng ta còn vài ngày để tận hưởng trước khi họ rời đi.\nVà có vẻ như Lind, Wyrm và mọi người sẽ chuẩn bị một bữa tiệc nữa, phải không?
 ……ヴォルさんも、手伝ってくださいね。\nさもなきゃ城の入り口で玄関マットやってもらいますから。=...Vol, cũng giúp đỡ đi.\nNếu không, tớ sẽ biến cậu thành thảm trước cổng lâu đài.
 猫使い荒ェなオイ！？=Này! Đừng đối xử với bọn mèo thô bạo như vậy!
 後ろ髪を引かれる想いは、尽きませんが……\n残り少ない時間を、大切に過ごしましょう。\nどうかお付き合いくださいね、騎士。=Sự miễn cưỡng chúng ta đều có về cuộc chia tay này có thể sẽ không bao giờ phai nhạt,\nnhưng... ít nhất hãy trân trọng những thời gian còn lại chúng ta có.\nCho đến lúc đó; hãy kiên nhẫn với tớ, Knight.
@@ -1108,9 +1108,9 @@ Summary:
 クロさんの代わりに、姉さんが泣いてもいいんですよ？\n「騎士さんたち、行かないでー」って。=Nè chị, cô có thể khóc thay Cro được đó nha?\nKiểu như: "Kishi-san, mọi người, đừng đi mà!"
 泣きませんっ！\nもうっ。=Em không khóc đâu!\nThật mà...
 ……まったく。やっと行ってくれるんですね。\nこの数日、ずーっと送別会のお祭り騒ぎで……\n用意する方の身にもなってほしいです。=...Thật sự. Cuối cùng thì cô cũng rời đi rồi.\nMấy ngày qua toàn là tiệc chia tay... Tôi ước cô có thể đứng ở vị trí của chúng tôi để hiểu việc chuẩn bị mệt mỏi thế nào.
-リンドさまもヴルムさまも、大変お世話になりました。\nおふたりの働きぶりは従者として、とても勉強になりました。=Rất cảm ơn cô Lind và cô Wurm,\nđã chăm sóc chúng tôi rất nhiều.\nLà một hầu gái, em đã học được rất nhiều khi xem hai người làm việc.
+リンドさまもヴルムさまも、大変お世話になりました。\nおふたりの働きぶりは従者として、とても勉強になりました。=Rất cảm ơn cô Lind và cô Wyrm,\nđã chăm sóc chúng tôi rất nhiều.\nLà một hầu gái, em đã học được rất nhiều khi xem hai người làm việc.
 それほどでも。=Tôi có làm được bao nhiêu đâu.
-ヴルムはこっそりサボってたでしょ、もうっ！\nそれとっ……=Wurm lại trốn lén lười biếng nữa rồi? Than ôi...\nRồi...
+ヴルムはこっそりサボってたでしょ、もうっ！\nそれとっ……=Wyrm lại trốn lén lười biếng nữa rồi? Than ôi...\nRồi...
 グルメチェイサー号には、お弁当や保存食は積めるだけ積みましたけど。\nでも、『ジオ・ゲヘナ』でみなさんの口に合う食べ物が\n手に入るかわかりませんし……だ、だから……その……=Tàu Đuổi Ăn Ngon được chất đầy cơm nắp và thức ăn đóng hộp. Nhưng em không biết\nliệu ở Gio Gehenna có tìm được đồ ăn hợp khẩu vị mọi người không...\nN-Nhưng mà... ừm...
 みなさんお腹が空いたら、\nいつでも帰ってきてくれていいんですからねっ！=Các bạn cứ về đây ăn khi đói nhé!
 「……チョロ」\n「……チョれぇー」="...Mềm quá."\n"...Quá kiêu."
@@ -1298,7 +1298,7 @@ mimiのメッセージも、既読にならないし…=Tin nhắn 'mimi' của 
 ──椿ヶ丘駅周辺・地下連絡通路兼大型駐車場──=──Xung quanh Trạm Tsubakigaoka・Bãi đỗ xe hầm──
 『……とりあえず、追ってきてないみたいですし\n人目もないですし。\nこの辺まで逃げれば、大丈夫でしょうか？』=「...Có vẻ không ai theo dõi và cũng không ai ở đây.\nKhông biết chạy đến đây có phải ý kiến hay không...」
 でもどうして、逃げようと思ったの？=Nhưng sao chúng ta lại chạy trốn?
-『……さっきのあのひと。\n初対面ですけど、わたしの国の軍人さんとか\nSPのひととかと同じ匂いがしたんです』=...Người kia lúc nãy. Lần đầu tôi gặp ổng,\nnhưng ổng cho cảm giác giống như lính và SP từ nước tôi.」\n(Ghi chú: SP là Cảnh sát An ninh)
+『……さっきのあのひと。\n初対面ですけど、わたしの国の軍人さんとか\nSPのひととかと同じ匂いがしたんです』=...Người kia lúc nãy. Lần đầu tôi gặp ổng,\nnhưng ổng cho cảm giác giống như lính và SP từ nước tôi.」
 『たぶんですけど……荒事のプロですよ、あのひと』=「Có lẽ... ổng là một sát thủ chuyên nghiệp.」
 『ずっとわたしたちを、尾行してたのかもしれません。\nでも不良のひとに絡まれて、わたしがケガしそうになったから\n咄嗟に出てきちゃったとか……そういう感じなんでしょうか』=「Có thể ổng đã theo dõi chúng ta suốt thời gian qua. Nhưng khi tôi vướng vào thằng du đãng\nvà sắp bị hại, ổng lại xuất hiện...\nĐó là cách tôi thấy đấy.」
 庇ってくれたし、味方なのかも？=Ổng đã bảo vệ chúng ta, vậy có thể ổng là đồng minh?
@@ -1544,7 +1544,7 @@ Teaser:
 
 
 プリンセス・バスタイム=Giờ Tắm Công Chúa
-マホとカオリは、リンドとヴルムから依頼を受け\n『ジオ・テオゴニア』の平原にて魔物退治にいそしんでいた。=Maho và Kaori nhận được yêu cầu từ Lind và Wurm, và đang bận tấn công quái vật trên đồng bằng của 'Gio Teogonia.'
+マホとカオリは、リンドとヴルムから依頼を受け\n『ジオ・テオゴニア』の平原にて魔物退治にいそしんでいた。=Maho và Kaori nhận được yêu cầu từ Lind và Wyrm, và đang bận tấn công quái vật trên đồng bằng của 'Gio Teogonia.'
 ──てやああぁぁっ！！=──Têeeee!!
 みらくるまほりん、くるりんぱ～☆=Miracle Mahorin, Kururinpa~☆
 よ～し、川辺に集まってた魔物は\n一通り退治できたね～！=Được rồi!\nChúng ta đã xử lý được những con quái vật tụ tập bên sông!
@@ -1601,9 +1601,9 @@ Teaser:
 遠慮なんていらないさ～！\n材料とかはいろいろ持ってきてるし、キッチン借りるね～！=Không cần khiêm tốn~! \nTôi đã mang theo nhiều nguyên liệu, vậy tôi có thể mượn nhà bếp~?
 颯爽と行ってしまいました……\nカオリは、とてもおおらかで朗らかな方ですね。\nまるで太陽のように。=Cô ấy đi nhanh thật... \nKaori trông vui vẻ và sôi nổi, gần như như mặt trời.
 ふふふっ、そうやろ～♪\nいつもうちに元気をくれる、大切な仲間なんよ～=Hehe, phải không~♪ \nCô ấy là một người bạn quý giá luôn mang lại năng lượng cho tôi~
-もうっ……！　ヴルムってば、また掃除をサボろうとして！\nライラエルさまの従者として、しっかりその自覚を持って……！=Thật sự... Wurm, lại đang cố trốn việc dọn dẹp! \nLà người hầu của Công Chúa Lyrael, cô phải chăm chỉ...!
+もうっ……！　ヴルムってば、また掃除をサボろうとして！\nライラエルさまの従者として、しっかりその自覚を持って……！=Thật sự... Wyrm, lại đang cố trốn việc dọn dẹp! \nLà người hầu của Công Chúa Lyrael, cô phải chăm chỉ...!
 ……はぁ。\nったく、姉貴はうるさいんだから……\n……？=...Thở dài. \nThật sự, chị lớn rất hay nhắc nhở... ...?
-あーっ！　リンド、ヴルム～！\nちょうど良かったさ～！　キッチンってどこね～？=À! Lind, Wurm~! \nĐúng lúc quá~! Nhà bếp ở đâu~?
+あーっ！　リンド、ヴルム～！\nちょうど良かったさ～！　キッチンってどこね～？=À! Lind, Wyrm~! \nĐúng lúc quá~! Nhà bếp ở đâu~?
 キッチンなら向こうですけど……\n何かご用ですか？=Nhà bếp ở bên kia... \nCác cô cần gì sao?
 お姫様に私の故郷の料理を食べてほしいと思って！\nチャンプルーっていう炒め料理さ～っ！=Tôi muốn công chúa thử ẩm thực từ quê hương của tôi! \nĐó là một món xào tên là champuru~!
 チャンプルー？\n聞いたこともない料理ですけど……=Champuru? \nTôi chưa từng nghe về món đó...
@@ -1611,7 +1611,7 @@ Teaser:
 ……ふ～ん……=...Hmm...
 ──カオリさん、でしたっけ。\nよければ料理してるとこ、見せてもらっていいですか。=──Là Kaori-san ư? \nTôi có thể xem cô nấu ăn được không?
 もちろん、いいに決まってるさ～！\n気になるなら、作り方とかも教えてあげるよ～=Tất nhiên, hoàn toàn được~! \nNếu cô quan tâm, tôi có thể chỉ cho cô cách làm nữa~
-ちょっとヴルム？\nそんなこといきなり頼んでも、迷惑でしょっ。=Khoan đã, Wurm? \nĐột ngột hỏi chuyện như vậy, có phiền không?
+ちょっとヴルム？\nそんなこといきなり頼んでも、迷惑でしょっ。=Khoan đã, Wyrm? \nĐột ngột hỏi chuyện như vậy, có phiền không?
 いやいや、これも勉強ですって。\n異世界の料理を見る機会なんてなかなかないし。\nメイドのお仕事にも役立つんじゃない？　姉さん。=Không, không, đây là cơ hội để học hỏi. \nHiếm khi thấy đồ ăn từ thế giới khác. \nCó thể hữu ích cho công việc hầu gái, cô không nghĩ vậy? Chị.
 そうだよ～\n初めて立つキッチンだし、見ててくれたら私も安心さ～\nリンドも、興味あったら見てってね～=Đúng rồi~ Vì lần đầu tôi vào nhà bếp này,\ntôi sẽ thấy thoải mái hơn nếu cô xem~\nLind, cô cũng được mời tham gia nữa~
 た、確かにそうですね……\nわかりました、ぜひお手伝いさせてください！=Thật vậy, có lý đây... \nVậy, hãy để tôi giúp!
@@ -1639,7 +1639,7 @@ Teaser:
 あっ、二人ともお風呂上がった？\nちょうど今、料理ができたところさ～！=À, hai cậu ra khỏi bồn tắm rồi à?\nĐồ ăn vừa mới xong nè~!
 まあ、それがあなたの故郷の……\n見たこともない素材が使われていますが……=Ồ, đây là ẩm thực quê hương của cậu sao...\nDùng nguyên liệu mình chưa từng thấy...
 ゴーヤーっぽいものとか、豆腐とかを炒めて作ったよ～\nこれがチャンプルーさ～！=Mình chiên xào những thứ trông như goya và đậu phụ nè~ \nĐây là món champuru!
-カオリさんに教わりながら、\n野菜などの下ごしらえを手伝わせていただきました。\n……ヴルムはなにもしてないけど……=Mình giúp chuẩn bị rau củ và nguyên liệu khác dưới sự hướng dẫn của Kaori.\n...Wurm thì chẳng làm gì cả...
+カオリさんに教わりながら、\n野菜などの下ごしらえを手伝わせていただきました。\n……ヴルムはなにもしてないけど……=Mình giúp chuẩn bị rau củ và nguyên liệu khác dưới sự hướng dẫn của Kaori.\n...Wyrm thì chẳng làm gì cả...
 や、ちゃんとしたし。\nお皿出したりとか。=Mình cũng giúp rồi!\nMình xếp đĩa và mấy thứ đó.
 ふふっ、わたしの従者がお世話になったようですね。\nそれでは、早速いただきます♪　あむっ……=Hehe, dường như các tân binh của mình đã giúp đỡ một chút.\nVậy thì, cùng bắt đầu ăn nào♪ Ôm...
 ──んんんんっ！？=──Ừm...!?
@@ -1649,7 +1649,7 @@ Teaser:
 あ、分かった？　実は、ちょっぴり隠し味もいれたさ～！\n故郷のピリ辛調味料、食欲が出るよ～♪=À, cậu có để ý à? Thực ra mình đã thêm một chút nguyên liệu bí mật nè~ \nGia vị cay từ quê hương, giúp kích thích vị giác~♪
 その料理、私もいただきます！\n……んんっ、少し苦いですけど……=Mình cũng muốn ăn một chút! ...Ưm, hơi đắng một chút, nhưng...
 ピリ辛ってかんじですね。\nこっちでは、あんまり味わえない刺激かもです。=Nó có một vị cay nhẹ nhàng.\nMột hương vị độc đáo không thường thấy ở đây.
-……こ、これほどまでに辛い料理だというのに……\nマホ姫も、ヴルムたちも平然と……？=...Không ngờ món ăn cay đến thế... \nMaho và Wurm ăn mà bình tĩnh thế...?
+……こ、これほどまでに辛い料理だというのに……\nマホ姫も、ヴルムたちも平然と……？=...Không ngờ món ăn cay đến thế... \nMaho và Wyrm ăn mà bình tĩnh thế...?
 あれっ！？　もしかしてねーねー、辛いのダメな人？\nごめんね、作り直してくるさ～！=Ồ!? Có phải Ne-ne khó ăn đồ cay không?\nXin lỗi nha, để mình làm lại cho~!
 い、いえ！　大切な客人が作ってくれた料理を、\n国主たるわたしが残すなどという無礼を働くわけには……！=Không! Làm sao ta, là vị vua của quốc gia này, \nlại có thể phạm thói quê mất lễ mà bỏ dở món ăn do một vị khách quý làm ra...?
 ライラエルはん、無理はせん方が……=Lyrael, cậu không cần phải cố quá...
@@ -1986,7 +1986,7 @@ Teaser:
 
 
 双子ドラゴンご奉仕デート=Ngày phục vụ Song Long
-晴れわたる『ジオ・テオゴニア』の青い空。\nその空の下でリンドとヴルムは\nポポじいさんからある依頼を受けていた。=Bầu trời xanh của 'Gio Teogonia' trong xanh.\nDưới bầu trời đó, Lind và Wurm đã nhận được một yêu cầu từ Ông Popo.
+晴れわたる『ジオ・テオゴニア』の青い空。\nその空の下でリンドとヴルムは\nポポじいさんからある依頼を受けていた。=Bầu trời xanh của 'Gio Teogonia' trong xanh.\nDưới bầu trời đó, Lind và Wyrm đã nhận được một yêu cầu từ Ông Popo.
 ──この通りじゃっ、頼むっ！！\n新型マシーンの実験に付き合ってはくれんか！=──Em xin cậu!!\nCậu sẽ giúp em với một thí nghiệm trên máy mới chứ!
 あたしら、腕を取ったり付けたりできないんで。\nドリルとかロケットパンチとかの実験なら、他をあたってもらえません？=Chúng tớ không thể cứ tháo lắp và lắp lại tay cơ.\nNếu là thí nghiệm với mỏ khoan hay nắm đấm tên lửa,\ntại sao không thử ai khác?
 いやいやいや、今日は違うんじゃっ！\n今回ワシが作ったのはマリンスポーツ用のマシーン！=Không, không, không, lần này khác!\nLần này, thứ tớ làm là một cỗ máy cho thể thao dưới nước!
@@ -2001,7 +2001,7 @@ Teaser:
 はいはい……\nけど、こんなことに付き合ってくれる物好きな人、いるかな。\n……ん？　あの人は……=Ừ, ừ...\nNhưng không biết có ai điên đến mức theo kịp chuyện này không...\n...Hả? Người đó là...
 報告に来てくれたんですね、いつもお疲れさまです。\nどうかゆっくり、城でお休みに……=Cậu đã đến báo cáo rồi, phải không?\nCảm ơn vì đã vất vả.\nXin hãy nghỉ ngơi tại lâu đài...
 いや。ちょうどよかったです。\nこの後ヒマなら、ちょっと付き合ってもらえません？=Không. Vừa đúng thôi.\nNếu cậu rảnh sau này, có thể đi cùng tôi một chút được không?
-ちょ、ちょっとヴルムっ！？\n一仕事してくれたばかりのひとに頼み事なんて、迷惑でしょっ！=Khoan đã, Wurm!?\nCậu không thể nhờ người vừa mới xong việc làm việc đó!
+ちょ、ちょっとヴルムっ！？\n一仕事してくれたばかりのひとに頼み事なんて、迷惑でしょっ！=Khoan đã, Wyrm!?\nCậu không thể nhờ người vừa mới xong việc làm việc đó!
 えっ……いいんですか？\nその……あ、ありがとうございます。騎士さん……=Ể... Được chứ?\nThôi... À, cảm ơn. Kishi-san...
 優しいっていうか、チョロいっていうか。\nなんか姉貴みたい。=Dù là lòng tốt của cậu, hay việc cậu dễ điều khiển.\nCậu giống hệt chị của mình vậy.
 ヴールームー！！=Wyyyrm!!
@@ -2013,7 +2013,7 @@ Teaser:
 はいっ♪　こんな楽しい乗り物、初めてですっ！\n……けど、ちょっとバランスが心配ですね。=Vâng!♪ Em chưa bao giờ chơi trò vui vẻ như thế này!\n...Nhưng em hơi lo về sự cân bằng.
 騎士さんって確か、泳げないんでしたよね。\n落ちないよう気をつけてくださいね？=Nhớ thì Kishi-san không giỏi bơi lội, phải không?\nCẩn thận đừng rơi xuống nước, được chứ?
 いや、気合だけでなんとかなりゃわけないですよ。\nちゃんとつかまっといてください。\n姉貴に。=Không, ý chí thuần túy sẽ không giúp cậu sống sót đâu.\nÔm chặt vào.\nChị của tôi.
-ちょっとヴルムっ！？\nわ、私も結構恥ずかしいんだからねっ……！？\n水着なんて、久しぶりだし……=Này, Wurm!?\nT-Tôi cũng rất xấu hổ, cậu biết mà...!?\nĐã lâu rồi tôi mới mặc đồ bơi...
+ちょっとヴルムっ！？\nわ、私も結構恥ずかしいんだからねっ……！？\n水着なんて、久しぶりだし……=Này, Wyrm!?\nT-Tôi cũng rất xấu hổ, cậu biết mà...!?\nĐã lâu rồi tôi mới mặc đồ bơi...
 ま、騎士さんが落ちたらめんどくさがらずに助けますよ。\n一応は大事な客人ですし？=Thôi, nếu cậu rơi, tôi sẽ giúp cậu mà không ầm ĩ.\nDù sao cậu cũng là khách quan trọng, phải không?
 ……ん。\n礼なんていらないですよ。\n仕事の一環なんで。=......\nKhông cần cảm ơn đâu.\nĐó là một phần công việc.
 それにしても……遠隔操縦できるボートなんて、すごいですね。\n遊ぶ以外に、物を運んだりするのにも使えそうですし。=Vẫn còn... một chiếc thuyền điều khiển từ xa thật tuyệt.\nCó vẻ nó có thể dùng cho nhiều việc hơn là chỉ chơi đùa.
@@ -2026,7 +2026,7 @@ Teaser:
 それで、ただ好奇心のままに作ってみただけじゃよ。\n技術屋として作れるものは作る。\n改良できる部分は改良する。それだけのことじゃ。=Vì vậy, bị thôi thúc bởi sự tò mò, tôi cứ làm nó.\nVới tư cách là một nghệ nhân, tôi làm những gì có thể.\nTôi cải tiến những gì có thể cải tiến. Chỉ có vậy.
 技術はすごいですけど、\nただのレジャー用のボートでしかないような気が……\n超文明って、いったい……？=Công nghệ tuyệt vời, nhưng...\nCó vẻ nó chỉ là một chiếc thuyền du lịch...\nLoại siêu nền văn minh nào...?
 …………\nそりゃ、戦いの道具だけが文明じゃないってことでしょ。\n当たり前だけど。=......\nThôi, nền văn minh không chỉ là về công cụ chiến tranh.\nĐiều đó rõ ràng.
-そうかもしれないけど……\nヴルムは気にならないの？\nこの世界の遥か昔に、よくわからない文明があったなんて……=Có lẽ đúng...\nNhưng Wurm, cậu không thấy phiền à?\nRằng đã từng có một nền văn minh chưa được biết đến từ lâu trong thế giới này...
+そうかもしれないけど……\nヴルムは気にならないの？\nこの世界の遥か昔に、よくわからない文明があったなんて……=Có lẽ đúng...\nNhưng Wyrm, cậu không thấy phiền à?\nRằng đã từng có một nền văn minh chưa được biết đến từ lâu trong thế giới này...
 別にー\nそんなの考えたって、ほんとのことがわかるわけじゃないし。\nめんどいし。それよりか、水がきれいだなーって。=Không thực sự.\nSuy nghĩ về nó cũng không làm lộ ra chân lý, dù sao.\nBực bội lắm. Quan trọng hơn, nước trong quá.
 ……まぁ、確かに……\n涼しい風と水しぶきを、肌で感じながら……♪\n気持ちいいですね、騎士さんっ。=...Ừ, đúng rồi...\nTrong khi cảm nhận làn gió mát và giọt nước bắn lên da...♪\nCảm giác thật tuyệt, phải không, Kishi-san?
 ……はしゃいじゃって。\nそんなに水着デートが楽しいですか、お姉さま。=... Cậu hào hứng thật.\nCậu thích cuộc hẹn với đồ bơi đến mức vậy sao, Ehrm...?
@@ -2049,26 +2049,26 @@ Teaser:
 『騎士に実験を手伝ってもらっているのです。\n快適な時間を過ごしてもらえるよう、\n今はわたしの代わりに騎士を主だと思って仕えなさい』……じゃと。=[Hiệp sĩ đang giúp đỡ với các thí nghiệm.\nHãy đảm bảo phục vụ và đảm bảo họ có thời gian vui vẻ,\ncoi ông ấy là chủ nhân thay thế tôi]... Đó là những gì cô ấy nói.
 魔物退治、終わったよ！=Đã tiêu diệt xong quái vật rồi!
 つまり、騎士さんの面倒を見ろと？\n……はぁ。なんでそんなことに。=Vậy là chúng ta phải chăm sóc Kishi-san?... Thôi nào, sao lúc nào cũng thế này.
-ちょっと、ヴルム？\nライラエルさまの命なんだから、面倒くさがっちゃダメっ！=Này, Wurm? Đây là mệnh lệnh từ tiểu thư Lyrael, ngươi không được phàn nàn!
+ちょっと、ヴルム？\nライラエルさまの命なんだから、面倒くさがっちゃダメっ！=Này, Wyrm? Đây là mệnh lệnh từ tiểu thư Lyrael, ngươi không được phàn nàn!
 ……そりゃ、私だって。\n騎士さんをご主人様と思うだなんて、いきなりそんなこと……=Ừ, tôi hiểu. Đột nhiên nghĩ đến việc xem Kishi-san là chủ nhân thì...
 全然オッケー！=Hoàn toàn được chứ!
 はいはい、わかってるって……=Ừ, ừ, tôi hiểu rồi...
-リンドとヴルムは{playername}の世話のため、\n一度、ボートから降りて準備をし、そして──=Lind và Wurm chuẩn bị ra khỏi thuyền để chăm sóc {playername}, rồi──
+リンドとヴルムは{playername}の世話のため、\n一度、ボートから降りて準備をし、そして──=Lind và Wyrm chuẩn bị ra khỏi thuyền để chăm sóc {playername}, rồi──
 ……どうぞ。召し上がれ。=...Đây ạ. Mời người dùng.
 えーっと……\nお口にあったようで、なによりです。\nご主人様……=Ưm... Tôi rất vui vì cậu thích. Chủ nhân...
 うちわのお加減はどうですか？\nもっと強めに扇いだ方がよければ、遠慮なさらず仰ってください。=Cái quạt thế nào? Nếu cậu muốn gió mạnh hơn, xin đừng ngần ngại cho tôi biết.
 そりゃ、よかったですね。\nご主人サマ。=Nghe thật tuyệt. Chủ nhân.
 ……ご主人サマっていうか。\n子どもの世話をしているような気になってきたかも……=...Tôi cảm thấy mình đang chăm sóc một đứa trẻ hơn là gọi cậu là chủ nhân...
-もう、ヴルムっ。ぶつくさ言わないの。=Ồ Wurm. Thôi càm ràm đi.
+もう、ヴルムっ。ぶつくさ言わないの。=Ồ Wyrm. Thôi càm ràm đi.
 それに……たまにはこんな日があってもいいでしょ？\nこうして、穏やかでゆっくりとした日があっても。=Hơn nữa... đôi khi có những ngày như thế này cũng tốt chứ? Những ngày bình yên, yên tĩnh như thế này.
 頑張るね！=Tôi sẽ cố gắng hết sức!
 ……ま、確かに。\n最近、魔物騒動だとかで慌ただしかったし。=...Đúng vậy. Bởi gần đây có nhiều cuộc khủng hoảng quái vật lắm.
 でしょ？\nだからこそ、こうしてのんびりできる時間は大事にしないと。ね？=Đúng không? Chính vì vậy chúng ta phải trân trọng những thời gian bình yên như thế này. Được chứ?
-ありがとう、ヴルムちゃん！=Cảm ơn cậu, Wurm-chan!
+ありがとう、ヴルムちゃん！=Cảm ơn cậu, Wyrm-chan!
 自分の時間を、のんびりと、ね……\nあたしは常にそうありたいけど。\n騎士さん的にはどうです？=Thảnh thơi tận hưởng thời gian của riêng mình nhỉ... Tôi luôn mong muốn điều đó. Còn Kishi-san thì sao?
 そうですね……私もそう思います。\n争いのない、平和で幸せな時間がずっと続いてほしいと……=Vâng... Tôi cũng cảm thấy như vậy. Tôi mong rằng những thời gian bình yên, hạnh phúc không có xung đột sẽ kéo dài mãi mãi...
 えっ。ずっとって……\n姉貴まさか、ライラエルさまから騎士さんに\nご主人サマの鞍替えする気？=Hả? Mãi mãi... Chị, chị đang tính chuyển trung thành từ tiểu thư Lyrael sang Kishi-san sao?
-な、ななななっ……ちょっとヴルム何言ってるの！？\nそんなことするわけないでしょう！？\n私のご主人様は、ずーっとライラエルさまですからっ！=Kh-Kh-Không có chuyện đó... Wurm, ngươi nói gì thế!? Tôi đâu thể làm vậy! Chủ nhân của tôi sẽ mãi là tiểu thư Lyrael!
+な、ななななっ……ちょっとヴルム何言ってるの！？\nそんなことするわけないでしょう！？\n私のご主人様は、ずーっとライラエルさまですからっ！=Kh-Kh-Không có chuyện đó... Wyrm, ngươi nói gì thế!? Tôi đâu thể làm vậy! Chủ nhân của tôi sẽ mãi là tiểu thư Lyrael!
 き、騎士さんまで何言ってるんですかっ！？\n騎士さんにはコッコロさんっていう\n立派な従者さんがいるじゃないですか！=Ngay cả Kishi-san cũng nói những chuyện kỳ quặc!? Cậu có Kokkoro-san, một người hầu tuyệt vời, còn gì!
 何人でもって……！\nふ、不潔です、不潔っ！\n見損ないましたよ騎士さん！=Nhiều người...?\nĐiều đó... thật không đẹp mắt, không đẹp mắt chút nào!\nTôi thất vọng về cậu, Kishi-san!
 や。\n騎士さんのその表情からして……\nどう見てもからかわれてるだけですよ。姉さん。=Ừ.\nDựa vào biểu cảm của Kishi-san...\nHình như cậu chỉ bị trêu đùa thôi, chị.
@@ -2076,22 +2076,22 @@ Teaser:
 ～～～っ！！\nもっ……もうっ、ばかっ！　ばかぁっ！\n騎士さんのことなんてもう知りませんっ！！=～～～! Đồ ngốc! Đồ ngốc!\nTôi chẳng quan tâm đến cậu nữa đâu, Kishi-san!!
 なんだか楽しそうだね。=Mọi người dường như đều vui vẻ.
 ──ちょっとリンド？\nご主人様にそんな態度、取っちゃダメなんですからね？=──Này Lind? Đừng có thái độ như vậy với Chủ nhân, được chứ?
-もぉぉおヴルムっ！？！\nそれっていつも私があなたに言っていることでしょうがぁっ！=Ồ Wurm!? Chẳng phải đây là điều tôi luôn nói với ngươi sao!?
+もぉぉおヴルムっ！？！\nそれっていつも私があなたに言っていることでしょうがぁっ！=Ồ Wyrm!? Chẳng phải đây là điều tôi luôn nói với ngươi sao!?
 わかりましたわかりましたっ！\nこのボートにいる間は騎士さんがご主人様ですっ！\n風で吹き飛んじゃうくらいまで、扇ぎ倒してあげますからぁっ！=Được rồi, được rồi! Trên con thuyền này, Kishi-san là Chủ nhân!\nTôi sẽ quạt cho cậu đến mức bay đi luôn, nhé!
 ……\nあー\n……おもしろ。=... Ừ.\n...Vui thật.
-そうしてリンドとヴルムにご奉仕されながら、\nのんびりとしたひとときは過ぎていくのだった。=Và thế là, trong khi được Lind và Wurm phục vụ,\nthời gian thảnh thơi cứ thế trôi qua.
+そうしてリンドとヴルムにご奉仕されながら、\nのんびりとしたひとときは過ぎていくのだった。=Và thế là, trong khi được Lind và Wyrm phục vụ,\nthời gian thảnh thơi cứ thế trôi qua.
 ……えっと。\n……今日はありがとうございました、騎士さん。\nポポおじいさんも、とっても喜んでましたよ。=... Ưm.\n...Cảm ơn cậu vì hôm nay, Kishi-san.\nÔng Popo cũng rất vui.
 ええ、ぜひ！=Ồ, tất nhiên!
 ふぅん。また水着デートがしたい……と。\n大胆ですね姉さん。=Hừm. Cậu muốn có một buổi hẹn với áo tắm nữa à?... Thật can đảm, chị.
 ち、違っ……！？\nそういう意味じゃないからっ！！=K-Không...?! Tôi không có ý đó!
 なら、そういうことにしておくか……=Thế thì, cứ coi như là thế đi...
 これ、おいしいね！=Món này ngon quá!
-まったく……ヴルムってば！\nいっつもこうなんだからっ！=Thật sự... Wurm! Cậu lúc nào cũng thế!
+まったく……ヴルムってば！\nいっつもこうなんだからっ！=Thật sự... Wyrm! Cậu lúc nào cũng thế!
 ……実際。\n今日は……楽しかった、かも。=...Thực ra. Hôm nay... có lẽ vui thật.
 いい匂いがするし気持ちいい！=Mùi thơm quá và thấy thoải mái!
 姉さんたちが言ってたみたいに。\nこんな日がずっと続いたらいいのに。=Như chị nói. Tôi ước những ngày như thế này sẽ tiếp tục.
 まあ現実は……そうもいかないけれど。=Ừ, sự thật... Không phải lúc nào cũng như vậy.
-ヴルムの内心のつぶやきは誰にも伝わらず。\n一同は帰路へとつくのだった。=Những suy nghĩ trong lòng Wurm vẫn không được ai nghe thấy. Mọi người lên đường trở về.
+ヴルムの内心のつぶやきは誰にも伝わらず。\n一同は帰路へとつくのだった。=Những suy nghĩ trong lòng Wyrm vẫn không được ai nghe thấy. Mọi người lên đường trở về.
 ずっとこういう時間が続いてほしい。=Tôi ước những khoảnh khắc như thế này sẽ kéo dài mãi mãi.
 そうなの？　残念……=Vậy sao? Thật đáng tiếc...
 メイドや従者は何人いても大丈夫だよ！=Có bao nhiêu người hầu và người phục vụ cũng không thành vấn đề!

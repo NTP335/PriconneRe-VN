@@ -81,7 +81,7 @@
 「そうは──」\n「「させませんっ！」」\n「ってのよ！！」「ん」="Đó là──"\n""Không thể nào!""\n"Đúng rồi!"\n"Mh"
 ──んなっ！？　わ、悪くない手立てですけどっ！？\n白兵戦でもあたくしは……あらっ！？\nさっきので剣が折れてましたわタンマですわおタンマですわ～っ！？=──Cái gì!? \nT-tốt lắm, nhưng!? Ngay cả khi đánh cận chiến tôi...\nỒ!? Thanh kiếm của tôi gãy từ lần trước rồi! Thời gian thời gian─Ôi trời!?"
 ──てやああぁっ！！=──Nhận lấy đây!!
-ひぃいっアッブねぇですわねっ！？\n仕方ありませんわ背にお腹は代えられませんわ！\nナーナさん！　アナタのぽんこつ斧をお寄越しなさいな！=Hiii, suýt thì chết rồi, phải không!?\nKhông còn cách nào, tôi đành phải tạm thời dùng tạm!\nNana-san! Đưa cây rìu vô dụng của cậu đây!
+ひぃいっアッブねぇですわねっ！？\n仕方ありませんわ背にお腹は代えられませんわ！\nナーナさん！　アナタのぽんこつ斧をお寄越しなさいな！=Hiii, suýt thì chết rồi, phải không!?\nKhông còn cách nào, tôi đành phải tạm thời dùng tạm!\nNaana-san! Đưa cây rìu vô dụng của cậu đây!
 うんいいよ！\n──って！　だめだめ！\nそれでペコちゃんを叩いちゃうでしょ！？　返してぇ～！=Được!– khoan! Không Không Không!\nCậu sẽ đánh trúng Peco-chan mất! Trả lại đây!
 いざ食らいあそばせ！\nマンティコア流毒殺剣術──じゃなくて、毒殺斧術！\nンどりゃああああっ！　ですわああっ！！=Nhìn quyền năng của ta đây!\nKiếm pháp độc Manticore—không, thay vào đó, rìu độc pháp!\nNhận lấyeee! Đấyyyyy!
 ひゃんっ！？\nいっ、意外とやりますねっ！？\n慣れない武器だし、ケガも軽くないはずなのに……！=Hyah!? Khéo quá!?\nDù chưa quen và bị thương nhẹ ……
@@ -105,7 +105,7 @@
 ──カノンさん。\nこれ以上の抵抗は、やめてください。\nさもなくば、トドメを刺します。=──Kanon-san.\nDừng mọi kháng cự tiếp theo đi.\nNếu không, chúng tôi sẽ phải tung đòn kết liễu.
 っ──フ、フン！\n降参したところで、どうせ後で処刑されるだけでしょう……！？\nでしたら令嬢らしく誇りをもって……最期まで戦わせていただきますわ！=──Hmph!\nNgay cả khi tôi đầu hàng, các người sau đó vẫn sẽ xử tử tôi...!?\nTôi thà chiến đấu với phẩm giá như một quý cô đến phút cuối!
 だ、だめだってばぁカノンちゃんっ！\nネラちゃんにはナーナから、\nおしりぺんぺんで済むよーにお願いするからぁ！=Đừng đừng Kanon-chan!\nTôi sẽ xin Nela chỉ cần đánh đòn là tha cho cậu!
-……本当に、おたんこ頭ですわねナーナさん。\nアナタのようなド下っ端が、\nネフィ＝ネラに何かを言って聞かせられるワケありませんわ。=Thật đấy, Nana-san, cậu đơn giản quá.\nLàm sao một người như cậu có thể nói chuyện được với Nephi Nela.
+……本当に、おたんこ頭ですわねナーナさん。\nアナタのようなド下っ端が、\nネフィ＝ネラに何かを言って聞かせられるワケありませんわ。=Thật đấy, Naana-san, cậu đơn giản quá.\nLàm sao một người như cậu có thể nói chuyện được với Nephi Nela.
 騎士ちゃん、ホント！？\nありがと～っ！=Kishi-chan, thật sao!? \nCảm ơn!
 しっ、信じられませんわそんなの！\nさっきまで、死にそうな目にあったっていうのに……\nアナタにいったい、どんなギリがあるとおっしゃいますの！？=Tôi không thể tin được!\nChúng ta suýt chết……!\nCậu nợ gì mà phải vậy!?
 そっ、そうだよぉ！\nだからナーナのお友だちのカノンちゃんは、\n騎士ちゃんのお友だちってゆーこと♪=Ồ, đúng rồi!\nVậy vì bạn của Anemone-chan là Kanon-chan, \nKishi-chan cũng là bạn của cậu, phải không♪
@@ -122,7 +122,7 @@
 ……はあ！\nもう！\n降参ですわ降参！　お降参でしてよっ！=……*thở dài*!\nĐược rồi!\nTôi đầu hàng, tôi thừa nhận!
 本当ですか、カノンさん？=Thật sao? Kanon-san?
 アナタがたのド甘ちゃんっぷりときたら、\nバカバカしくてつきあってられませんわ！\nこうなれば捕虜として三食お昼寝スイーツ付きの待遇を要求いたします！=Xem các người ngây thơ như vậy,\nthật là điên rồ nếu không theo kịp!\nTôi yêu cầu một tù nhân với ba bữa ăn và giấc ngủ, thêm cả đồ ngọt!
-わぁ～！\nいいなぁスイーツつき！\nナーナもカノンちゃんといっしょに、「ほりょ」になりた～い！=Waah!\nCó đồ ngọt nữa? \nNana cũng muốn làm 'tù nhân' với Kanon-chan!
+わぁ～！\nいいなぁスイーツつき！\nナーナもカノンちゃんといっしょに、「ほりょ」になりた～い！=Waah!\nCó đồ ngọt nữa? \nNaana cũng muốn làm 'tù nhân' với Kanon-chan!
 ──本当に、甘い人たち。\n私の知ってる考え方と、違い過ぎて──\nぜんぜん理解できません──……=──Thật đấy, một lũ mềm yếu.\nSuy nghĩ khác biệt với những gì tôi biết──\nkhông thể nào hiểu nổi──......
 ……ううん。\n今は──ほんの、少しだけくらいは……=……Không.\nBây giờ──Có lẽ tôi có thể nắm bắt được \nchút ít hơn......
 よかったねカノンちゃん！\nよかったね！=Tốt lắm Kanon-chan!\nTốt lắm!
@@ -134,7 +134,7 @@
 た、確かにおっしゃっておりましたが……本気、だったのですか。\n精霊には人間の美的感覚など、適用されるはずがないと思うのですが……=C-cậu đã nói thế...... Cậu nghiêm túc ư?\nLinh hồn không nên bị ảnh hưởng bởi thẩm mỹ của con người...
 えっ？\nそれじゃあ、どうしてあのハイドラは……=Hả?\nVậy tại sao Hydra lại làm thế...
 ──なにかしら、この違和感……\nううん、既視感？\nまるで昔のあたしの──=──Cảm giác khó chịu này là sao...\nKhông. Đó là cảm giác đã thấy rồi ư?\nGiống như quá khứ của tôi──
-ナーナさん。\nわかりましたから、今は──=Nana-san.\nHiểu rồi, giờ──
+ナーナさん。\nわかりましたから、今は──=Naana-san.\nHiểu rồi, giờ──
 あっ、斧返してね！\nそれじゃっ──=À, trả rìu lại! \nTôi sẽ đi──
 …………ぅ～ん……=…………Ưưư……
 ……助けてくれて、ありがとう……=......Cảm ơn vì đã cứu tôi......
@@ -145,7 +145,7 @@
 ……わからなかった？=......Cậu không hiểu ư?
 遅れてごめん！=Xin lỗi vì đến muộn!
 なら、僕からも。=Vậy, cho tôi nữa.
-ナーナちゃんは友だちだから。=Nana-chan là bạn của tôi.
+ナーナちゃんは友だちだから。=Naana-chan là bạn của tôi.
 はぁ、はぁ……はぁ……=Hà, hà... hà...
 うう……うっ……！　うう……=Ừ... ừ, ừ...
 その毒、即死しなかったの、不思議なくらいですけど……=Việc chất độc này không gây chết ngay lập tức thật là bí ẩn...

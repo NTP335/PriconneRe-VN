@@ -15,7 +15,7 @@
 観客席のキャル=Kyaru trong khán giả
 どうぞ、お見知りを。=Xin hãy làm quen với nhau.
 ごめん！\nちょっと横からいい？=Xin lỗi!\nTôi có thể ngắt lời một chút được không?
-観客席のリリ=Riri trong khán giả
+観客席のリリ=Lily trong khán giả
 その……失礼なのは百も承知なんだけど。\nあんたがジオ・ニヴルヘルのプリンセスだって、\n証明することはできるの？=Dù vậy... Tôi xin lỗi vì sự thiếu lịch sự.\nBạn có thể chứng minh bạn là công chúa của Gio Niflhel không?
 ええと……\n……そうですね。=Ừm...\n...Vâng, tôi nghĩ vậy.
 このドレスの飾りは、\nわたくしの預かる王家の装備……\nジオ・ニヴルヘルの至宝、『アケディア』といいます。=Chiếc váy này được trang trí bằng thứ gọi là 'Akedia',\nđó là một bảo vật của trang thiết bị hoàng gia\ntôi quản lý từ Gio Niflhel.
@@ -61,7 +61,7 @@
 使者として向かわれたネアさまの香りが、残っているのでしたら……\nやはり、あの方はジオ・ニヴルヘルの姫君なのでしょうか。=Nếu mùi của Nea-san, người được cử đi làm sứ giả, vẫn còn lưu lại...\nRất có thể nó đến từ công chúa của Gio Niflhel.
 だといいけど……ネアをぶっ倒して\nプリンセスに成り済ましてるとか、可能性ゼロじゃないわ。\n魔物に襲われたって話も、こっちからじゃ確かめようはないわけだし。=Điều đó sẽ lý tưởng... nhưng có khả năng Nea đã bị hạ gục,\nvà ai đó khác đang giả mạo làm công chúa.\nChúng ta cũng không có cách nào xác nhận vụ tấn công của quái vật.
 ですが……ネアさまが、簡単にやられるとは思えません。\nカリザが足を引っ張ったのでしたら、わかりませんが……=Tuy nhiên... tôi không thể tưởng tượng Nea-san lại bị đánh bại dễ dàng.\nNếu là vì Kariza giữ chân cô ấy,\nthì đó là một câu chuyện khác...
-……リリちゃん？\n何か、気になるんですか？=...Riri-chan?\nCó chuyện gì trên mind em vậy?
+……リリちゃん？\n何か、気になるんですか？=...Lily-chan?\nCó chuyện gì trên mind em vậy?
 あ、その……=À, ừm...
 ……グレイス様のお話が、本当だったのなら。\n本当に、お二人が待ち合わせの場所に向かう最中に\n襲撃を受けてしまったのだとしたら……=...Nếu điều Grace-san nói là đúng,\nvà họ thực sự bị tấn công khi đang đến điểm hẹn...
 今のヴァイオレット様のように、\n「それでも手を取り合いたい」とおっしゃることができるのは……\n何だかとても、素晴らしいことのように感じていたのです。=Thì việc Công chúa Violet ngay cả bây giờ,\nvẫn nói 'Dù sao đi nữa, em muốn nắm lấy tay nhau'\n... somehow, cảm giác thật tuyệt vời.

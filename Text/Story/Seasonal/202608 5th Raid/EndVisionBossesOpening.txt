@@ -24,7 +24,7 @@ Opening
 よーしっ！\n行きましょう、{playername}くん！\nみんなで、未来を勝ち取るために！=Được rồi!\nNào, chúng ta đi thôi, {playername}-kun!\nĐể tất cả cùng nhau giành lấy tương lai!
 
 Freyja Pre Fight
-ヲ～ッホッホッホ♪　アラクネさんとのお決戦ではあたくし、\nナーナさんにズンバラリされてスヤスヤでしたけど？\nマンティコア流毒殺剣術の恐怖、今こそ叩き込んで差し上げますわ～っ！=Ô-ho-ho-ho-ho♪ Trong trận chiến quyết định với Arachne, tôi đã bị Nana chém cho tơi bời rồi ngủm củ tỏi mất tiêu còn gì?\nBây giờ tôi sẽ cho cô nếm mùi terror của Kiếm thuật Ám sát Kịch độc phái Manticore nhé~!
+ヲ～ッホッホッホ♪　アラクネさんとのお決戦ではあたくし、\nナーナさんにズンバラリされてスヤスヤでしたけど？\nマンティコア流毒殺剣術の恐怖、今こそ叩き込んで差し上げますわ～っ！=Ô-ho-ho-ho-ho♪ Trong trận chiến quyết định với Arachne, tôi đã bị Naana chém cho tơi bời rồi ngủm củ tỏi mất tiêu còn gì?\nBây giờ tôi sẽ cho cô nếm mùi terror của Kiếm thuật Ám sát Kịch độc phái Manticore nhé~!
 ……叩き込まれるのはお前のほうだ。=...Kẻ phải nếm mùi đó mới là cô đấy.
 ──んひゃあああぁんっ！？=──Nhyaaaahhh!?
 カノンさぁ～んっ！=Chị Kanon ơi~!
@@ -102,7 +102,7 @@ Freyja Death
 ……さようなら、フレイヤさん。=...Tạm biệt nhé, Freyja-san.
 最後に……笑ってた、みたいだね。=Hình như... cuối cùng chị ấy đã mỉm cười.
 
-Lisa Pre Fight
+Liza Pre Fight
 「リーザ！」\n「リーザちゃ！」\n「リーザ姉しゃま！」="Liza!"\n"Liza-chan!"\n"Chị Liza!"
 あらあら……ずいぶんと、頭数を揃えて来たわね。\nよってたかって私を嬲るつもりかしら。=Ồ nào... Các người mang đến một lực lượng đông đảo phết nhỉ.\nĐịnh hợp sức lại để hành hạ tôi đấy à.
 おう。\n落とし前、つけてもらおうかい。=Ừ.\nBọn này đến để đòi lại món nợ đấy.
@@ -118,7 +118,7 @@ Lisa Pre Fight
 王家の装備──『怠惰』！=Trang bị Hoàng gia── "ACEDIA"!
 王家の装備──『強欲』！=Trang bị Hoàng gia── "AVARITIA"!
 
-Lisa Post Fight
+Liza Post Fight
 「リーザちゃ……！」\n「リーザ姉しゃま……！」="Liza-cha...!"\n"Chị Liza...!"
 っ……\nあのね……\n敵がちょっと傷ついた程度で、心配してどうするの。=...!\nNày nhé...\nLo lắng cái gì chỉ vì kẻ địch bị thương nhẹ một tẹo chứ.
 あてやっぱ、こんなん嫌だぁ……！\nこっち戻ろ？\nリーザちゃ……！=Em rốt cuộc không thích thế này chút nào đâu...!\nQuay về bên này đi?\nLiza-cha...!
@@ -132,7 +132,7 @@ Lisa Post Fight
 っ……\n言われなくたって、そうさせてもらうわっ……=...!\nKhông cần ngươi nhắc thì ta cũng sẽ làm thế...
 リーザ……！　=Liza...!
 
-Lisa Death
+Liza Death
 ……\nここまで、かしらね……\n貴女のことを成仏させてあげられなくて、残念だわ……グレイス。=...Chắc là đến đây thôi nhỉ... Thật đáng tiếc khi không thể tiễn cô siêu thoát được... Grace.
 ……そうですね。\nもう少し、抵抗するかと思いましたが。=...Phải vậy không nhỉ. Ta cứ nghĩ là cô sẽ kháng cự thêm một chút nữa cơ.
 充分させてもらったと思うけど……\n……おかげで、いい夢が見られたわ。=Ta nghĩ thế là đủ lắm rồi chứ bộ... ...Nhờ vậy mà ta đã có được một giấc mơ thật đẹp.
@@ -142,30 +142,30 @@ Lisa Death
 ──待って！\nサツキ……！=──Đợi đã! Satsuki...!
 姫姉しゃま……？=Đại công chúa tỷ tỷ...?
 ……もう。\n折角プリンセスとしての覚悟が芽生えたと見直していたのに──\nダメよ、今さら処刑を止めるなんて。私は叛逆者なんだから。=...Trời ạ. Rõ ràng là ta đã phải nhìn nhận lại khi thấy muội cuối cùng cũng đã nhen nhóm được giác ngộ của một vị công chúa rồi cơ mà── Không được đâu, sao lại đi ngăn cản việc xử tử vào lúc này chứ. Dù sao thì ta cũng là kẻ phản nghịch cơ mà.
-……リーザ。\n姫の代わりに、一つ聞かせて。=...Lisa. Thay mặt cho Công chúa, hãy trả lời ta một câu hỏi.
+……リーザ。\n姫の代わりに、一つ聞かせて。=...Liza. Thay mặt cho Công chúa, hãy trả lời ta một câu hỏi.
 貴方、最後まで……プリンセスナイトの力を使わなかったわね。\nそれって──=Chính cậu, cho đến tận phút cuối cùng... vẫn từ chối sử dụng sức mạnh của Princess Knight. Điều đó có nghĩa là──
-あ……\nリ、リーザちゃが、\n幻境竜后を、プリンセスとして認めてねがっだから、とか……？=À... L-Lisa-cha, có phải vì chị đã không chịu công nhận Huyễn Cảnh Long Hậu là Công chúa của mình nên mới... hay sao chứ?
+あ……\nリ、リーザちゃが、\n幻境竜后を、プリンセスとして認めてねがっだから、とか……？=À... L-Liza-cha, có phải vì chị đã không chịu công nhận Huyễn Cảnh Long Hậu là Công chúa của mình nên mới... hay sao chứ?
 …………さぁね。\nきっとただ単に……私向きじゃなかったのよ。\n逆境とか、背水の陣のような状況でしか発動しない強化なんて。=...Ai mà biết được. Chắc đơn giản là... nó không hợp với ta mà thôi. Một loại cường hóa chỉ phát huy tác dụng trong nghịch cảnh hay những tình huống ngặt nghèo lưng giáp tường.
 ……そもそも。\n誰かに仕える性格じゃなかったのよ。\n私は。=...Nói cho cùng thì. Ta vốn không phải là kiểu người có tính cách đi phục tùng kẻ khác. Chính là vậy đấy.
-……わたくしは、不甲斐ない姫でした。\nリーザがそう思っていたのも、必然です。=...Em là một vị công chúa vô dụng. Việc Lisa có suy nghĩ đó cũng là điều hiển nhiên mà thôi.
+……わたくしは、不甲斐ない姫でした。\nリーザがそう思っていたのも、必然です。=...Em là một vị công chúa vô dụng. Việc Liza có suy nghĩ đó cũng là điều hiển nhiên mà thôi.
 ……だとしても。\nあなたが幻境竜后に屈さなかったこと……うれしく思います。=...Dẫu là vậy đi chăng nữa. Việc em không chịu khuất phục trước Huyễn Cảnh Long Hậu... khiến chị cảm thấy rất vui.
 ……あのね。\n二つだけ、言い遺させてもらうわ。=...Nghe này. Chị chỉ để lại hai điều trăn trối này thôi đấy nhé.
-この作り物の世界の中でも──\n私たちのジオ・ニヴルヘルは、特に異質だったみたい。=Ngay cả bên trong thế giới giả tạo này── Dường như Geo Niflhell của chúng ta lại là một nơi vô cùng đặc biệt và dị biệt.
+この作り物の世界の中でも──\n私たちのジオ・ニヴルヘルは、特に異質だったみたい。=Ngay cả bên trong thế giới giả tạo này── Dường như Gio Nivlhel của chúng ta lại là một nơi vô cùng đặc biệt và dị biệt.
 フレイヤや幻境竜后から情報を貰って、いろいろ調べてみたけれど。\n騎士たちの『現実』からは、[rub:・]生[/rub][rub:・]き[/rub][rub:・]て[/rub][rub:・]訪[/rub][rub:・]れ[/rub][rub:・]る[/rub][rub:・]こ[/rub][rub:・]と[/rub][rub:・]が[/rub][rub:・]で[/rub][rub:・]き[/rub][rub:・]な[/rub][rub:・]い[/rub][rub:・]は[/rub][rub:・]ず[/rub][rub:・]の[/rub][rub:・]世[/rub][rub:・]界[/rub][rub:・]よ[/rub]。=Chị đã thu thập thông tin từ Freyja và Huyễn Cảnh Long Hậu để tra cứu đủ điều. Nhưng có lẽ, đây là một thế giới mà những kẻ đến từ "hiện thực" của các Hiệp sĩ sẽ không bao giờ có thể đặt chân đến bằng thân xác thực sự được.
-……ど、ど、どゆこと？\nリーザちゃ……=...C-C-Cái gì cơ, ý chị là sao thế hả? Lisa-cha...
+……ど、ど、どゆこと？\nリーザちゃ……=...C-C-Cái gì cơ, ý chị là sao thế hả? Liza-cha...
 騎士たちと違って。\n私たちの魂には、帰る場所はないかもしれない……ってこと。\n全員がそうかどうかは、わからないけどね。=Khác với bọn họ và các Hiệp sĩ khác. Linh hồn của chúng ta có lẽ sẽ chẳng có nơi nào để quay về cả đâu... ý là thế đấy. Không biết tất cả mọi người có đều như vậy hay không nữa.
 でも……彼らに置いていかれたとしても。\n貴女たちだけでも、この世界を残す方法、しっかり考えてね。=Thế nhưng... dù cho có bị bọn họ bỏ lại phía sau đi chăng nữa. Các em cũng phải suy nghĩ thật kỹ về cách để giữ lại thế giới này, dẫu chỉ có một mình các em thôi nhé.
-リーザ姉しゃま……！\n姉しゃまはひょっとちて、そのために叛逆をっ……！？=Đại tỷ Lisa...!\nCó phải đại tỷ đã làm chuyện phản nghịch đó là vì... chuyện này đúng không hả...?!
+リーザ姉しゃま……！\n姉しゃまはひょっとちて、そのために叛逆をっ……！？=Đại tỷ Liza...!\nCó phải đại tỷ đã làm chuyện phản nghịch đó là vì... chuyện này đúng không hả...?!
 それは違うわ。\nさっき言ったでしょ──=Không phải thế đâu. Chẳng phải lúc nãy chị đã nói rồi sao──
 ──いい夢が見れたって。\n優等生の仮面を捨てて、\nムチャに走れて……けっこう、楽しかったみたい。=──Rằng chị đã có được một giấc mơ tuyệt đẹp. Vứt bỏ đi chiếc mặt nạ học sinh ưu tú, rồi tha hồ làm loạn... Trông có vẻ như khá là vui đấy chứ.
 ……『言い遺すこと』、もう一つは？=...Còn "điều trăn trối" thứ hai là gì?
 クーのこと。\nいじめないでね。=Chính là chuyện về Cu. Đừng có ăn hiếp con bé đấy nhé.
-かしこ、まりました……リーザ。\nっ……=Tôi/Ta... xin tuân lệnh... Lisa. Hự...
+かしこ、まりました……リーザ。\nっ……=Tôi/Ta... xin tuân lệnh... Liza. Hự...
 アブソルト──アケディア。=Absolute... Acedia.
-……あぁ。\nリーザちゃっ……=...A... Lisa-cha...
-──あばよ。\nリザ公。=──Vĩnh biệt nhé.\nCông nương Lisa.
-……立派でした、スミレ。\nリーザも──貴女の手で討ち取られたこと、幸いでしょう。=...Em đã làm rất xuất sắc, Sumire. Và cả Lisa nữa── việc bị chính tay em tiêu diệt chắc cũng là một điều may mắn đối với con bé rồi.
-……グレイス。それに、皆。\nリーザの言葉を、無為にしないためにも──向かいましょう。\n次なる戦いへ。=...Grace. Và tất cả mọi người nữa. Để những lời nói cuối cùng của Lisa không trở thành vô nghĩa── chúng ta hãy cùng tiến bước thôi. Hướng tới trận chiến tiếp theo nào.
+……あぁ。\nリーザちゃっ……=...A... Liza-cha...
+──あばよ。\nリザ公。=──Vĩnh biệt nhé.\nCông nương Liza.
+……立派でした、スミレ。\nリーザも──貴女の手で討ち取られたこと、幸いでしょう。=...Em đã làm rất xuất sắc, Sumire. Và cả Liza nữa── việc bị chính tay em tiêu diệt chắc cũng là một điều may mắn đối với con bé rồi.
+……グレイス。それに、皆。\nリーザの言葉を、無為にしないためにも──向かいましょう。\n次なる戦いへ。=...Grace. Và tất cả mọi người nữa. Để những lời nói cuối cùng của Liza không trở thành vô nghĩa── chúng ta hãy cùng tiến bước thôi. Hướng tới trận chiến tiếp theo nào.
 ＴＰ250アップ=Tăng 250 TP
 
 Alshat Pre Fight
@@ -315,7 +315,7 @@ Miroku End
 や……やめろぉ！\nぉ、ぉ、オレに近づくんじゃぬぇ！\n人間技を、科学の枠を飛び越えまくった魑魅魍魎共めぇぇ……！！=D... Dừng lại ngay!\nĐ... Đừng có mà bén mảng lại gần tao!\nLũ yêu ma quỷ quái đã vượt xa khỏi giới hạn của kỹ năng con người và khung khổ khoa học lúcccc...!!
 ……！\nよくわからないけど、頭を抱えて苦しんでる……！？=...! \nTuy không hiểu lắm nhưng hắn đang ôm đầu đau đớn kìa...!?
 理解のキャパを越える存在を目の当たりにすることで、\n精神にダメージが入るみたいね……！\nなら次は……！=\nXem ra việc tận mắt chứng kiến những sự tồn tại vượt quá khả năng tiếp thu đã gây tổn thương tinh thần cho hắn rồi...!\nVậy thì tiếp theo sẽ là...!
-ふふん♪　そうです！　私こそ偉大にして優雅、五色絢爛！\nジオ・ゲヘナの誇る神鳥、煉華の鳳凰ですよ！\nあなたにも特別に、崇める権利をあげましょう♪=Hừ hừ♪ Đúng vậy! Ta chính là vị thần điểu vĩ đại và tao nhã, rực rỡ năm màu,\nPhượng hoàng luyện hoa tự hào của Geo Gehenna đấy!\nTa sẽ ban đặc quyền cho phép ngươi tôn thờ ta luôn đấy♪
+ふふん♪　そうです！　私こそ偉大にして優雅、五色絢爛！\nジオ・ゲヘナの誇る神鳥、煉華の鳳凰ですよ！\nあなたにも特別に、崇める権利をあげましょう♪=Hừ hừ♪ Đúng vậy! Ta chính là vị thần điểu vĩ đại và tao nhã, rực rỡ năm màu,\nPhượng hoàng luyện hoa tự hào của Gio Gehenna đấy!\nTa sẽ ban đặc quyền cho phép ngươi tôn thờ ta luôn đấy♪
 ははぁ～っ……！\nってクソ権利いりゃねえぇぇっ！\nニワトリ崇めるとか頭ニワトリかってんだよほぉぉ～っ！？！=Wahaa...!\nMả cha nhà mày chứ ai thèm cái đặc quyền chết tiệt đấy hảぁぁ!\nThờ phụng một con gà chắc đầu óc mày cũng như con gà hả đồ khööööng～っ!?!
 チャンスだわ！\nあんたたち、かましてやりなさい！=Cơ hội đến rồi!\nCác cậu, xông lên cho tớ!
 「シューティング☆　ミーティア！」\n「真破・天楼覇断剣！」\n「ガトリング★シンフォニアっ♪」=「Shooting☆Meteor!」\n「Chân phá - Thiên lâu bá đoạn kiếm!」\n「Gatling★ Symphonia♪」

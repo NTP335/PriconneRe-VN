@@ -660,7 +660,7 @@ Cutscene
 ダーリン……♡=Darling...♡
 
 Finale
-数日後──\nアルケス錬金堂に戻ってきたルイズマリーは、\n工房で一人妄想していた。=Vài ngày sau──\nLouise Marie đã trở về Hội Alkes, cô đang ngồi một mình trong công xưởng và mơ mộng hảo huyền.
+数日後──\nアルケス錬金堂に戻ってきたルイズマリーは、\n工房で一人妄想していた。=Vài ngày sau──\nLouise Marie đã trở về Alces Atelier, cô đang ngồi một mình trong công xưởng và mơ mộng hảo huyền.
 恋する二人が燃え上がる夏……なのに。\n触れたくても、触れられない。=Mùa hè rực lửa của cặp đôi đang yêu…… thế mà.\nDù muốn chạm vào nhau, nhưng lại chẳng thể chạm vào.
 これって、運命のイタズラ？\n……ううん、そうじゃない。これは……愛の試練なの。=Chuyện này là sự trêu đùa của số phận sao?\n……Không, không phải thế. Đây là…… thử thách của tình yêu.
 そして、この試練を突破した今。\n私たちに立ち塞がるものなんて何もない。\nこれが私とダーリンの……=Và giờ đây, khi đã vượt qua thử thách đó.\nSẽ chẳng còn điều gì có thể cản bước chúng ta nữa.\nĐây chính là chuyện tình của mình và Darling……
@@ -726,7 +726,7 @@ Finale
 そしてこの夏を最高の思い出にしてみせる。\nお婆さんになっても……死ぬまで忘れられないくらい、\n素敵で最高な思い出に。=Và mình nhất định sẽ biến mùa hè này thành một ký ức tuyệt diệu nhất.\nĐến mức ngay cả khi đã trở thành một bà lão…… cho tới tận lúc nhắm mắt xuôi tay cũng chẳng thể nào quên được, một kỷ niệm tuyệt vời và đáng nhớ nhất đời.
 ……ね？\nダーリン……♪=……Có đúng không hả?\nDarling……♪
 日中は私たちの愛の結晶もとい『R＆Aリゾート』を満喫して、\n夜は、ダーリンと二人で、お、大人の階段を……♡=Ban ngày thì chúng ta sẽ cùng tận hưởng thành quả tình yêu, à không, tận hưởng khu nghỉ dưỡng 『R&A Resort』 hết mình, còn ban đêm thì mình sẽ cùng Darling, b-bước lên nấc thang trưởng thành……♡
-あ、言っときますけど、お部屋は４人相部屋で用意しておりますわよ。\n少年と、【アルケス錬金堂】のお三方と。合わせて４人。=À, ta nói trước luôn là phòng ở được sắp xếp theo kiểu phòng chung 4 người đấy nhé. Cậu thiếu niên cùng với 3 người của bên 【Hội Alkes】. Tổng cộng là 4 người ở chung một phòng.
+あ、言っときますけど、お部屋は４人相部屋で用意しておりますわよ。\n少年と、【アルケス錬金堂】のお三方と。合わせて４人。=À, ta nói trước luôn là phòng ở được sắp xếp theo kiểu phòng chung 4 người đấy nhé. Cậu thiếu niên cùng với 3 người của bên 【Alces Atelier】. Tổng cộng là 4 người ở chung một phòng.
 はあ～～～！？=Hảảảảーーー!?
 あらあら、まさか二人部屋とでも思ってましたの？\nかあ～～まったくイヤですわ、これだから年中発情期の女鹿は。=Chà chà, không lẽ cô lại tơ tưởng đến chuyện ở phòng riêng hai người đấy à?\nHa~~ Thật là cạn lời luôn mà, hèn chi người ta bảo mấy con hươu cái động dục quanh năm suốt tháng đúng là phiền phức thật đấy.
 えへへ～！　あいべや、あいべやっ♪\n４人で枕投げしよ～！\nあとはトランプと～～怖い話と～～=Hề hề~! Ở chung phòng, ở chung phòng nè♪\nCả 4 người tụi mình cùng chơi ném gối đi~!\nRồi còn chơi bài nữa~~ với lại kể chuyện ma nữa~~

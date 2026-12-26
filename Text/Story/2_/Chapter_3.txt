@@ -391,7 +391,7 @@
 ──{playername}とシェフィは、\nおかしな動きをするスライムに興味を惹かれ\n路地裏の奥にまで入り込んでしまっていた……=──{playername} và Sheffy quá háo hức với những con slime kỳ lạ nên đi sâu vào ngõ hẹp...
 まてまてー♪\nぷるぷるー！=Khoan, khoan~♪\nLắc lư, lắc lư!
 まてまてー♪\n……？=Khoan, khoan~♪\n......?
-よーしよし。\nうまいコト、おびき寄せたな……\nアカアオキイロ、てめーらにしちゃ上出来だ。=Tốt, tốt. Chúng dụ chúng hoàn hảo...\nNói cách khác, Aka, Ao và Kiiro, các cậu làm một công việc xuất sắc.\n(Ghi chú: Tên của chúng thực chất chỉ là Đỏ, Xanh và Vàng, nhưng tên là tên...)
+よーしよし。\nうまいコト、おびき寄せたな……\nアカアオキイロ、てめーらにしちゃ上出来だ。=Tốt, tốt. Chúng dụ chúng hoàn hảo...\nNói cách khác, Aka, Ao và Kiiro, các cậu làm một công việc xuất sắc.
 ……ああーっ！\nあぁた、はっ……！=...Aaaa! Awa, ah, hah...!
 こないだの……！=Từ hôm kia...!
 よォ。\n模索路晶のプリンセスナイト。\nオレのカオは覚えてるみてーだな。=Yo, Kỵ sĩ Công chúa của Mosakuji Akira.\nCó vẻ cậu nhớ mặt tôi.
@@ -469,7 +469,7 @@
 うわわっ！？\n魔物の怪我が、治って……！=Ối dào!?\nVết thương của quái vật đều lành hết...!
 あっというまに元気になっちゃったー！？=Chúng lành trong chớp mắt?!
 これって……回復魔法ですかっ！？=Đây... là ma thuật hồi phục?!
-──いえいえ。\nこちらは『即時再生』という魔法ですぞ。\nあらかじめ、仕込みをさせていただいた次第で。=──Không, không. Đây là phép thuật gọi là "Fast Regen".\nTôi đã chuẩn bị trước.\n(Ghi chú: Nghĩa đen là "Instant Regeneration", nhưng trong trường hợp này được nói thành "Fast Regen".)
+──いえいえ。\nこちらは『即時再生』という魔法ですぞ。\nあらかじめ、仕込みをさせていただいた次第で。=──Không, không. Đây là phép thuật gọi là "Fast Regen".\nTôi đã chuẩn bị trước.
 あなたはっ！？=Ngươi...!?
 お初にお目にかかります、お嬢様がた。\nワタクシ、【レイジ・レギオン】のアゾールドと申します。=Rất vui được làm quen với người, tiểu thư.\nTôi là Azold của Rage Legion.
 ブタだーっ！？=Lợn!?
@@ -1018,7 +1018,7 @@
 ……！\nわぁっ……\nとってもおいしいスープ……♪=...!\nỐi dời...\nMón súp này ngon thật sự...♪
 『マジかよ……』=『Thật sự...?』
 な、なんなの？\nほんとになんなのよこいつ？=K-Kia cái gì vậy?\nThật sự, kia là cái gì vậy?
-──そちらはワタクシ自慢の召使。\n家事から虐殺まで、なんでもござれの『万能人形』ですぞ。=──Đó là niềm tự hào và tớ của tôi.\nTừ việc nhà cửa đến giết hàng loạt, không nhiệm vụ nào là quá lớn cho Đồ Chơi Toàn Năng (Omnifork) của tôi\n(Ghi chú: Văn bản gốc là "All-Purpose Dolls", đọc thành "Omnifork/Omnifolk")
+──そちらはワタクシ自慢の召使。\n家事から虐殺まで、なんでもござれの『万能人形』ですぞ。=──Đó là niềm tự hào và tớ của tôi.\nTừ việc nhà cửa đến giết hàng loạt, không nhiệm vụ nào là quá lớn cho Đồ Chơi Toàn Năng (Omnifork) của tôi.
 えっ……！？=Hả...!?
 ブタっ！？=Lợn!?
 『ブタじゃねーか！！』=『Đó là một con lợn!!』
@@ -1382,7 +1382,7 @@
 『七冠』──\n迷宮女王、ラビリスタ。\n……模索路晶。=Thành viên của Seven Crowns──\nNữ hoàng Labyrinth: Labyrista.\n...Mosakuji Akira.
 ふぅん、アタシをそっちの名前で呼ぶんだ。\nそれにその角、そのシッポ……ますます興味深いな～=Hừm, vậy là cậu gọi ta bằng cái tên đó.\nVà đôi sừng, cái đuôi đó...\nCàng khiến ta thấy hứng thú hơn rồi~
 それで。\nキミの狙いは、この城の千里真那かな？=Vậy.\nCậu đến lâu đài này vì Senri Mana?
-ああ。\n……だが正確には……『王手飛車取り』だ。=Ừ. ...Nhưng để chính xác hơn, là để đổi lấy Vua của cô ấy hoặc là Tốt của cô ấy.\n(Ghi chú: Tham chiếu đến một thế cờ trong Shogi (Outebisha)\nbuộc một bên phải hi sinh quân Xe để bảo vệ Vua.)
+ああ。\n……だが正確には……『王手飛車取り』だ。=Ừ. ...Nhưng để chính xác hơn, là để đổi lấy Vua của cô ấy hoặc là Tốt của cô ấy.
 あはは。\nじゃあアタシは、まんまと釣られちゃったってワケか～\n……キミたちが七冠を狙ってるってウワサ、ホントだったんだね。=Ahaha.\nVậy là ta bị lừa rồi, hả?\n...Có vẻ như tin đồn về các cậu truy đuổi Seven Crowns là thật.
 ……アタシたち全員がターゲット。\nそして、怨恨が理由でないとすると……ははぁ。\nなんとなくわかってきちゃったぞ、キミたちの背景。=......Vậy là tất cả chúng ta đều là mục tiêu.\nVà nếu không vì oán thù...ahaaa~.\nTa bắt đầu hiểu tình hình của các cậu rồi.
 {playername}少年たちは大変みたいだし……\nしょうがない、ひと肌脱ぐとしますか。\nいま、真那をそっちにあげちゃいたくないんだよね～=Có vẻ như {playername} trẻ tuổi và những người khác đang gặp khó khăn đây...\nThôi nào, chắc ta nên làm phần việc của mình.\nTa thực sự không muốn giao Mana ra ngay bây giờ~
@@ -1510,7 +1510,7 @@
 うん、そう？\nまぁたしかに、泥臭いのはアタシとしても好みじゃあない。=Ừ, đúng vậy?\nĐược, tôi thừa nhận tôi thường không phải làm việc bẩn thỉu như thế này.
 それじゃあ……=Vậy, trong trường hợp đó...
 ム……=Hm...
-──ちゃぶ台を、ひっくり返しちゃおうかな。=──Có lẽ tôi nên đảo ngược tình thế.\n(Ghi chú Dịch: Tham chiếu thành ngữ về việc lật bàn trà (Chabudai-gaeshi),\n có thể dùng để mô tả tình huống bạn bắt đầu lại từ đầu.)
+──ちゃぶ台を、ひっくり返しちゃおうかな。=──Có lẽ tôi nên đảo ngược tình thế.
 ただの地震ではないな。\nお前の能力か。=Đây không phải là trận động đất thông thường.\nLà khả năng của cậu, phải không?
 フフ。\nそゆこと。\n準備にちょぉっと時間がかかったけど……=Hehe.\nChính xác.\nCó tốn chút thời gian chuẩn bị, nhưng...
 キミがもともと狙ってた城の地下。\n千里真那が収監されている元宝物庫……\n牢獄の位置を、ごそっと移動させてもらったんだよ。=Tầng hầm của cung điện mà cậu đã để mắt đến.\nKho bạc cũ nơi Senri Mana bị giam...\nToàn bộ nhà tù đã được di chuyển lặng lẽ.
@@ -1520,7 +1520,7 @@
 ……読み負けた、か。=...Thua rồi, hử?
 ……っと。=...Ui da.
 あ～、しんどかった～……=Chà, vừa rồi khó khăn thật...
-ドラゴン族のアバターに……\nまさか、魂喰いの武器まで持ち出してくるとはね。=Avatar rồng là một chuyện, nhưng... không ngờ hắn còn rút ra vũ khí Data Logger nữa.\n(Ghi chú: Đúng nghĩa là 'Kẻ Nuốt Hồn', nhưng được gọi là 'Data Logger')
+ドラゴン族のアバターに……\nまさか、魂喰いの武器まで持ち出してくるとはね。=Avatar rồng là một chuyện, nhưng... không ngờ hắn còn rút ra vũ khí Data Logger nữa.
 真那は奪われなかったけど……\n結果だけ見ると、向こうの勝ちかな。\nこっちの情報を、半分以上持ってかれちゃった。=Hắn không lấy được Mana, nhưng...\nNhìn vào kết quả, tôi nghĩ hắn đã thắng.\nHơn một nửa dữ liệu của tôi đã bị lấy đi.
 ……さて……=...Vậy thì...
 ……次は、街中に撒かれたあいつらの『目』を潰さないと。\n小型のものも含めたら、かなりの数みたいだけど……\nまた真那の居場所を観測されたら、元も子も無いし。=...Tiếp theo, tôi phải tiêu diệt 'đôi mắt' của chúng được rải rác khắp thành phố.\nKể cả những cái nhỏ, dường như có khá nhiều, nhưng...\nNếu vị trí của Mana bị phát hiện lần nữa, tất cả sẽ trở nên vô nghĩa.

@@ -40,7 +40,7 @@ r:"^トレジャーの清算で獲得できる特別\nな通貨。キャラバ�
 ところで、お前さまは\nいくらで贖えるのか喃？\n──フフ、冗談でありんす=Nhân tiện, bạn có thể bù đắp được bao nhiêu, Nanan? Hehe, tôi chỉ đùa thôi.
 いらっしゃいませ～♪\nきゃらばんこいん？を\n交換できるんだってー=Chào mừng~♪ Tôi nghe nói bạn có thể đổi Đồng Caravan?
 ──もっと笑顔がほしい？\nいくらコインを積まれても\n売れない物はありますから=Bạn muốn nhiều nụ cười hơn? Dù bạn chất bao nhiêu đồng tiền, vẫn có những thứ bạn không thể bán.
-甘いのくれたら、\nお礼にナーナの拾った\n松ぼっくりあげちゃうよ！=Nếu bạn cho tôi thứ gì ngọt ngào, tôi sẽ tặng bạn những quả thông Nana nhặt được như lời cảm ơn!
+甘いのくれたら、\nお礼にナーナの拾った\n松ぼっくりあげちゃうよ！=Nếu bạn cho tôi thứ gì ngọt ngào, tôi sẽ tặng bạn những quả thông Naana nhặt được như lời cảm ơn!
 
 
 うﾞぇぇえんっ！まﾞだごの\n格好になっぢゃいまじだ！\n寄付をお願いじまず～っ！=Bwaaah! Tôi không định kết thúc trong bộ dạng như thế này! Hãy cân nhắc việc quyên góp!
@@ -54,7 +54,7 @@ r:"^トレジャーの清算で獲得できる特別\nな通貨。キャラバ�
 私の抜け殻とか、\n需要ありますかね～…\nって冗談ですよ、冗談！=Tôi tự hỏi liệu có ai cần vỏ rỗng của tôi không... Đó là một trò đùa, một trò đùa!
 じめじめした商品は\nございませんので\n安心してお買い求め下さい=Tất cả các sản phẩm này đều không ẩm, vì vậy hãy yên tâm khi mua hàng.
 ようこそいらっしゃいませ\n…接客とは、このような\n振舞で宜しいでしょうか？=Chào mừng tất cả mọi người... Đây là cách cư xử khi phục vụ khách hàng sao?
-い、言わなきゃダメか？\n「…いらっしゃいませ…」\nクソッ、笑うんじゃねー！=⁇ -Tôi có phải nói ra sao? ⁇ ...Chào mừng ⁇  Chết tiệt, đừng cười tôi!
+い、言わなきゃダメか？\n「…いらっしゃいませ…」\nクソッ、笑うんじゃねー！=T-Tôi có phải nói ra sao? "...Chào mừng"  Chết tiệt, đừng cười tôi!
 へい、らっしゃい\nさ、騎士氏。冥土の土産は\nなにがいいですか？=Chào mừng. Này, Kishishi: Cậu muốn món quà lưu niệm gì từ Underworld?
 ケッ、なんでオレ様が店番\nなんざ…って来んなキイロ\nオレは売りモンじゃねー！=Hê, sao tôi phải trông coi cửa hàng... Khoan, đừng nhìn tôi như thế! Tôi không phải hàng để bán!
 

@@ -32,7 +32,7 @@
 うまぼーん？=Vô danh?
 たぶん、馬の骨って言いたいんだと思いますけど……=Tôi nghĩ họ có lẽ đang cố nói 'anh ta chẳng là ai cả'...
 兄様は、馬の骨などではありません。\n万夫不当の英雄でございます……！=Anh trai không phải là kẻ vô danh vô tích.\nAnh ấy là một anh hùng không ai sánh bằng trong ngàn người...!
-リリさまのおっしゃる通りです。\nわたくしからも、訂正をお願いいたします。=Đúng như cô Riri nói.\nTôi cũng cần phải sửa lại.
+リリさまのおっしゃる通りです。\nわたくしからも、訂正をお願いいたします。=Đúng như cô Lily nói.\nTôi cũng cần phải sửa lại.
 ヲーッホッホッ♪　笑わせないでいただけますかしら？\n立振る舞いを見れば判りますのよ、そちらのお馬ボーンが\n剣の使い手として二流以下だってことくらい！=Ô-hô-hô-hô♪ Các vị có thể đừng chọc tôi cười không? Chỉ bằng cách nhìn cách cư xử của các vị, tôi có thể nói rằng 'kẻ vô danh' của các vị ở đó chẳng qua chỉ là một kiếm sĩ hạng hai!
 そのような軟弱ヘナチョコ下々ボーンに、この高貴なるあたくしが！？\n奴隷として所有されるなんて！？\nそのような屈辱、決して受け入れられるコトではありませんですわ！=Phải làm nô lệ cho một kẻ yếu đuối, mỏng manh, hèn mọn như thế!?\nSự nhục nhã này thật sự là thứ tôi không thể chấp nhận!
 っ！\nそっ、それはっ……！=!\nK-kia là...!
@@ -81,8 +81,8 @@
 ネフィ＝ネラ様が、ジオ・ゲヘナの独裁者として\n強権を振るっているのでしょうか……？\n……いえ、ですが……=Liệu Miss Nephi Nela đang nắm giữ quyền lực độc tài trên Gio Gehenna...?\n...Không, nhưng...
 集落の連中、ネフィ＝ネラと距離感近づけだったし。\n力とか恐怖とかで押さえつけてるってわけじゃないっぽいけど……=Dân làng dường như đang đến gần Nephi Nela hơn.\nCó vẻ không phải vì quyền lực hay sợ hãi...
 あ……あたくしたちのイキサツなんて、\nつまらないモノにすぎませんわ。\n何よりそんな過去のハナシ、アナタがたには関係なくってよ──=À... Hoàn cảnh của chúng tôi chỉ là những chuyện nhỏ nhặt.\nHơn nữa, những câu chuyện quá khứ như vậy không liên quan gì đến cậu──
-あっ、ナーナしってるよ？\nカノンちゃんが、けっとーにまけた『はいぼくしゃ』？\nていうのだからなんだって！ だよね、カノンちゃんっ？=À, Nana biết rồi!\nKanon-chan thua trong trận đấu và trở thành 'kẻ thua'?\nĐó là chuyện đó! Đúng không, Kanon-chan?
-ちょっとナーナさんっ！？\nどうしてアナタのお口チャックはいっつもガバガバなんですのぉ～っ！？=Khoan đã, Nana-san!?\nSao môi cậu lúc nào cũng buông lỏng thế!?
+あっ、ナーナしってるよ？\nカノンちゃんが、けっとーにまけた『はいぼくしゃ』？\nていうのだからなんだって！ だよね、カノンちゃんっ？=À, Naana biết rồi!\nKanon-chan thua trong trận đấu và trở thành 'kẻ thua'?\nĐó là chuyện đó! Đúng không, Kanon-chan?
+ちょっとナーナさんっ！？\nどうしてアナタのお口チャックはいっつもガバガバなんですのぉ～っ！？=Khoan đã, Naana-san!?\nSao môi cậu lúc nào cũng buông lỏng thế!?
 むぉ～ひゃのんひゃんほっひぇひっひゃらなひれ～っっ！=Mwooo~ hyanon hyan hohhe hicchyara nahireee~!
 あ。たしかモネちゃんも昨日\n「カノンさんが前に、ネフィ＝ネラさんに負けた～」とか\nなんとか言ってましたっけ。=À. Hôm qua Mone-chan cũng bảo là có nghe thứ gì đó kiểu như\n"Kanon-san đã thua Nephi Nela-san trước~"\nhoặc gì đó tương tự.
 ……\n（……モネちゃん……）=...\n(...Mone-chan...)
@@ -106,8 +106,8 @@
 かてて加えて。\n我が従者にして、近侍たるモネは──=Hơn nữa,\nngười hầu và kỵ sĩ của ta, Mone là──
 ──やです。=──Không cần.
 とまあ人見知り極まる故、こちらも案内など能ず。\nかかる無作法、許したもれよ。=...Vì cô ấy rất nhút nhát, nên cũng không thể hướng dẫn ngươi.\nXin tha lỗi cho sự thô lỗ của cô ấy.
-ナーナはっ？\nナーナは～っ？=Còn Nana thì sao?\nNana?
-ナーナさんは──弱いので。=Nana-san là──yếu.
+ナーナはっ？\nナーナは～っ？=Còn Naana thì sao?\nNaana?
+ナーナさんは──弱いので。=Naana-san là──yếu.
 うわぁ～んっ！\nモネちゃん正論ぱんちだよぅ～！=Waaah!\nMone-chan bất hợp lý quá!
 カノンちゃん、おねーちゃんに挑むだけあって\nけっこーウデも立つし？\nこの世界のこともそれなりに詳しいしねー=Kanon-chan, vì cô đang thách thức chị gái, cô có tài khá đấy? Cô cũng khá hiểu biết về thế giới này.
 斯様な事情であり申さば。\nカノンはお前さまらの案内を務めるに、うってつけかと思いまして喃。\n無論、弾除けにするも良し。飯炊きにするも良しでありんす。=Trong hoàn cảnh như vậy,\nta nghĩ Kanon sẽ hoàn hảo để làm người dẫn đường cho ngươi.\nTất nhiên, ngươi cũng có thể dùng cô ấy như khiên người hoặc nấu ăn.
@@ -131,7 +131,7 @@
 あれっ？\nプレシアちゃん、まだいつもの半分くらいしか食べてないですよ？=Hả?\nPrecia-chan, cô chỉ ăn được khoảng một nửa so với bình thường thôi à?
 ええと……その。\n少々、辛いものが多かったかもしれませんが……=Ưm... thì.\nCó lẽ hơi cay một chút...
 でも、とっても美味しかったですよ。\nプレシアちゃんも、このくらいの辛さなら大丈夫なはずですし。\n……でも……=Nhưng rất ngon.\nPrecia-chan nên ổn với mức độ cay như vậy.\n...Nhưng...
-あーねー\nリリちゃんら、シャドウ出すのムリしてたぽいし？\n見た目のケガは治っても、ハンドー？ あんじゃね？=À, cô biết không,\nRiri-chan và mấy người kia có vẻ đã ép bản thân dùng Shadow, đúng không? Dù vết thương nhìn thấy đã lành, họ có thể vẫn đang gắng gượng?
+あーねー\nリリちゃんら、シャドウ出すのムリしてたぽいし？\n見た目のケガは治っても、ハンドー？ あんじゃね？=À, cô biết không,\nLily-chan và mấy người kia có vẻ đã ép bản thân dùng Shadow, đúng không? Dù vết thương nhìn thấy đã lành, họ có thể vẫn đang gắng gượng?
 ったく……！\nやっぱ相当無茶しまくってたんじゃないっ。\nてかキツイならキツイって言いなさいよねもーっ！=Ugh...!\nThật sự cô đã cố quá sức, đúng không?\nNếu khó khăn, cứ nói là khó khăn đi! Ugh!
 ジオ・テオゴニアでいっぱい戦ったあとに\nこっちに来てすぐまた恐竜の魔物と追いかけっこしたり。\nカレイドフェニックスを止めるために、ずっと全力全開でしたもんね。=Sau khi đánh nhau nhiều ở Gio-Teogonia,\nhọ đến đây và ngay lập tức bị đuổi theo bởi quái vật khủng long nữa.\nHọ chạy hết tốc lực để ngăn chặn Kaleido Phoenix.
 うﾞっ……\n（これってもしかしなくても、\n私のせい……ですよね……）=Ồ...\n(Có lẽ... đây là lỗi của mình...?)
@@ -171,8 +171,8 @@
 「そんな～っ！！」\n（恋愛成就はっ……？）="Không thể nào!!"\n(...Thành công trong tình yêu...?)
 集落の連中、ネフィ＝ネラと距離感近げだったし。\n力とか恐怖とかで押さえつけてるってわけじゃないっぽいけど……=Dân làng dường như rất gần gũi với Nephi Nela. Tuy nhiên, có vẻ như họ không bị đàn áp bởi quyền lực hay sợ hãi...
 ですけどっ！\nだからといって！\nあたくしの誇りまで差し出した記憶など、ございませんでしてよ！？=Nhưng!\nDù vậy!\nTôi không nhớ mình từng hiến dâng cả niềm tự hào của mình!
-……？　そういえば……\nリリさまもクリアさまも、あまり箸が進んでいらっしゃらないご様子。\nご加減が、優れないのでしょうか……=...? Nói mới nhớ...\nThật vậy, cả cô Riri và cô Quria đều không ăn nhiều.\nCác cô không khỏe sao?
-あーねー\nリリちゃんら、シャドウ出すのムリしてたぽいし？\n見た目のケガは治っても、ハンドー？　あんじゃね？=Ra vậy. Trông như Riri-chan và những người khác đang cố sức sử dụng Shadow, phải không? Ngay cả khi những vết thương ngoài hiện tại đã lành, họ có thể vẫn đang chống chọi?
+……？　そういえば……\nリリさまもクリアさまも、あまり箸が進んでいらっしゃらないご様子。\nご加減が、優れないのでしょうか……=...? Nói mới nhớ...\nThật vậy, cả cô Lily và cô Quria đều không ăn nhiều.\nCác cô không khỏe sao?
+あーねー\nリリちゃんら、シャドウ出すのムリしてたぽいし？\n見た目のケガは治っても、ハンドー？　あんじゃね？=Ra vậy. Trông như Lily-chan và những người khác đang cố sức sử dụng Shadow, phải không? Ngay cả khi những vết thương ngoài hiện tại đã lành, họ có thể vẫn đang chống chọi?
 おっしゃる通り！？\nあたくしはネフィに惜しくも！　紙一重で！\nお敗北いたしましたわっ！=Thật vậy ư!?\nTôi, đáng tiếc, đã thua Nephi Nela\nchỉ với một sợi tóc!
 なﾞっ……！？　ア、アナタ正気でして！？\nこの見目麗しく香しく、さらには甘い毒をほんのり潜ませた絶世の美女！\nあまたの魔物のイイトコ取りしたあたくし様を「いらない」だなんて……=Gì...!? Cô có tỉnh táo không!? Vẻ đẹp vô song, đáng yêu và thơm tho, với chút độc ngọt ngào! Làm sao cô có thể nói rằng cô 'không cần' một người xuất chúng như tôi, người đã kế thừa những đặc điểm tốt nhất từ vô số quỷ...?
 ハッ！？\nもしや女性というものにお興味がないとでも！？\nいえそうではありませんわねそんなにも女性を侍らせているのですし──=Hả!? Có phải cô không quan tâm đến phụ nữ!? Không, không thể nào, xét đến số lượng phụ nữ xung quanh cô──
@@ -185,5 +185,5 @@
 水を！=Nước!
 ヤメローッ！　むぐ！=Dừng lại! *nhai*!
 ジオ・ゲヘナを代表して=Thay mặt cho Gio Gehenna
-鳳凰の暴走を食い止めた一同は、ネフィ＝ネラたちと共に宴を楽しむ。その折、ホウオウは戦いで衰弱しているリリたちに対し、癒しの力の発動を試みる。だが失敗し、小鳥のような姿になってしまうのだった。=Nhóm người đã dừng cơn cuồng nộ của Phượng Hoàng và cùng Nephi Nela cùng những người khác thưởng thức bữa tiệc. Lúc đó, Ho-oh cố gắng kích hoạt sức mạnh chữa lành cho Riri và những người yếu ớt sau trận chiến. Tuy nhiên, nó thất bại và cô ấy cuối cùng lại rơi vào dạng gà.
-あっ、ナーナしってるよ？\nカノンちゃんが、けっとーにまけた『はいぼくしゃ』？\nていうのだからなんだって！　だよね、カノンちゃんっ？=À, Nana biết rồi!\nKanon-chan thua trong một trận đấu và trở thành 'kẻ thua cuộc'?\nĐó là chuyện đó! Đúng không, Kanon-chan?
+鳳凰の暴走を食い止めた一同は、ネフィ＝ネラたちと共に宴を楽しむ。その折、ホウオウは戦いで衰弱しているリリたちに対し、癒しの力の発動を試みる。だが失敗し、小鳥のような姿になってしまうのだった。=Nhóm người đã dừng cơn cuồng nộ của Phượng Hoàng và cùng Nephi Nela cùng những người khác thưởng thức bữa tiệc. Lúc đó, Ho-oh cố gắng kích hoạt sức mạnh chữa lành cho Lily và những người yếu ớt sau trận chiến. Tuy nhiên, nó thất bại và cô ấy cuối cùng lại rơi vào dạng gà.
+あっ、ナーナしってるよ？\nカノンちゃんが、けっとーにまけた『はいぼくしゃ』？\nていうのだからなんだって！　だよね、カノンちゃんっ？=À, Naana biết rồi!\nKanon-chan thua trong một trận đấu và trở thành 'kẻ thua cuộc'?\nĐó là chuyện đó! Đúng không, Kanon-chan?

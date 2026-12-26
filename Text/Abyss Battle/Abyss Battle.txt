@@ -113,4 +113,4 @@ r:"^(\d+)枚の討伐報酬券をまとめて交換しますか？$"=Bạn có m
 討伐報酬券を集めて、豪華報酬をGET!=Thu thập vé phần thưởng săn quái vật để nhận phần thưởng tuyệt vời!
 こんにちは！ギルド管理協会です！\nとっておきの報酬も用意していますので頑張ってくださいね=Xin chào! Đây là Hiệp Hội Quản Lý Guild! Chúng tôi đã chuẩn bị một số phần thưởng đặc biệt, nên hãy cố gắng lên!
 
-ナーナ、すいりとかろんぱとか、\nむずかしくてわかんないけど…\nお友だちとドーナツのためならっ\nせーいっぱいがんばるよっ！=Nana, em không hiểu những thứ khó như suy luận và câu đố logic... nhưng vì bạn bè và vì bánh donut, em sẽ cố gắng hết sức!
+ナーナ、すいりとかろんぱとか、\nむずかしくてわかんないけど…\nお友だちとドーナツのためならっ\nせーいっぱいがんばるよっ！=Naana, em không hiểu những thứ khó như suy luận và câu đố logic... nhưng vì bạn bè và vì bánh donut, em sẽ cố gắng hết sức!

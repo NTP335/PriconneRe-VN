@@ -318,7 +318,7 @@ New Titlecards
 Chapter 4
 ネアとカリザの決闘中、突如空間に亀裂が入り、\nその狭間に吸い込まれてしまった{playername}たち。\n夢から醒めて状況を把握しようとするが──=Trong cuộc quyết đấu giữa Nea và Kariza, một vết nứt bất ngờ xuất hiện trong không gian, và nhóm của {playername} đã bị hút vào khe hở đó. Họ tỉnh dậy từ cơn mộng mị, cố gắng nắm bắt tình hình nhưng──
 おい、キイロ。\nカベの狭間ってどーゆうコトだ？\nわかるように説明しやがれ。=Này, Kiiro. Cái gọi là khe hở giữa các Bức tường nghĩa là sao? Giải thích cho ta hiểu xem nào.
-ンー……どっから説明すっかなー\nアタシってジオ・ゲヘナから来たじゃん？\nまだゲートとかねーときにどーやったと思う～？=Ừm…… giải thích từ đâu được nhỉ~ Em đến từ Geo Gehenna mà đúng không? Anh đoán thử xem hồi chưa có Gate thì em đã làm thế nào nào~?
+ンー……どっから説明すっかなー\nアタシってジオ・ゲヘナから来たじゃん？\nまだゲートとかねーときにどーやったと思う～？=Ừm…… giải thích từ đâu được nhỉ~ Em đến từ Gio Gehenna mà đúng không? Anh đoán thử xem hồi chưa có Gate thì em đã làm thế nào nào~?
 お、ピンポーン♪\n後でご褒美のスライムマッサージしたげる～\nむっちむちで気持ちイイやつね♡=Ồ, chuẩn luôn♪ Lát nữa em sẽ thưởng cho anh một chầu mát-xa Slime nhé~ Kiểu mềm mềm dai dai sướng lắm luôn đó♡
 お、半分せいかーい。\nさっすが、騎士きゅん♪\nハグハグ～♡=Ồ, đúng được một nửa rồi. Đúng là Hiệp sĩ-kyun của em có khác♪ Ôm cái nào~♡
 てワケで～スライムになって突っ切ったんだよねー\nパーテーションのコリジョンとかってのの隙間を通るバグ技で。\n今考えればムボーだったかもしれんけど。=Thế nên là~ em đã biến thành Slime rồi lách qua luôn đó~ bằng cái thủ thuật lỗi lách qua khe hở giữa các vách ngăn không gian ấy. Giờ nghĩ lại thì thấy đúng là cũng liều lĩnh thật.

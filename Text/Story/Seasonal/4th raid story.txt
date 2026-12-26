@@ -32,7 +32,7 @@
 
 
 
-──ぐっ！=⁇ Guh!
+──ぐっ！=──Guh!
 やっ、た？=Chúng ta, thắng rồi?
 まだよ！\n油断すんな！=Chưa! Đừng chủ quan!
 ……姉さん、もう……=...Nee-san, đừng...
@@ -63,7 +63,7 @@
 そうですね！\nこの勢いで、フレイヤさんをやっつけちゃいましょう！=Đúng vậy! Hãy dùng đà này để hạ gục Freyja!
 待ってなさいよ、シェフィ……！=Chờ em nhé, Sheffy...!
 「フレイヤ」解放！=Freyja, buông ra!
-──あれが、アラクネの巣の入り口……？=⁇ Có phải đó là lối vào tổ arachne...?
+──あれが、アラクネの巣の入り口……？=──Có phải đó là lối vào tổ arachne...?
 入念な偽装が施されております。\nホマレ様の案内なしでは、わかりませんでしたね……=Nó được ngụy trang cẩn thận. Tôi đã không thể nhận ra nếu không có sự chỉ dẫn của thầy Homare...
 『ふふっ、どういたしまして～\nでも気を付けて、蜘蛛の魔物はまだまだいるっぽいよ～？』=Hehe, không có gì~ Nhưng hãy cẩn thận, trông có vẻ vẫn còn nhiều quái vật nhện bên ngoài~
 はいっ！\n気を付けて突入しましょうっ──=Vâng! Hãy cẩn thận và xông vào!
@@ -99,7 +99,7 @@
 ……これほど苦戦するとは、計算外ですね。\n以前の戦いでは、手を抜いていた……ということでしょうか。=...Tôi không ngờ trận chiến này khó khăn đến thế. Hình như hắn đã nương tay trong trận chiến trước.
 っさいわ！\n大事なやつが人質に取られたら、\n必死になるに決まってるでしょーがっ！=Câm miệng! Tất nhiên tôi sẽ liều mạng nếu ai đó quan trọng bị bắt làm con tin!
 ……大事な……=...Quan trọng mà...
-『ん～でも～\nむしろ、手抜きはそっちってカンジじゃない～？』=Hmm ⁇  Nhưng ⁇ nếu có gì, chẳng phải cậu mới là người đang cắt giảm ⁇ ?
+『ん～でも～\nむしろ、手抜きはそっちってカンジじゃない～？』="Hmm~ Nhưng~ nếu có gì, chẳng phải cậu mới là người đang cắt giảm~?"
 ホマレさま？=Homare-sama?
 『このフレイヤって子のこと、全然知らないけど……\nな～んかアヤシイ感じがするんだよね～\nさっきの不意打ち攻撃魔法も、ギリ外してたっぽいし～？』=Tôi hoàn toàn không biết cô gái Freyja này, nhưng... cô ấy có vẻ đáng ngờ~ Có vẻ như cô ấy cũng vừa kịp tránh được phép thuật tấn công bất ngờ đó~?
 えっ？\nそれじゃ……=Hả? Vậy thì...
@@ -120,11 +120,11 @@
 宝石なんかより──\nシェフィちゃんっ！\nどこですか！？=Quan trọng hơn những viên ngọc là--Sheffy! Cậu đang ở đâu?!
 お待たせして申し訳ありません、シェフィさま……！=Xin lỗi vì để cô phải chờ, Lady Sheffy...!
 それに──さっさと出てきなさい、アラクネ！\nぶっ殺してやるから！=Hơn nữa, nhanh lên và ra khỏi đây, arachne! Tôi sẽ giết cậu!
-──……ク。=⁇ ...Kh.
+──……ク。=──...Kh.
 クク、カカカ……\n我が獄に土足で上がり──\nあまつさえ、そうも喧しく吠えるとは。=Heh, heh heh... Tôi không thể tin được cậu lại bước vào nhà tù của tôi bằng đôi chân của mình và sủa to đến vậy.
 あれがレディ・アラクネ……！\nなんという巨体でしょう……！=Đó là Lady Arachne...! Thân hình to lớn thật...!
 おっき。\nすぎ。=Nó quá lớn. Quá lớn.
-狭苦しい穴倉で、持て成しも無く──\nそれだけは詫びを言おうではないか。\nククッ。=Đó là một cái lỗ chật hẹp, và tôi không thể làm gì cả ⁇ Đó là điều duy nhất tôi phải xin lỗi. Heheh.
+狭苦しい穴倉で、持て成しも無く──\nそれだけは詫びを言おうではないか。\nククッ。=Đó là một cái lỗ chật hẹp, và tôi không thể làm gì cả──Đó là điều duy nhất tôi phải xin lỗi. Heheh.
 そんなのいらねーっての……！\n観念して、シェフィを返しなさい！\nあんたを守る仲間は、ここにはいないわよ！=Tôi không cần thế...! Buông tay và trả Sheffy-chan lại! Ở đây không ai bảo vệ cậu đâu!
 仲間──？\nククッ。\nあの御用聞きや、盗賊共や、宝石蜘蛛共が仲間だと？=Đồng đội~? Heheh. Những chuyện vặt, bọn cướp, và những con nhện ngọc là bạn bè của cậu sao?
 笑わせるでない。奴等はただの駒に過ぎぬ……\n我の腹が熟れるまでの時間も潰せぬ無能であることは\n否定せぬがな。=Đừng làm tôi cười. Chúng chẳng qua là những quân cờ... Tôi không thể phủ nhận rằng chúng đủ vô dụng để giết thời gian cho đến khi dạ dày tôi chín muồi.
@@ -147,13 +147,13 @@
 アラクネが引き下がると同時に……\n空間跳躍の罠に、かけられてしまったのでしょうか。=Cùng lúc arachne rút lui... Tôi tự hỏi liệu mình có bị mắc vào bẫy nhảy không.
 『罠っていうか、ただの移動用の魔法陣みたい～\n攻撃的な罠にばっかり注意を払ってたせいで見逃しちゃった、ごめ～ん』=Nó giống như một vòng ma thuật di động hơn là bẫy~ Tôi đã bỏ lỡ vì quá tập trung vào các bẫy tấn công, xin lỗi~
 あのクソ蜘蛛ッ！\nこの期に及んで、時間稼ぎでもしようっての！？=Con nhện khốn kiếp! Cậu đang cố gắng mua thời gian ở giai đoạn cuối này sao?!
-『クカカカッ。\n貴様らの攻撃が、あまりに下らなくてな──\nこれならば、昼寝でもしたほうがマシというものよ』=Kukakakaka. Những đòn tấn công của cậu vô nghĩa quá ⁇ Nếu thế này, thà đi ngủ còn hơn.
+『クカカカッ。\n貴様らの攻撃が、あまりに下らなくてな──\nこれならば、昼寝でもしたほうがマシというものよ』="Kukakakaka. Những đòn tấn công của cậu vô nghĩa quá──Nếu thế này, thà đi ngủ còn hơn."
 なんですってぇ……！？=Cậu vừa nói gì?!
 『言うたであろう？　我は腹ごなしの最中だと。\n貴様らでは、その相手も務まらぬということよ』=Tôi chưa nói với cậu sao? Tôi đang ăn ở giữa chừng. Điều đó có nghĩa là cậu thậm chí không thể đánh bại được người đó.
 ！\nアラクネに負わせた傷が、回復していくようです……！=! Có vẻ như những vết thương tôi gây ra cho arachne đang hồi phục...!
 ああくそっ！\nいーわ、何度だってぶっ飛ばしてやるっての！=Aaaa, khốn kiếp! Được rồi, tôi sẽ đánh cậu bao nhiêu lần cũng được!
 はい！\nそれに──何度戻されたって、必ずレディ・アラクネを追い詰めますよ！=Vâng! Và bất kể bao nhiêu lần cậu đặt nó trở lại, tôi chắc chắn sẽ dồn Lady Arachne vào góc!
-『クカカカッ。\nせいぜい遊んでいるがいい──腹ごなしが終わり、\n鳳凰から奪った全ての権能が我が物となるまでな……！』=Kukakaka. Chơi hết sức đi ⁇ cho đến khi cậu ăn xong và toàn bộ sức mạnh cậu đánh cắp từ Phoenix là của cậu...!
+『クカカカッ。\nせいぜい遊んでいるがいい──腹ごなしが終わり、\n鳳凰から奪った全ての権能が我が物となるまでな……！』="Kukakaka. Chơi hết sức đi──cho đến khi cậu ăn xong và toàn bộ sức mạnh cậu đánh cắp từ Phoenix là của cậu...!"
 リタイアすると報酬を\n獲得することができません。\n魔蜘の金糸は消費されません。\n\nよろしいですか？=Việc từ bỏ sẽ không mang lại phần thưởng cho cậu. Sợi chỉ vàng của con nhện ma thuật sẽ không bị tiêu hao. Có được không?
 これが、魔蜘アラクネ……！\n世界を滅ぼし得ると言われるのも納得の、\n恐るべき力でございます。=Đây là con Nhện Ma Arachne...! Đó là một sức mạnh đáng sợ, có lý do khiến người ta nói rằng nó có thể hủy diệt thế giới.
 だからって、負けてられないっての！\n世界を滅ぼしそうな連中となら、\nこれまで何度も戦ってきてるんだから！=Nhưng điều đó không có nghĩa là tôi có thể thua! Tôi đã chiến đấu chống lại những người có thể hủy diệt thế giới vô số lần trước đây!

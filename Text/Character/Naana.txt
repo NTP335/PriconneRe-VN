@@ -26,6 +26,6 @@ r:"^自分以外の味方の物理・魔法防御力を(\d+)アップ自分以�
 
 ##Skill 1+ (S1+)##
 ブービークラッカー=Booby Cracker
-ナーナのとっておきドーナツ=Nana's Special Donuts
+ナーナのとっておきドーナツ=Naana's Special Donuts
 【挑発】自分以外の最も近くの味方が敵全体を挑発して敵から受ける行動不能を無効化する。その味方の物理・魔法防御力と物理攻撃力を特大アップ、物理クリティカルダメージを小アップさせ、ステータスダウン効果をすべて解除し、ＨＰとＴＰを中回復させる。=[Khiêu khích] Đồng minh ở gần nhất ngoại trừ bản thân khiêu khích toàn bộ kẻ địch và vô hiệu hóa hiệu ứng bất động do kẻ địch gây ra. Tăng cực đại Phòng thủ vật lý, Phòng thủ ma pháp và Sức tấn công vật lý, tăng nhỏ Sức sát thương bạo kích vật lý, xóa bỏ toàn bộ hiệu ứng giảm chỉ số, đồng thời hồi phục vừa HP và TP cho đồng minh đó.
 r:"^ブービークラッカー\\+対象の味方を挑発状態にする味方単体が敵から受ける行動不能を無効化する味方単体の物理・魔法防御力を(\d+)アップ味方単体の物理攻撃力を(\d+)アップ味方単体の物理クリダメを16％アップ味方単体のステータスダウン効果を解除する味方単体のＨＰを(\d+)回復味方単体のＴＰを200回復$"=Thời gian tung chiêu: 1,05 giây.\n►Gán trạng thái Khiêu khích cho đồng minh mục tiêu trong 12 giây.\n►Vô hiệu hóa các hiệu ứng gây bất động hành động từ kẻ địch lên đồng minh mục tiêu trong 12 giây.\n►Tăng Phòng thủ vật lý và Phòng thủ ma pháp của đồng minh mục tiêu lên $1 trong 12 giây.\n►Tăng Sức tấn công vật lý của đồng minh mục tiêu lên $2 trong 12 giây.\n►Tăng Sức sát thương bạo kích vật lý của đồng minh mục tiêu thêm 16% trong 12 giây.\n►Xóa bỏ toàn bộ hiệu ứng giảm chỉ số của đồng minh mục tiêu.\n►Hồi phục HP của đồng minh mục tiêu một lượng $3.\n►Hồi phục 200 TP cho đồng minh mục tiêu.

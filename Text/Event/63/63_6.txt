@@ -23,7 +23,7 @@
 ダメじゃ！\nこやつと戦おうとしてはならぬ！=Không! Đừng cố chiến đấu với hắn!
 戦っちゃダメって、どうしてさ？\n向こうはハァハァ言いながら、熱い目でボクたちを見つめてるんだけど？=Không chiến đấu? Tại sao? Chúng đang thở dốc và nhìn chúng ta với ánh mắt đầy nhiệt huyết.
 ……勝てぬ。=...Tôi không thể thắng.
-はぁ？=⁇ Hả? ⁇
+はぁ？=Hả?
 同じ魔力を纏っておるなら分かるじゃろう。\nやつは今、『伝説の吸血鬼』を復活させるために\n溜めていた力のすべてを、自身に宿しておる……！=Nếu các người cũng khoác lên mình năng lượng ma thuật tương tự, các người sẽ có thể cảm nhận được. Ngay bây giờ, hắn có toàn bộ sức mạnh tích lũy để hồi sinh vampire huyền thoại bên trong hắn...!
 人の身で……勝てるわけがないんじゃ。=Không thể nào......Tôi có thể thắng khi ở dạng người.
 イリヤが本気を出せば……！=Nếu Illya nghiêm túc...!
@@ -135,7 +135,7 @@ Movie
 うん=Ừ.
 お主は言っておったな=Chính cậu đã nói vậy.
 その身をもって、伝説を味わいたいと=Cô ấy muốn trải nghiệm huyền thoại bằng chính cơ thể mình.
-夜を統べる者──=Kẻ thống trị đêm tối ⁇
+夜を統べる者──=Kẻ thống trị đêm tối──
 イリヤ・オーンスタインが、その願い叶えてやろう=Illya Ornstein sẽ ban ước nguyện của cậu.
 ふぅん……美しいじゃん=Ừm... đẹp thật.
 存分に知るがよい=Cứ biết thêm đi.

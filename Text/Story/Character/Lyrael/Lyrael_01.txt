@@ -87,7 +87,7 @@
 ……あ。\n空の雰囲気、それっぽくなってる。\nあっちと繋がるっぽい？=...À. Bầu trời cảm giác như thay đổi rồi. Cuối cùng cũng kết nối với thế giới kia rồi sao?
 ですねですねっ！\nライラエルさま、準備はいいですかっ？=Được rồi! Lyrael-sama, sẵn sàng chưa?
 ええ。\nわたしはいつでも。=Vâng, sẵn sàng rồi.
-…………\nリンド。ヴルム。ヴォルガーノ。\nいってきますね。=...Lind, Wurm, và Volgano. Ta sẽ đi đây.
+…………\nリンド。ヴルム。ヴォルガーノ。\nいってきますね。=...Lind, Wyrm, và Volgano. Ta sẽ đi đây.
 いってらっしゃいませ。=Chúc một chuyến đi an toàn!
 ふふ。\nでは……騎士、クローチェ。\n旅立つことにしましょう。=Fufu, vậy thì. {playername}, Croce, chúng ta đi thôi.
 まだ見ぬ異邦の地──\nアストライア大陸へ。=Đến một vùng đất xa lạ tôi chưa từng thấy──\nLục địa Astraea.

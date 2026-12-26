@@ -11,7 +11,7 @@ Summary
 伝説の食材を使った料理に毒を打ち消す力があると確信した{playername}たち。メリッサの宣戦布告を受け、囚われた仲間とペコリーヌを救出するため、一行は決戦の地ランドソルへ向け進軍を開始した。=Tin chắc rằng món ăn từ nguyên liệu huyền thoại có sức mạnh hóa giải chất độc, nhóm {playername} đã đáp lại lời tuyên chiến của Melissa. Để cứu lấy Pecorine và những người bạn bị giam giữ, cả nhóm bắt đầu tiến quân về vùng đất quyết chiến — Landsol.
 守護騎士たちの処刑寸前、伝説の食材で毒を克服したライラエルたちが救援に現れる。仲間を救出し、湧き上がる民たち。囚われたペコリーヌを救うため、{playername}と三人の王女の反撃が、今始まる。=Ngay trước thời khắc hành hình các hiệp sĩ hộ vệ, Lyrael và mọi người — những người đã vượt qua chất độc nhờ nguyên liệu huyền thoại — đã xuất hiện ứng cứu. Người dân hò reo khi các đồng đội được giải cứu. Để cứu lấy Pecorine đang bị bắt giữ, cuộc phản công của {playername} và ba vị công chúa chính thức bắt đầu.
 ──っ。=── Hự.
-魔物の群れに抗う民の矜持に触れ、ライラエルとネフィ＝ネラもまた真の覚醒を果たす。覚醒した３人は共闘し敵を一掃するが、暴走したメリッサは空へ逃走を図る。そこへ、なんと脱出したペコリーヌが現れた。=Chạm tới lòng tự tôn của nhân dân khi họ chống lại bầy ma thú, Lyrael và Nefi-Nera cũng đạt được sự thức tỉnh thực sự. Ba người đã thức tỉnh cùng sát cánh quét sạch kẻ thù, nhưng Melissa đang điên loạn định bỏ trốn lên không trung. Đúng lúc đó, Pecorine — người đã trốn thoát thành công — bất ngờ xuất hiện.
+魔物の群れに抗う民の矜持に触れ、ライラエルとネフィ＝ネラもまた真の覚醒を果たす。覚醒した３人は共闘し敵を一掃するが、暴走したメリッサは空へ逃走を図る。そこへ、なんと脱出したペコリーヌが現れた。=Chạm tới lòng tự tôn của nhân dân khi họ chống lại bầy ma thú, Lyrael và Nephi Nela cũng đạt được sự thức tỉnh thực sự. Ba người đã thức tỉnh cùng sát cánh quét sạch kẻ thù, nhưng Melissa đang điên loạn định bỏ trốn lên không trung. Đúng lúc đó, Pecorine — người đã trốn thoát thành công — bất ngờ xuất hiện.
 煉獄の穢土にてひと際輝く民草の心此れを守護りまするがわっちの責務如何な困難待ち受けようと不退転の矜持に揺らぎはありんせん=Giữa vùng đất uế thổ của luyện ngục, trái tim của muôn dân vẫn tỏa sáng hơn cả, bảo vệ điều đó chính là trách nhiệm của ta. Dù khó khăn nào chờ đợi phía trước, lòng tự tôn bất thối chuyển này cũng sẽ chẳng hề lung lay.
 
 多様な味わいが織りなすハーモニーそれこそが我が国の矜持ですもしもそれを乱すようであればわたしも優しくはありませんよ？=Sự hài hòa được dệt nên từ những phong vị đa dạng, đó chính là lòng tự tôn của đất nước tôi. Nếu có kẻ định phá vỡ điều đó, tôi cũng sẽ không nương tay đâu.
@@ -145,12 +145,12 @@ Summary
 
 完全復活（しすぎです）！=Hồi phục hoàn toàn (quá mức rồi đấy)!
 いやー、やっぱり打ち上げは楽しいですね～♪よーし今まで食べられなかった分、もりもり取り返しちゃいますよ～♪=Chà, đúng là tiệc mừng công lúc nào cũng vui hết sảy nhỉ~♪ Được rồi, tôi sẽ ăn thật nhiều để bù lại những lúc không được ăn cho xem~♪
-おっ、こちらがジオ・ゲヘナの伝説の料理！希少魔物の骨付き肉ですね！それではさっそく、いただきますっ……んん～～っ！=Ôi, đây chính là món ăn huyền thoại của Geo-Gehena! Thịt quái vật hiếm còn nguyên xương này! Vậy thì tôi xin phép thưởng thức đây... Ừm~~ ngon quá!
+おっ、こちらがジオ・ゲヘナの伝説の料理！希少魔物の骨付き肉ですね！それではさっそく、いただきますっ……んん～～っ！=Ôi, đây chính là món ăn huyền thoại của Gio Gehenna! Thịt quái vật hiếm còn nguyên xương này! Vậy thì tôi xin phép thưởng thức đây... Ừm~~ ngon quá!
 す、すごいっ！　かぶりついた瞬間、ジュワッと溢れる肉汁とスパイスの香りがお口いっぱいに広がって、うま味が何層にも重なって押し寄せて来てますよ～♪=Th-thật tuyệt vời! Ngay khoảnh khắc cắn vào, nước thịt trào ra hòa quyện cùng hương vị gia vị lan tỏa khắp khoang miệng, vị ngon cứ thế dâng trào từng lớp từng lớp một luôn~♪
 すみませーん、これあと10人前追加でー☆=Xin lỗi cho tôi gọi thêm 10 suất này nữa nhé~☆
-お次はジオ・ニヴルヘルの海老のお造りですね！もぐっ……えええっ！？　なんですかこのプリプリの弾力は～！？まるで歯がトランポリンで飛び跳ねてるみたいです！=Tiếp theo là món tôm sống của Geo-Niflhel! Ngoạm... Ể?! Cái độ đàn hồi sần sật này là sao thế này~?! Cảm giác như răng tôi đang nhảy nhót trên tấm bạt lò xo ấy!
+お次はジオ・ニヴルヘルの海老のお造りですね！もぐっ……えええっ！？　なんですかこのプリプリの弾力は～！？まるで歯がトランポリンで飛び跳ねてるみたいです！=Tiếp theo là món tôm sống của Gio Nivlhel! Ngoạm... Ể?! Cái độ đàn hồi sần sật này là sao thế này~?! Cảm giác như răng tôi đang nhảy nhót trên tấm bạt lò xo ấy!
 それに舌の上でほどけるようなこの優しい味わい！まるで海をまるごと頬張ったような……ふわあ、最高です。こちらも10人前追加でー☆=Hơn nữa hương vị dịu dàng này còn tan chảy ngay trên đầu lưỡi nữa! Cứ như thể đang ôm trọn cả đại dương trong miệng vậy... Oà, tuyệt quá đi. Cho tôi thêm 10 suất này nữa luôn nhé~☆
-そしてこちらがジオ・テオゴニアのフルーツタルト☆ではいただきま～す……サクッ！=Và đây là bánh tart trái cây của Geo-Theogonia☆ Vậy tôi ăn đây... *Rộp*!
+そしてこちらがジオ・テオゴニアのフルーツタルト☆ではいただきま～す……サクッ！=Và đây là bánh tart trái cây của Gio Teogonia☆ Vậy tôi ăn đây... *Rộp*!
 ひゃああ～……！　一口食べた瞬間、世界が柔らかく溶けました♪まるで幸せそのものをかじったみたいで、一生手が止まりません～！すみませんこれもあと10人前お願いしま～す☆=Hyaaa~...! Ngay khoảnh khắc nếm thử một miếng, cả thế giới như tan chảy dịu dàng luôn♪ Cứ như là đang nếm trải chính sự hạnh phúc vậy, tay tôi không thể ngừng lại được rồi~! Xin lỗi cho tôi thêm 10 suất bánh này nữa nhé~☆
 あれ、みなさん手が止まってますね。ほらほら、早く食べないとなくなっちゃいますよ～？あ、骨付き肉のおかわりもありがとうございます！=Ơ kìa, sao mọi người lại ngừng tay hết rồi. Nào nào, không ăn nhanh là hết sạch đấy nhé~? A, cảm ơn vì đã lấy thêm thịt cho tôi nhé!
 「「「……完全復活しすぎでは……」」」=“““...Chẳng phải là hồi phục quá mức rồi sao...?”””

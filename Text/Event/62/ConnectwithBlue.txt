@@ -165,7 +165,7 @@ Chapter 2
 なので、ご遠慮はなさらないでくださいね。\nギルド管理協会はいつでもビカラさんを歓迎しますよ。=Vì vậy xin đừng ngần ngại yêu cầu giúp đỡ. Hiệp hội quản lý guild luôn vui mừng chào đón cô.
 ハハッ！　助かるよ！\nこっちの大陸に来たのは初めてだからね！\nなにかあったら頼りにさせてもらうよ！=Haha! Cô thật may mắn! Đây là lần đầu tiên em đến lục địa này mà! Vậy nếu có chuyện gì, em sẽ nhờ cô!
 それにしても……この街は王都だけあって活気があるね！\n活気があるところには、陽の気も集まる。\n陽の気があれば、みんなも笑顔になれるってものさ！=Dù sao... Thành phố này sống động thật, đúng như một kinh đô! Nơi có sự nhộn nhịp, ánh sáng mặt trời cũng tập trung. Và nếu có ánh sáng mặt trời, mọi người cũng có thể mỉm cười!
-だからすぐに、びっかーん！　ときたよ！\nここで暮らすみんなにとって、ランドソルは夢を見られる場所──\nいわゆる、ゆ～とぴあなんだってね♪=Chính vì vậy, ngay lập tức, em rất ngạc nhiên! Đối với mọi người sống ở đây, Landosol là nơi họ có thể mơ ước tự do, có thể nói là một Dương-topia♪ (Ghi chú: Cô ấy trộn lẫn từ Âm/Dương)
+だからすぐに、びっかーん！　ときたよ！\nここで暮らすみんなにとって、ランドソルは夢を見られる場所──\nいわゆる、ゆ～とぴあなんだってね♪=Chính vì vậy, ngay lập tức, em rất ngạc nhiên! Đối với mọi người sống ở đây, Landosol là nơi họ có thể mơ ước tự do, có thể nói là một Dương-topia♪
 ゆ～とぴあ……\nふふっ、そう言っていただけるとうれしいです！\n明るく楽しいランドソルのために働いている一人としましては。=Một Dương-topia... Hehe, tôi rất vui khi nghe điều đó! Với tư cách là người làm việc cho một Landosol rạng rỡ và vui vẻ, đây là một lời khen.
 ハハッ！　カリンは勤勉だね！\nそんなきみには、ネズ耳をサービス……したいところだけど、\nあいにく品切れ中なんだ。代わりに、ご利益たっぷりの握手をしよう！=Haha! Cô chăm chỉ quá, Karin! Em rất muốn tặng cô một đôi tai chuột miễn phí... nhưng không may, em hết hàng rồi. Thay vào đó, hãy bắt tay để chia sẻ một khóa may mắn đầy đủ!
 さあ、ぼくの手を握って！\n明るく楽しいランドソルでぼくと握手！=Nào, nắm tay em đi! Bắt tay em vì một Landosol rạng rỡ và vui vẻ!
@@ -414,7 +414,7 @@ Chapter 4
 なんにしても、注意して進まないと！\nビカラちゃん、ドーちゃん。\n大変だろうけど、トラップも気にして道を選んでもらっていいかな？=Bất kể thế nào, chúng ta cần cẩn thận hơn! Vikala, Cha. Tôi biết đây là yêu cầu khó, nhưng cậu có thể tập trung phát hiện bẫy và do đó chọn lộ trình cho chúng ta không?
 あ、えっと……\nあたしは、ざっくりと分かるような気がするだけですから……\nドーちゃん、よろしくね……=À, ừm... T-Tôi chỉ có ý tưởng chung chung thôi nên... Do-chan, nhờ cậu đây...
 ドーちゃん、こう見えてトラップには辛口なので……\nたぶん、大丈夫だと思います……=Ngoại hình của Do-chan có thể lừa người, nhưng cậu ấy rất giỏi trong việc tìm bẫy... Tôi nghĩ chúng ta sẽ ổn thôi...
-あぁ……\nなるほど……=À... Ra vậy... ( TLNote: Tôi đoán câu đùa ở đây là dormouse là con chuột trong bẫy chuột )
+あぁ……\nなるほど……=À... Ra vậy...
 転移魔法のトラップを避けながら、森を進むこと数時間──\nちょうど日が暮れたころ、ジータたちは木々の合間から\n館の明かりが見えることに気がついた。=Trong khi tránh các bẫy phép dịch chuyển, nhóm tiếp tục đi qua rừng trong vài giờ, ngay khi mặt trời lặn, Djeeta và những người khác nhận ra họ có thể thấy ánh sáng từ biệt thự qua các tán cây.
 見間違いではなさそうですね……\nこの先に人のいる建物があります。\nビカラさん、ネズ耳の気配も同じ方向にあるんですね？=Nếu tôi không nhầm, thì... Có một tòa nhà phía trước với người bên trong. Vikala, đôi tai chuột của cậu ở cùng hướng đó, phải không?
 は、はい……\nそれに気配も段々大きくなってるので……\nち、近づいてはいるような……=D-Dạ... Và sự hiện diện đang ngày càng lớn hơn... T-Tôi cảm thấy chúng ta đang đến gần...

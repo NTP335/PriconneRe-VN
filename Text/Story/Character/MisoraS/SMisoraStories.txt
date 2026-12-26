@@ -21,7 +21,7 @@ Chapter 1
 きゃっ……\nミ、ミソラちゃん……？=Ối... M-Misora-chan...?
 すみませーん♪\n言い忘れてましたけどー、今日はクラブ活動お休みの日なので♪\n水かけっこ続行でーす★=Xin lỗi nhé♪ Mình quên chưa kể với cậu, nhưng hôm nay nghỉ hoạt động câu lạc bộ, nên cứ tiếp tục té nước nhé! ★
 お休み……？\nそうだったの……=Ngủ...? Ra vậy...
-はい★\nちなみにリリちゃんは修行の続きでー\nネアさんはカリザくんの躾……じゃなくて、デート中です♪=Vâng ★ Nói mới nhớ, Lili-chan đang tiếp tục luyện tập, còn Nea-san đang huấn luyện Cariza-kun... Ý tôi là, chúng mình đang đi hẹn hò nhé♪
+はい★\nちなみにリリちゃんは修行の続きでー\nネアさんはカリザくんの躾……じゃなくて、デート中です♪=Vâng ★ Nói mới nhớ, Lily-chan đang tiếp tục luyện tập, còn Nea-san đang huấn luyện Cariza-kun... Ý tôi là, chúng mình đang đi hẹn hò nhé♪
 デート……？\n……=Hẹn hò...?
 あ♪\nランファさん、いま「うらやましい～」とか思っちゃいました？=À♪ Cậu vừa nghĩ tôi ghen đúng không, Ranpha?
 「騎士さんとデートしたいな～」って思っちゃったんですね？\n水着で★=Cậu muốn đi hẹn hò với Kishi-san, đúng không? ★
@@ -124,7 +124,7 @@ Player Prompts
 ……何かあった？=...Có chuyện gì vậy?
 
 Chapter 2
-食べすぎたランファを寝かせたミソラは、{playername}にさまざまな質問を投げかける。最後にミソラがキスをねだろうとするが、現れたリリに見咎められ、追いかけっこでうやむやになるのだった。=Misora, người đã khiến Ranpha ngủ thiếp đi sau khi ăn quá no, hỏi {playername} một loạt câu hỏi. Cuối cùng, Misora có vẻ muốn nài xin một nụ hôn, nhưng Riri xuất hiện đã mắng cô, và cuộc đuổi bắt trở nên mơ hồ.
+食べすぎたランファを寝かせたミソラは、{playername}にさまざまな質問を投げかける。最後にミソラがキスをねだろうとするが、現れたリリに見咎められ、追いかけっこでうやむやになるのだった。=Misora, người đã khiến Ranpha ngủ thiếp đi sau khi ăn quá no, hỏi {playername} một loạt câu hỏi. Cuối cùng, Misora có vẻ muốn nài xin một nụ hôn, nhưng Lily xuất hiện đã mắng cô, và cuộc đuổi bắt trở nên mơ hồ.
 
 はいランファさん、焼きそばです★=Đây, Ranpha-san. Yakisobă nè! ★
 はいランファさん、焼きトウモロコシです★=Đây, Ranpha-san. Bắp nướng nè. ★
@@ -227,7 +227,7 @@ Chapter 2
 キス、してください。=Hãy hôn em đi.
 もうっ。\n早くしてくださーい？=Trời ơi. Cậu nhanh lên được không?
 ミソラ様っ……？\n何をなさっているのですかっ……？=Tiểu thư Misora...? Người đang làm gì vậy...?
-あっ、リリちゃん。\n修行中じゃなかったんですか？=Ồ, Lili. Cậu không đang luyện tập sao?
+あっ、リリちゃん。\n修行中じゃなかったんですか？=Ồ, Lily. Cậu không đang luyện tập sao?
 わたくしは本日の成果を、兄様に見ていただこうと……=Em muốn xem kết quả của Nii-sama hôm nay...
 いえっ。\nそれよりお答えくださいミソラ様、今いったい、\n兄様に何を迫ろうとしていたのですかっ……？=Không. Quan trọng hơn, xin hãy trả lời em, tiểu thư Misora. Vừa nãy người định ép Nii-sama nói chuyện gì vậy...?
 もちろん、イイコトです★\nねー騎士さん♥=Tất nhiên rồi, đó là chuyện tốt mà, đúng không Kishi-san? ★
@@ -235,7 +235,7 @@ Chapter 2
 そ・れ・はー=Đó là ha-
 ヒミツです★\n騎士さん、逃げますよー♪=Bí mật đó, ★ Kishi-san, em sẽ chạy trốn♪
 えっ……！\n兄様が宙に浮かんで……！？=Ặch...! Nii-sama đang bay lơ lửng trên không...!?
-です★\nそれじゃあリリちゃん、今からわたしと騎士さんが\nどんなイイコトするのか知りたかったら──=★ Vậy thì, Lili, nếu muốn biết Kishi-san và mình sắp làm chuyện tốt gì...
+です★\nそれじゃあリリちゃん、今からわたしと騎士さんが\nどんなイイコトするのか知りたかったら──=★ Vậy thì, Lily, nếu muốn biết Kishi-san và mình sắp làm chuyện tốt gì...
 わたしたちを、捕まえてごらんなさーい★=Thử bắt kịp chúng tôi đi! ★
 お待ちください、ミソラ様っ……！\n兄様を、解放してくださいませ……！=Xin hãy đợi, tiểu thư Misora...! Xin hãy buông Nii-sama ra...!
 ふふっ、こっちこっちー★=Hehe. Ra đây, ra đây nào! ★
@@ -266,22 +266,22 @@ Chapter 3
 ばたっ=*vỗ cánh*
 ビーチで繰り広げられた追いかけっこは、\nミソラの勝利で終わった……=Cuộc đuổi bắt trên bãi biển kết thúc bằng chiến thắng của Misora...
 ふぅ～、いい運動しちゃいましたね★=Phew, vừa rồi tập luyện tốt thật! ★
-リリちゃんも、砂浜をいっぱい走って修行になったんじゃないですかね★\n修行のお手伝いができて、よかったです♪=Lili chắc cũng đã chạy nhiều trên bãi biển để luyện tập rồi. ★ Em rất vui vì đã giúp được cô ấy luyện tập♪
+リリちゃんも、砂浜をいっぱい走って修行になったんじゃないですかね★\n修行のお手伝いができて、よかったです♪=Lily chắc cũng đã chạy nhiều trên bãi biển để luyện tập rồi. ★ Em rất vui vì đã giúp được cô ấy luyện tập♪
 えっ、なんのことですか～？\nなーんて……=Hả? Cậu đang nói gì vậy? Đùa thôi...
-……リリちゃんは、すごいですね。\nほんとに、信じられないくらいイイコで。=...Cậu thật đáng kinh ngạc, Lili-chan. Thật sự là một cô bé tốt không thể tin nổi.
+……リリちゃんは、すごいですね。\nほんとに、信じられないくらいイイコで。=...Cậu thật đáng kinh ngạc, Lily-chan. Thật sự là một cô bé tốt không thể tin nổi.
 ロストしちゃったひとを助けるために\n強くなろうと、あんなにがんばって。\n戦うのなんて、ぜんぜん向いてないのに……=Cô ấy đã làm việc cực khổ để trở nên mạnh mẽ hơn, cứu những người đã mất. Cô ấy hoàn toàn không phù hợp để chiến đấu...
 ……それに、何より。\nわたしに、ワルいコにさせられちゃったのに……\nわたしを責めたいはずなのに、その気持ちを理性で抑え込もうとしてて。=...Hơn nữa, hơn bất cứ điều gì, cậu đã khiến em trở thành một cô bé xấu... Cậu muốn đổ lỗi cho em, nhưng lại đang cố kìm nén cảm xúc đó bằng lý trí.
 ホントなら、見習うべきなんだろうなーって思うんですけど。\nちょっとムリかなーって。=Thật sự, em nghĩ mình nên học hỏi từ cô ấy. Em không nghĩ mình có thể làm được.
 ありますってー\nわたしが諦めがちなのもあるかもですけど……\nなんか、違う世界の住人だなーって思っちゃいます。=Ừ, có lẽ mình mới là người hay bỏ cuộc, nhưng... Mình cảm thấy như mình đã sống ở một thế giới khác.
 選んだ……=Mình đã chọn...
-あ。\nリリちゃんとクリアちゃんプレシアちゃんを、\nフォールンなアバターにしちゃったことですか？=Ồ, vậy cậu đã biến Lili-chan và Quria-chan Precia thành avatar Fallen rồi sao?
+あ。\nリリちゃんとクリアちゃんプレシアちゃんを、\nフォールンなアバターにしちゃったことですか？=Ồ, vậy cậu đã biến Lily-chan và Quria-chan Precia thành avatar Fallen rồi sao?
 ……うーんと。\nたしか、あのときは……=...Hmm. Nếu nhớ không lầm, lúc đó...
 そうそう。エリスさまが表に出られるようになったら\n【レイジ・レギオン】のみなさんとは\nたぶん、ケンカになっちゃうかなーって気がしてたので。それで……=Đúng vậy. Mình nghĩ rằng nếu tiểu thư Eris có thể ra ngoài, cô ấy có thể sẽ kết thúc bằng việc chiến đấu với phần còn lại của Reiji Legion. Vì vậy...
 わたし一人で、騎士さんやユイさんたちと遊ぶのは\nちょーっと大変かなって思ったんですよね。\nミロクさんは、手駒を用意したりするのニガテって言ってましたし。=Mình nghĩ sẽ khó một chút nếu chỉ một mình mình chơi với Kishi-san, Yui-san và những người khác. Miroku-san nói bà ấy không thích chuẩn bị tốt.
 騎士さん的には、ムッとくるかもですけど……\n実際、そうなんですよねー=Với tư cách là Kishi-san, tôi có thể sẽ khó chịu, nhưng... thực ra, điều đó đúng
 わたし、フツーの魔物とか扱うのあんまり得意じゃないですし？\nぺんぽこりんは自律型じゃないですから、\n目の届かないところで暴れさせたりとかはしにくいんですよねー=Em không giỏi lắm với mấy con quái thường thường đâu. Penpokorins không tự động hoạt động nên khó lắm, không nhìn thấy chúng thì làm sao biết chúng điên loạn được.
 そうしたら、エリスさまが\n『シャドウを自分で出せるアバター』を作ってくれたんですよ。\nというか、廃棄データの中から引っ張り出してきたみたいですけど。=Đó là lúc Eris-sama tạo ra "Avatar có thể tự sinh Shadow". Thực ra, dường như bà ấy rút chúng từ dữ liệu bị loại bỏ.
-ただ、アバターはカラッポの器みたいなものなので。\nロストしたプレイヤーの魂を入れる必要があったんです。\nそれがリリちゃんたちで……=Nhưng avatar giống như cái chứa trống. Chúng ta cần đặt linh hồn của những người chơi đã mất vào trong đó. Đó là Lili và những người khác...
+ただ、アバターはカラッポの器みたいなものなので。\nロストしたプレイヤーの魂を入れる必要があったんです。\nそれがリリちゃんたちで……=Nhưng avatar giống như cái chứa trống. Chúng ta cần đặt linh hồn của những người chơi đã mất vào trong đó. Đó là Lily và những người khác...
 ……えっ？\nそういう話じゃない、ですか？=...Hả? Chẳng phẽ cậu đang nói về chuyện đó sao?
 あー、そーゆうイミですか。\n戦力がなんで必要だったかじゃなくて。=Ồ, vậy sao? Không phải về lý do tại sao chúng ta cần lực lượng của mình.
 ……ん～\nなんででしょうねー=Hừm... Tại sao nhỉ...
@@ -338,9 +338,9 @@ Chapter 3
 Player Prompts
 最後は空間跳躍してたけど……=Cuối cùng, cô ấy đã nhảy qua không trung, nhưng...
 そもそも、ミソラちゃんは……=Trước tiên, Misora...
-どうして、リリちゃんたちを選んだの？=Tại sao cậu chọn Lili và những người khác?
+どうして、リリちゃんたちを選んだの？=Tại sao cậu chọn Lily và những người khác?
 手駒……=Một quân cờ...
-どうしてリリちゃんたちだったの？=Tại sao lại là Lili và những người khác?
+どうしてリリちゃんたちだったの？=Tại sao lại là Lily và những người khác?
 何か条件や、共通点があったとか……？=Họ có điều kiện gì đó hay điểm chung gì không...?
 そういえば、いつエリスさんに会ったの？=Nhân tiện, cậu gặp Eris khi nào?
 エリスさんは、友達になりたがってるよ。=Eris muốn kết bạn.
@@ -427,7 +427,7 @@ Chapter 4
 惜しかったですね～\nあと一秒寝ててくれれば、「ズキューン★」だったんですけど♪=Tiếc quá~ Giá như cậu ngủ thêm một giây nữa, em đã ôm cậu rồi★
 いーえ？\nちょっとお疲れモードっぽくて\nうたた寝しちゃってたみたいですねー=Không? Có vẻ em buồn ngủ vì đang trong chế độ mệt mỏi một chút
 それはもちろん──シたかったから★　です♪=Đó là vì em muốn, tất nhiên rồi! ★
-リリちゃんもランファさんもエリスさまもいないですし？\nこんなチャンス、滅多にないですからねー=Riri-chan, Ranpha-san, và Lady Eris đều không ở đây, phải không? Chúng ta không có nhiều cơ hội như thế này
+リリちゃんもランファさんもエリスさまもいないですし？\nこんなチャンス、滅多にないですからねー=Lily-chan, Ranpha-san, và Lady Eris đều không ở đây, phải không? Chúng ta không có nhiều cơ hội như thế này
 ……けど。\nホントはあんまり抜け駆けとかも、イイコトじゃない……ですかね？=...Nhưng, việc rời khỏi đây có thực sự là ý hay không?
 あーあ。\nイイコトって、やっぱり大変ですねー=À à. Những thứ tốt thực sự khó giữ, nhỉ?
 ……まあ、でも。\n前よりは、すぐ諦めちゃおーってカンジにはならなくなった……\nかも、です。=...À, nhưng... Em nghĩ em sẽ không bỏ cuộc sớm hơn lần trước đâu.

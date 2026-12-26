@@ -92,7 +92,7 @@ Chapter 2
 そう、例えるなら。\n働く妻を支える主夫のように甲斐甲斐しく──=Đúng vậy, nếu phải ví von thì... Hãy giống như một người chồng đảm đang, hết lòng hỗ trợ cho người vợ đang làm việc của mình vậy──
 も、もうっ……グレイス！\n騎士様に、おかしなことを吹き込まないでください……！=Th-thật là... Grace! Cô đừng có tiêm nhiễm vào đầu Hiệp sĩ ngài những điều kỳ quặc như thế chứ...!
 冗談ですよ。半分くらい。\n……とにかく騎士氏、私のぶんもよろしくお願いしますね。\n姫に何かあったら化けて出ますから。=Tôi đùa thôi mà. Khoảng một nửa là đùa. ...Dù sao thì Ngài Hiệp sĩ, nhờ ngài lo cả phần của tôi nữa nhé. Nếu Công chúa có mệnh hệ gì, tôi sẽ hiện hồn về ám ngài đấy.
-リーザとの件に続き、先日の万博でも……\nわたくしが不甲斐ないばかりに、\nグレイスにはまた無理をさせてしまいました。=Tiếp sau vụ việc với Lisa, rồi lại đến kỳ Triển lãm vừa rồi... chỉ vì sự yếu kém của em mà em lại khiến Grace phải quá sức một lần nữa.
+リーザとの件に続き、先日の万博でも……\nわたくしが不甲斐ないばかりに、\nグレイスにはまた無理をさせてしまいました。=Tiếp sau vụ việc với Liza, rồi lại đến kỳ Triển lãm vừa rồi... chỉ vì sự yếu kém của em mà em lại khiến Grace phải quá sức một lần nữa.
 わたくしがイサナミの力に目覚めた今、\n彼女には少しでも休んでもらいたいのです。\n騎士様には、ご迷惑をおかけしてしまいますが……=Giờ đây khi em đã thức tỉnh sức mạnh Isanami, em muốn cô ấy được nghỉ ngơi dù chỉ một chút. Có lẽ sẽ làm phiền đến Hiệp sĩ ngài, nhưng mà...
 騎士様……いつもながら、なんとお優しい……\n……っ……か、勘違いしてはダメよヴァイオレット。\n騎士様は英雄であり、全ての方に分け隔てなく優しいのですから……=Hiệp sĩ ngài... lúc nào cũng thật dịu dàng... ...Ưm... K-không được hiểu lầm đâu Violet. Hiệp sĩ ngài là một anh hùng, ngài ấy dịu dàng với tất cả mọi người không phân biệt một ai mà...
 ……は、申し訳ありません。\n本日の晩餐会についてのご説明がまだでしたね。=...Hả, em xin lỗi. Em vẫn chưa giải thích cho ngài về buổi tiệc tối nay nhỉ.
@@ -225,7 +225,7 @@ Chapter 3
 わたくしがもっと早く、姫としての自覚に目覚めていれば。\n強く、ゆるぎない信念で……国を治めることができていれば。=Nếu như em sớm nhận thức được trách nhiệm của một Công chúa. \nNếu như em có thể cai trị đất nước bằng một đức tin mạnh mẽ và kiên định.
 そうすればもっと早く、\n皆様の声に耳を傾けることができたはず……ですから。\n詫びるのはわたくしの方なのです。=Thì có lẽ em đã có thể lắng nghe tiếng lòng của mọi người sớm hơn... \nVì vậy, người phải xin lỗi chính là em.
 ……色々な世界のプリンセスとお会いして。\nわたくしは足りないものばかりだと、痛感いたしました。=...Sau khi gặp gỡ các nàng Công chúa từ nhiều thế giới khác nhau. \nEm đã thấm thía rằng mình vẫn còn quá nhiều thiếu sót.
-もし……ネフィ＝ネラ媛のような圧倒的な力があれば。\nもし……ライラエル姫のように、皆を包み込む人徳があれば。\nもし……ペコリーヌ姫のように、人を惹き付ける明るさがあれば……=Nếu như... em có được sức mạnh áp đảo như Công chúa Nephy-Nella. \nNếu như... em có được nhân đức bao dung như Công chúa Lyrael. \nNếu như... em có được sự rạng rỡ thu hút mọi người như Công chúa Pecorine...
+もし……ネフィ＝ネラ媛のような圧倒的な力があれば。\nもし……ライラエル姫のように、皆を包み込む人徳があれば。\nもし……ペコリーヌ姫のように、人を惹き付ける明るさがあれば……=Nếu như... em có được sức mạnh áp đảo như Công chúa Nephi Nela. \nNếu như... em có được nhân đức bao dung như Công chúa Lyrael. \nNếu như... em có được sự rạng rỡ thu hút mọi người như Công chúa Pecorine...
 足りないことを数えれば、きりがありません。\n……ですが。\nそれでも、わたくしは決めたのです。=Nếu cứ đếm những điều mình còn thiếu thì sẽ chẳng bao giờ hết. \n...Nhưng mà. \nDù vậy, em đã quyết định rồi.
 ジオ・ニヴルヘルはすべての魂が流れ着く地。\nならばこそわたくしは、ここに暮らすすべての民に安寧をもたらすべく、\nこの力を使いたい。=Geo Niflhel là nơi mà mọi linh hồn đều tìm về. \nChính vì thế, em muốn dùng sức mạnh này để mang lại sự bình yên cho tất cả thần dân đang sinh sống nơi đây.
 全てを包み、受け入れ、等しく命を尊重する。\nそんな慈愛の心を秘めて……\nわたくしはこの世界を守り抜くと決めたのです。=Bao dung tất cả, chấp nhận tất cả và tôn trọng mọi sự sống như nhau. \nVới trái tim nhân ái đó ẩn chứa bên trong... \nem đã quyết tâm sẽ bảo vệ thế giới này đến cùng.
@@ -262,7 +262,7 @@ New Titlecards
 Chapter 4
 ゾンビの村の一件の数日後。\n城に戻ったヴァイオレットは、様々な公務を処理していた。=Vài ngày sau vụ việc tại ngôi làng cương thi.\nTrở về lâu đài, Violet đang tất bật xử lý các công việc triều chính khác nhau.
 今日確認が必要な分は、すべて片付いたでしょうか……\nこの力を維持するのにも、多少は慣れてきたかもしれません。=Những việc cần phê duyệt trong hôm nay chắc đã xong hết rồi nhỉ...\nCó vẻ mình cũng đã dần quen với việc duy trì sức mạnh này rồi.
-黒曜宮の件や、リーザたちの謀反、 scarlet ランドソル万博……\n思えば、こうして落ち着いて書類仕事をしつつ\n考え事をできる機会など、久しぶりですわね……=Vụ việc ở Cung Điện Hắc Diệu, cuộc mưu phản của nhóm Lisa, rồi cả Triển lãm Quốc tế Landosol nữa...\nNghĩ lại thì, đã lâu lắm rồi mình mới có cơ hội ngồi tĩnh tâm làm việc giấy tờ và suy ngẫm thế này...
+黒曜宮の件や、リーザたちの謀反、 scarlet ランドソル万博……\n思えば、こうして落ち着いて書類仕事をしつつ\n考え事をできる機会など、久しぶりですわね……=Vụ việc ở Cung Điện Hắc Diệu, cuộc mưu phản của nhóm Liza, rồi cả Triển lãm Quốc tế Landosol nữa...\nNghĩ lại thì, đã lâu lắm rồi mình mới có cơ hội ngồi tĩnh tâm làm việc giấy tờ và suy ngẫm thế này...
 ……それにしても、あの魔物……=...Dẫu vậy, lũ quái vật đó...
 村で見た……『深い庭』が生み出した、異形の兵器。\nあれらを思い出すと、なぜこんなにも心がざわつくのでしょう。=Những thứ mình thấy ở ngôi làng đó... thứ vũ khí dị hình do "Khu vườn Sâu thẳm" tạo ra.\nTại sao khi nhớ lại chúng, lòng mình lại cảm thấy bất an đến thế này?
 まるで、あれらに相対するのが使命であるかのような感覚──\n……いえ、それだけではありません。\n思えば、不思議なことは他にもあります。=Cảm giác ấy cứ như thể việc đối đầu với chúng chính là sứ mệnh của mình vậy──\n...Không, không chỉ có thế. Nghĩ kỹ thì còn những điều kỳ lạ khác nữa.
