@@ -582,8 +582,8 @@
 ……そうですね。\n開発者でない貴方にも分かりやすく言うなら、A──="À, à, xin lỗi vì cuộc gọi khẩn cấp, thủ trưởng, nhưng chúng tôi có tin BAD NEWS. Một bất thường đang xảy ra ở những cựu người chơi có mức độ nhận thức thực tế dưới 2."
 『あー、あー\n緊急ですまない局長、バッド・ニュースだ。\n現実認識レベル2以下の元プレイヤーたちに、異常が発生している──』="Chờ đã, Grenouille. Metamorph Regnant có thể nghe thấy cậu."
 待て、グルーヌイ。\n変貌大妃が耳をそばだてている。="Tôi sẽ quay lại với cô ngay bây giờ. Chúng ta sẽ tiếp tục sau đó. ...Đi thôi, Đặc vụ Kuramazaki."
-今そちらに戻る、続きはその後だ。\n──行くぞ、狂真咲捜査官。=Hah...
-はっ……=...Utsushimi Neneka. Hẹn gặp lại sớm nhé~
+今そちらに戻る、続きはその後だ。\n──行くぞ、狂真咲捜査官。=...Utsushimi Neneka. Hẹn gặp lại sớm nhé~
+はっ……=Hah...
 ……現士実似々花さん。\nまた、すぐに──=Cô đi rồi còn hứa hão để quay lại nói chuyện với tôi? Hah...
 またすぐに来て、私と雑談でもしたいと？\nはぁ……=Tôi kính từ chối. Tôi đã nói tôi chán trước đó rồi, nhưng... Nếu chỉ là một con chó trên dây xích đến sủa với tôi, tôi sẽ không chút nào quan tâm.
 お断りです。\n確かにさっきは退屈だと言いましたが──\nただの犬が来ても、話し相手にすらなりません。=Tôi kính từ chối. Tôi đã nói tôi chán trước đó rồi, nhưng... Nếu chỉ là một con chó trên dây xích đến sủa với tôi, tôi sẽ không chút nào quan tâm.
